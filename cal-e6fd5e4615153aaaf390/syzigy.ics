@@ -628,37 +628,6 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:approve-static-9-muted-mic-headset@syzigy-media.vijostudio.com
-DTSTAMP:20261127T160626Z
-SEQUENCE:1
-DTSTART;TZID=America/New_York:20261127T090000
-DTEND;TZID=America/New_York:20261127T091500
-SUMMARY:Approve: Me explaining the whole strategy for 10 minutes with my mi
- c muted
-DESCRIPTION:static-9-muted-mic-headset is 'Approve' and is due 2026-11-28 1
- 2:00 ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\, 
- Instagram and Snapchat. Approve or skip it in the Commander chat (or the d
- ashboard Approve button).\nKit: https://syzigy-media.vijostudio.com/posts/
- memes/2026-11-28-static-9-muted-mic-headset/kit/\nDashboard: https://syzig
- y-media.vijostudio.com/cal-tn3d5sy2/#overview
-URL:https://syzigy-media.vijostudio.com/posts/memes/2026-11-28-static-9-mut
- ed-mic-headset/kit/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Approve: Me explaining the whole strategy for 10 minutes with m
- y mic muted in 30 min
-TRIGGER:-PT30M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Approve: Me explaining the whole strategy for 10 minutes with m
- y mic muted in 5 min
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:static-9-muted-mic-headset@syzigy-media.vijostudio.com
 DTSTAMP:20261127T160626Z
 SEQUENCE:1

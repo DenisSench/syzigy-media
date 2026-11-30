@@ -1,7 +1,7 @@
 # Kit: 2026-12-04-greenscreen-goty-group-chat-sides
 
 Approval: In review: NOT approved yet. Do not post.
-Slot: Fri Dec 4, 12:00 PM ET
+Slot: Fri Dec 4, time TBD
 Source: posts/gaming-squads/2026-12-04-greenscreen-goty-group-chat-sides/v1
 Placeholders: none
 

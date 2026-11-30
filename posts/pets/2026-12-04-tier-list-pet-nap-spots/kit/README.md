@@ -1,6 +1,6 @@
 # Kit: 2026-12-04-tier-list-pet-nap-spots
 
-Approval: In review: NOT approved yet. Do not post.
+Approval: Ready: cleared by Commander for this slot (one kit for TikTok, Instagram and Snapchat, same asset).
 Slot: Fri Dec 4, 7:00 PM ET
 Source: posts/pets/2026-12-04-tier-list-pet-nap-spots/v1
 Placeholders: none
@@ -9,24 +9,24 @@ Placeholders: none
 
 ```
 Ranking where my pet decides to nap, from normal to unhinged
-Find people who get your weird pet nicknames on Syzigy. Link in bio.
+Find your pet people on Syzigy. Link in bio.
 
-#petlife #petsoftiktok #petnames #syzigy
+#petlife #petsoftiktok #catsoftiktok #syzigy
 ```
 
 ## Instagram caption
 
 ```
 Ranking where my pet decides to nap, from normal to unhinged
-Find people who get your weird pet nicknames on Syzigy. Link in bio.
+Find your pet people on Syzigy. Link in bio.
 
-#petlife #petsoftiktok #petnames #syzigy
+#petlife #petsoftiktok #catsoftiktok #syzigy
 ```
 
 ## Snapchat caption (post.md)
 
 ```
-Ranking where my pet decides to nap, from normal to unhinged. Find people who get your weird pet nicknames on Syzigy - link in bio. #petlife #petnames #syzigy
+Ranking where my pet decides to nap, from normal to unhinged. Find your pet people on Syzigy - link in bio. #petlife #catsoftiktok #syzigy
 ```
 
 ## YouTube Shorts (from post.md)
@@ -41,5 +41,5 @@ Ranking where my pet decides to nap, from normal to unhinged #Shorts
 
 ```
 Ranking where my pet decides to nap, from normal to unhinged
-Find people who get your weird pet nicknames on Syzigy. Link in channel.
+Find your pet people on Syzigy. Link in channel.
 ```

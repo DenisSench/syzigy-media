@@ -1,8 +1,8 @@
 # Kit: 2026-11-28-static-9-muted-mic-headset
 
-Approval: In review: NOT approved yet. Do not post.
-Slot: Sat Nov 28, 12:00 PM ET
-Source: posts/memes/2026-11-28-static-9-muted-mic-headset/v1
+Approval: Ready: cleared by Commander for this slot (one kit for TikTok, Instagram and Snapchat, same asset).
+Slot: Mon Nov 30, 12:00 PM ET
+Source: posts/memes/2026-11-28-static-9-muted-mic-headset/v2
 Placeholders: none
 
 ## TikTok caption

@@ -1,6 +1,6 @@
 # Kit: 2026-12-01-quiz-pet-people-signs
 
-Approval: Ready: cleared by Commander for this slot (one kit for TikTok, Instagram and Snapchat, same asset).
+Approval: In review: NOT approved yet. Do not post.
 Slot: Tue Dec 1, 7:00 PM ET
 Source: posts/pets/2026-12-01-quiz-pet-people-signs/v1
 Placeholders: none

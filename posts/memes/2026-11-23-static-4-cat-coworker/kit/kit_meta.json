@@ -1,8 +1,8 @@
 {
   "post": "memes/2026-11-23-static-4-cat-coworker",
   "format": "native-reel",
-  "version": "v3",
-  "review_status": "ready",
+  "version": "v4",
+  "review_status": "review",
   "slot": "2",
   "slot_time": "19:00",
   "ai_imagery": true,
@@ -16,17 +16,17 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-11-30T15:13:58-05:00",
+  "built": "2026-11-30T15:46:37-05:00",
   "files": {
-    "cover.jpg": "a33e0f919ac3f8779c471b65222e7994ee73ef026d5701f2aeda27d738b2b885",
-    "kit/README.md": "7d94dfc696283683f1b4a24de49da17537ee23b7b375b1ecb1497f7e4ceb75bc",
-    "kit/index.html": "43db3d3e3d6f7a5859fe9e0b25f16729f5f1f99e92dcf1029a3515b4cab81a93",
-    "kit/instagram_caption.txt": "33aaccc89a1918bafe6fe315978718d7278eaed287ae7a9fca3fbcfc8e778318",
-    "kit/snapchat_caption.txt": "fef4850f65017095869f3b82bc5f93ae4c83d875ec5b48323954661465341cd1",
-    "kit/tiktok_caption.txt": "cfeb8d6fbecba39b118742270753516a042a8315de57a9f8dfc83826b00ab914",
-    "kit/youtube_description.txt": "0295cbd0a0c62535625f735cfd77cfce8a3ef84cf46593bd844ccefa551ee9e4",
-    "kit/youtube_title.txt": "ced715a28db1303f75fa54a98729ffa9b2defa21d4b8cb3bd14d7278fb7150e5",
-    "reel.mp4": "407f50729d78ad29fb9d96f7c23fc43008942e6ae4aa6998225b91bf984b2862",
+    "cover.jpg": "f6db682d7032e7d57d4cfb4b4b283b8dda5cfcad31c8f021dbc8b19225bc2b26",
+    "kit/README.md": "d19963a3909e3bb0bdfc48bfcbe21142d45febc349c53dd0d1aa34eaf9a635cc",
+    "kit/index.html": "65845a3281331e2ef8e78506a4ad6a9eb7627cc42c51c05a755c6afe5894fe19",
+    "kit/instagram_caption.txt": "cf7f1da4fd3142ec674e271bc99e2d1553a2d589a363f67c35ff9a09967a9ab4",
+    "kit/snapchat_caption.txt": "e9e7748ee09af10d0d2159173350e1b1ab307f9d118abdd40fbd255d03d56237",
+    "kit/tiktok_caption.txt": "210bf761b3583613518b8858920b9c21eb10d9200f791a8e232658ce870bdcec",
+    "kit/youtube_description.txt": "0b8166ed00f2c61eae7d5e372538738d692f182505c7b8c41f57de7b5ad0940e",
+    "kit/youtube_title.txt": "7ab3cebdb2c14468f1dc956674eeff70d01a5ef03d12bea346f1cc48fa619474",
+    "reel.mp4": "5c4d04db0b456583b21c331bac0a3128ef42327ecc06881084a7fa4788511620",
     "still.png": "8a846ec0280f539e018adf5a9ae0ecee9221487be6224fc182f7a292feda416a",
     "still_4x5.png": "3096b2ff3cebbb8231e6343fa3d1b4f57852c0d8211f978cd1e40eab3a50ac6e"
   }

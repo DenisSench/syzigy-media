@@ -1,6 +1,6 @@
 # Kit: 2026-11-23-friend-group-games
 
-Approval: Approved by Denis: one approval for TikTok, Instagram and Snapchat (same asset).
+Approval: Review stills (not the TikTok posting file)
 Slot: Fri Nov 13, 5:00 PM ET
 Source: posts/gaming-squads/2026-11-23-friend-group-games/v12
 Placeholders: none

@@ -1,6 +1,6 @@
 # Kit: 2026-11-13-slow-burn-signs
 
-Approval: Approved by Denis: one approval for TikTok, Instagram and Snapchat (same asset).
+Approval: Review stills (not the TikTok posting file)
 Slot: Sun Nov 15, 5:30 PM ET
 Source: posts/book-clubs/2026-11-13-slow-burn-signs/v10
 Placeholders: none
@@ -23,27 +23,5 @@ How slow is too slow? 🔥🐢 Rate your slow-burn tolerance 1-10.
 
 Join a small book Circle on Syzigy (up to 8 readers) - buddy reads that actually reply. Link in bio.
 
-#bookstagram #slowburn #romancebooks #syzigy
-```
-
-## Snapchat caption (post.md)
-
-```
-Slow-burn signs: page 180 and they've only held hands. 🔥🐢 Rate yours 1-10. Find buddy reads that actually reply on Syzigy - link in bio. #slowburn #romancebooks
-```
-
-## YouTube Shorts (from post.md)
-
-**Title**
-
-```
-Signs you're in a slow burn (book edition) #Shorts
-```
-
-**Description**
-
-```
-How slow is too slow? 🔥🐢 Rate your slow-burn tolerance 1-10.
-
-Join a small book Circle on Syzigy (up to 8 readers) - buddy reads that actually reply. Link in channel.
+#bookstagram #slowburn #romancebooks #booktropes #romancereader #syzigy
 ```

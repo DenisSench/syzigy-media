@@ -1,6 +1,6 @@
 # Kit: 2026-11-24-comfort-game-friend-type
 
-Approval: Approved by Denis: one approval for TikTok, Instagram and Snapchat (same asset).
+Approval: Review stills (not the TikTok posting file)
 Slot: Tue Nov 17, 9:00 PM ET
 Source: posts/gaming-squads/2026-11-24-comfort-game-friend-type/v12
 Placeholders: none

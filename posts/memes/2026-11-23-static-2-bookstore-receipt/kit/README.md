@@ -43,6 +43,3 @@ The bookstore receipt is longer than my browsing trip #Shorts
 The bookstore receipt is longer than my browsing trip
 Find your people on Syzigy. Link in channel.
 ```
-
-## Approved static posting options
-The unchanged still.png (9:16) and still_4x5.png (4:5) are also included. Stills approved by Denis Nov 23 3:15 PM ET; video remains REVIEW - NOT APPROVED. No slot. AI imagery: YES, turn on platform AI labels if posting.

@@ -1,6 +1,6 @@
 # Kit: 2026-12-04-this-or-that-squad-habits
 
-Approval: In review: NOT approved yet. Do not post.
+Approval: Ready: cleared by Commander for this slot (one kit for TikTok, Instagram and Snapchat, same asset).
 Slot: Fri Dec 4, 12:00 PM ET
 Source: posts/gaming-squads/2026-12-04-this-or-that-squad-habits/v1
 Placeholders: none

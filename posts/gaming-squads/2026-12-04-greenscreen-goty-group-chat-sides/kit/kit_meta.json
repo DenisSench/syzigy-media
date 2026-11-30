@@ -1,0 +1,30 @@
+{
+  "post": "gaming-squads/2026-12-04-greenscreen-goty-group-chat-sides",
+  "format": "native-reel",
+  "version": "v1",
+  "review_status": "review",
+  "slot": "1",
+  "slot_time": "12:00",
+  "ai_imagery": false,
+  "snapchat": {
+    "caption_source": "post.md",
+    "reel_seconds": 15.0,
+    "over_60s": false
+  },
+  "youtube": {
+    "copy_source": "post.md",
+    "pending": false
+  },
+  "placeholders": [],
+  "built": "2026-11-30T11:03:10-05:00",
+  "files": {
+    "kit/README.md": "6caffde52a850439338feb153cf2bf31bb44553cec8dd4d0dad67d6b2d3238a4",
+    "kit/index.html": "3bd9514957226a11a289dfe37cc6146b3308070d1defc7c4d88c425a1dd07b83",
+    "kit/instagram_caption.txt": "6439458d69a80992a60348aba89c37e9689ca814f31b42abb2bb1744b642eada",
+    "kit/snapchat_caption.txt": "3f2909b9ef4c3b1f6707019622f5ac7c19f5f8b336bfa73da37ba7f6d7b27982",
+    "kit/tiktok_caption.txt": "6439458d69a80992a60348aba89c37e9689ca814f31b42abb2bb1744b642eada",
+    "kit/youtube_description.txt": "30f67651719e3086d5e25109bfb6c6fce3d9d4f88c8596407cf51e944617c38b",
+    "kit/youtube_title.txt": "3902f0e48b2f4c31d60c928b81f31f92a6a16603daa1a0dcf9eb2a70fce1ecd8",
+    "reel.mp4": "df964834956d7a620332eea0d7ceb39d0b3ba399e1f9678ea05fb236c0449195"
+  }
+}

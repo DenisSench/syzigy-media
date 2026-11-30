@@ -1,6 +1,6 @@
 # Kit: 2026-12-01-wyr-new-city-text-first
 
-Approval: In review: NOT approved yet. Do not post.
+Approval: Ready: cleared by Commander for this slot (one kit for TikTok, Instagram and Snapchat, same asset).
 Slot: Tue Dec 1, 12:00 PM ET
 Source: posts/new-city/2026-12-01-wyr-new-city-text-first/v1
 Placeholders: none

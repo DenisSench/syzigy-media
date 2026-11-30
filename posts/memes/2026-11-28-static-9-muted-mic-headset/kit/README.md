@@ -2,7 +2,7 @@
 
 Approval: Ready: cleared by Commander for this slot (one kit for TikTok, Instagram and Snapchat, same asset).
 Slot: Mon Nov 30, 12:00 PM ET
-Source: posts/memes/2026-11-28-static-9-muted-mic-headset/v2
+Source: posts/memes/2026-11-28-static-9-muted-mic-headset/v3
 Placeholders: none
 
 ## TikTok caption

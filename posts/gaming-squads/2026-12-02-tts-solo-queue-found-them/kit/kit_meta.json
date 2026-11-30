@@ -2,7 +2,7 @@
   "post": "gaming-squads/2026-12-02-tts-solo-queue-found-them",
   "format": "native-reel",
   "version": "v1",
-  "review_status": "review",
+  "review_status": "ready",
   "slot": "1",
   "slot_time": "12:00",
   "ai_imagery": false,
@@ -16,10 +16,10 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-11-30T15:06:41-05:00",
+  "built": "2026-11-30T15:13:57-05:00",
   "files": {
-    "kit/README.md": "4f881f8ddd1fa8ec5bdf8d03a7621104a10eec99b5fc4c22d4e057680add9969",
-    "kit/index.html": "2adcd9d9c7e5a84874fab1bdd60594593777b9c6538b7c0f6a64a1e6a4064e82",
+    "kit/README.md": "889efd711e3ed0e50c3d957ba854f619db52ef366379b55573097069dcd6e3c3",
+    "kit/index.html": "6a01b7446ed28fb384d116ceceae5816c5632c6c8c34e285891940b474b246dc",
     "kit/instagram_caption.txt": "da089473500e20c1bb19833a32ebcb75e48e246c44ddae11c3fde8cf73e9217b",
     "kit/snapchat_caption.txt": "ca1a9d79599c9ffd4d77db5353e3854013fedb3552b2ec85e0bba587d96321cd",
     "kit/tiktok_caption.txt": "6d8787334b6f894d960ade9ab0274a6178b0a1fc8127cd33723405ff0fa36d1e",

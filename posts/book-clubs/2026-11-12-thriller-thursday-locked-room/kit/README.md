@@ -1,6 +1,6 @@
 # Kit: 2026-11-12-thriller-thursday-locked-room
 
-Approval: Approved by Denis: one approval for TikTok, Instagram and Snapchat (same asset).
+Approval: Review stills (not the TikTok posting file)
 Slot: Fri Nov 13, 9:00 PM ET
 Source: posts/book-clubs/2026-11-12-thriller-thursday-locked-room/v9
 Placeholders: none

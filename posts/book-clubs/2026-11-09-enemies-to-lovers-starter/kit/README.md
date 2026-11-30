@@ -1,6 +1,6 @@
 # Kit: 2026-11-09-enemies-to-lovers-starter
 
-Approval: Posted.
+Approval: Review stills (not the TikTok posting file)
 Slot: Posted (planned slot retired; real times are on the dashboard)
 Source: posts/book-clubs/2026-11-09-enemies-to-lovers-starter/v5
 Placeholders: none

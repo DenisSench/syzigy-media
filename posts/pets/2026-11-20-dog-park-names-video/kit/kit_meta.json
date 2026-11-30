@@ -7,11 +7,11 @@
   "slot_time": "12:00",
   "ai_imagery": false,
   "placeholders": [],
-  "built": "2026-11-23T13:49:46-05:00",
+  "built": "2026-11-30T10:27:37-05:00",
   "files": {
     "cover.jpg": "01816e3ae811603f0b5ab863807d2f8e851b2e2be1ccad8bf273293afa0afa48",
     "kit/README.md": "be9e553f1bd804ac56acc73849cdb5761ea6c56517918516d617fd2b5ab7ca37",
-    "kit/index.html": "6b641f602a2a33ee150dfaabc44ea747c7925f14e41e8d6fd31149ba5b137871",
+    "kit/index.html": "27923c5b91a5ec091df8d91307c1e385297b8c78b7d207356f6caac62698c25f",
     "kit/instagram_caption.txt": "b7c9ce52be5709fb849bf49d0812f95d13f567d1e98dbfbad8ed2e48cb341703",
     "kit/tiktok_caption.txt": "b9870f42867a2fb1988794ce07d5b82b455740f69158aa75c017577508419a0c",
     "reel.mp4": "b9da1bb99fd81b8e5598d9e36fb5aa1195cbc586340dd0abc5002dfb553c7746",
@@ -24,6 +24,8 @@
     "slides/07.jpg": "c70406a585491d55771dbb96ee36d24cbd651ff610d561f567434097e6b64169",
     "slides/08.jpg": "a80a2307bef94ae86c2756afb416b20cf92a2b5b17fd8de1857a44ba2b3346d3",
     "slides.zip": "b7a1c7dfed4b1a8a8b1b0e232a517d3932cecaf0bf605f2bab3f7ed93b46ceb7",
+    "v10/reel.mp4": "b9da1bb99fd81b8e5598d9e36fb5aa1195cbc586340dd0abc5002dfb553c7746",
+    "v10/video/pov.mp4": "69489c23e574ab5a7519538974a1262184cb58e6228502d7cdf4c74e406b696d",
     "video/cover.jpg": "30d781367958c9264ee4d51b13861f6451da1186df943c4b2b71a377c323c8b0",
     "video/pov.mp4": "69489c23e574ab5a7519538974a1262184cb58e6228502d7cdf4c74e406b696d"
   }

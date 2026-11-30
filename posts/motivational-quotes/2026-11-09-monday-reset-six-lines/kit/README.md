@@ -1,6 +1,6 @@
 # Kit: 2026-11-09-monday-reset-six-lines
 
-Approval: Posted.
+Approval: Review stills (not the TikTok posting file)
 Slot: Wed Nov 11, 12:00 PM ET
 Source: posts/motivational-quotes/2026-11-09-monday-reset-six-lines/v8
 Placeholders: none

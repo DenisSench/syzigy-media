@@ -1,6 +1,6 @@
 # Kit: 2026-11-14-friendship-boring-tuesdays
 
-Approval: Approved by Denis: one approval for TikTok, Instagram and Snapchat (same asset).
+Approval: Frame stills (review only)
 Slot: Tue Nov 17, 12:00 PM ET
 Source: posts/motivational-quotes/2026-11-14-friendship-boring-tuesdays/v10
 Placeholders: none
@@ -22,7 +22,7 @@ Not the big trip. The weird-dog photo on a Tuesday. 📆 Send this to your borin
 
 Join a small Circle on Syzigy - groups of up to 8 who actually talk back. Link in bio.
 
-#quotes #friendship #friendshipquotes #syzigy
+#quotes #friendship #friendshipquotes #dailyreminder #bestfriends #syzigy
 ```
 
 ## Snapchat caption (post.md)

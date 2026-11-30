@@ -1,6 +1,6 @@
 # Kit: 2026-11-12-average-day-counts
 
-Approval: Posted.
+Approval: Review stills (not the TikTok posting file)
 Slot: Fri Nov 13, 12:00 PM ET
 Source: posts/motivational-quotes/2026-11-12-average-day-counts/v9
 Placeholders: none

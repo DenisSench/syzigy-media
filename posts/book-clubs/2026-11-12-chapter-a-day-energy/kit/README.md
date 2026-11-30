@@ -1,6 +1,6 @@
 # Kit: 2026-11-12-chapter-a-day-energy
 
-Approval: Posted.
+Approval: Review stills (not the TikTok posting file)
 Slot: Thu Nov 12, 9:00 PM ET
 Source: posts/book-clubs/2026-11-12-chapter-a-day-energy/v10
 Placeholders: none

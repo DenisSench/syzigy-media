@@ -1,7 +1,7 @@
 # Kit: 2026-11-15-sunday-scaries-fyp
 
-Approval: Review stills (not the TikTok posting file)
-Slot: Sun Nov 22, 5:00 PM ET
+Status: Review stills (not the TikTok posting file)
+Slot: Sun Nov 15, time TBD
 Source: posts/motivational-quotes/2026-11-15-sunday-scaries-fyp/v11
 Placeholders: none
 

@@ -1,6 +1,6 @@
 # Kit: 2026-11-11-small-rooms-over-follows
 
-Approval: Posted.
+Approval: Review stills (not the TikTok posting file)
 Slot: Wed Nov 11, 9:00 PM ET
 Source: posts/motivational-quotes/2026-11-11-small-rooms-over-follows/v8
 Placeholders: none

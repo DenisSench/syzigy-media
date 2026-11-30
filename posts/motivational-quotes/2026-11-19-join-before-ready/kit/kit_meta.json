@@ -2,9 +2,9 @@
   "post": "motivational-quotes/2026-11-19-join-before-ready",
   "format": "native-reel",
   "version": "v10",
-  "review_status": "review",
-  "slot": "2",
-  "slot_time": "17:00",
+  "review_status": "held",
+  "slot": "",
+  "slot_time": "",
   "ai_imagery": false,
   "snapchat": {
     "caption_source": "post.md",
@@ -16,11 +16,11 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-11-23T13:49:47-05:00",
+  "built": "2026-11-30T10:27:36-05:00",
   "files": {
     "cover.jpg": "3811b0725429d566e9529f91a1150e07d1e9e7ac7819b2594cfb2b503b635ebc",
-    "kit/README.md": "85726db7df7931e7a811aecf95ca6edf52c8538a416605185f4ba958bb78b2f8",
-    "kit/index.html": "08bb2264ed308048cdb1ab5c7d25b97b888d6fd336af8c755879ede1877979c1",
+    "kit/README.md": "34a1b427da609f621f7ad3e50a13bd76393a26b6148ea48ac96bc74ce349ded4",
+    "kit/index.html": "e775f5df3cba540a9dce67adc949facde92ba95fad7e377c0e999b95792b10b8",
     "kit/instagram_caption.txt": "12cc706d09e28953ca18aa9db110ebec92b1c821eb42b9ae828c3c19636c1774",
     "kit/snapchat_caption.txt": "5f17a7b0a1968c02035e186e2433494457ac10a9f58cfa9d84510f20a825be6a",
     "kit/tiktok_caption.txt": "f8c1bd046d1c7c1719c236d06b0e677519e552f3d2a90367fab2b07f717eda08",

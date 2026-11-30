@@ -1,6 +1,6 @@
 # Kit: 2026-11-15-dnfs-i-still-think-about
 
-Approval: Approved by Denis: one approval for TikTok, Instagram and Snapchat (same asset).
+Approval: Review stills (not the TikTok posting file)
 Slot: Tue Nov 17, 5:00 PM ET
 Source: posts/book-clubs/2026-11-15-dnfs-i-still-think-about/v10
 Placeholders: none
@@ -23,7 +23,7 @@ Right book, wrong month is real 📕 Which DNF still crosses your mind?
 
 Join a small book Circle on Syzigy (up to 8 readers) - buddy reads that actually reply. Link in bio.
 
-#bookstagram #dnf #honestbookreview #syzigy
+#bookstagram #dnf #honestbookreview #readinglife #booktalk #syzigy
 ```
 
 ## Snapchat caption (post.md)

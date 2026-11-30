@@ -5,9 +5,10 @@
   "review_status": "approved",
   "slot": "1",
   "slot_time": "12:00",
+  "ai_imagery": false,
   "snapchat": {
     "caption_source": "post.md",
-    "reel_seconds": 17.666667,
+    "reel_seconds": 12.866667,
     "over_60s": false
   },
   "youtube": {
@@ -15,12 +16,12 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-11-17T12:42:42-05:00",
+  "built": "2026-11-30T10:27:35-05:00",
   "files": {
     "cover.jpg": "59cbf9d81d32f1791fc4674d63411db1334ec3c32e5122dc44fc6ff20132c7c1",
-    "kit/README.md": "9022033f11284c1d377e5cdf12729185630767ae2e63d041bb2116043cad13ba",
-    "kit/index.html": "49a58ceedfe0a53f9c6e10bbf9f9ccde32f4d1a3ea931f31641ae550f9416797",
-    "kit/instagram_caption.txt": "55d444699866cb225f6ee9b1e5ec99aee0519c7b1006c576777dbc262e908947",
+    "kit/README.md": "573de1fafb06569677327ccf03eea76f8ddca1aafc86d006b59bd8763d57b7d0",
+    "kit/index.html": "bfcf866b6102d4d6b96d22d1f0daf83db1d3be806db0046b60c01b5ca726deb3",
+    "kit/instagram_caption.txt": "33ba12ac49114296f5ac946f1f1ab87d5938fc722af76e3c3967b613861f1b67",
     "kit/snapchat_caption.txt": "b61fce7ca5886c1c5df5e2ca423af3d41950d29b40867c81649b9ffaf2bc9354",
     "kit/tiktok_caption.txt": "8888c3980210476cf949365cc1e890b8e38df1b41f4ff25551619923368889cf",
     "kit/youtube_description.txt": "eb7bdb07fb58fbadf63571b26ae0232d7701097dcbc9bff671bf05a3b9bfea85",
@@ -32,6 +33,16 @@
     "slides/04.jpg": "9bf2e986fcb7b75154c832e24fe229270789bb41e061e75a396a0e22625dd1ee",
     "slides/05.jpg": "ebaee2db3db9d3184d597e42faaf2f5ea37685b7aa96de333526c5aa35c08ea9",
     "slides/06.jpg": "a80a2307bef94ae86c2756afb416b20cf92a2b5b17fd8de1857a44ba2b3346d3",
-    "slides.zip": "8cd4ba57d042c60ce197e3998e43033f9ac4aa7cdcb34df02dbab58a3df60e41"
+    "slides.zip": "8cd4ba57d042c60ce197e3998e43033f9ac4aa7cdcb34df02dbab58a3df60e41",
+    "v10/reel.mp4": "d612b1332808db91c134e4808c0f429b01db20795b6ed6ee3a4672daff9b6b3f",
+    "v10/slides/01.jpg": "59cbf9d81d32f1791fc4674d63411db1334ec3c32e5122dc44fc6ff20132c7c1",
+    "v10/slides/02.jpg": "bdef520fbf49b8e8c65f8c740b4399c5e71c6a8577e799f4672cdc115a16d992",
+    "v10/slides/03.jpg": "19dd7bae7bd6c640e2fe6324c52ffc211ef5c8b4758b3d949bff6c82e18a0759",
+    "v10/slides/04.jpg": "9bf2e986fcb7b75154c832e24fe229270789bb41e061e75a396a0e22625dd1ee",
+    "v10/slides/05.jpg": "ebaee2db3db9d3184d597e42faaf2f5ea37685b7aa96de333526c5aa35c08ea9",
+    "v10/slides/06.jpg": "a80a2307bef94ae86c2756afb416b20cf92a2b5b17fd8de1857a44ba2b3346d3",
+    "v10/video/pov.mp4": "5a3d37e8c0e4cacc4d14ae7dec7cbcd5810a6c3db1d111bc0335f440cb961d58",
+    "video/cover.jpg": "48d86aa400a7ca13dd2fc57d7e066e2341165788c45f5b00d172e941a3cbdec3",
+    "video/pov.mp4": "5a3d37e8c0e4cacc4d14ae7dec7cbcd5810a6c3db1d111bc0335f440cb961d58"
   }
 }

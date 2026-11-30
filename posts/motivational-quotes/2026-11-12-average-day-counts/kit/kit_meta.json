@@ -5,12 +5,13 @@
   "review_status": "posted",
   "slot": "1",
   "slot_time": "12:00",
+  "ai_imagery": false,
   "placeholders": [],
-  "built": "2026-11-14T14:33:54-05:00",
+  "built": "2026-11-30T10:27:35-05:00",
   "files": {
     "cover.jpg": "2fe3b40f3d2f287b8df5cbf6aeddc26859badd842666cd6e2dcaf8f43dae8bae",
-    "kit/README.md": "edade371c36461e4e4443fd28e20afc66bba96e9adcdbd0690bd03c079924036",
-    "kit/index.html": "7b3414311c54fcbb9b407fc1fa85a414d55f7f690f5e49d35d9f65ffa8effaef",
+    "kit/README.md": "e43c1f8830c8ee1226fe0c1bc35252f15e47ae4386495ffab8a59727e54de1ff",
+    "kit/index.html": "606a1041416494242c035bc24cfb36a42fa932fd0d4ce1bca00f4d8f2c22a33b",
     "kit/instagram_caption.txt": "b7a5f098c962cd2a77717b2379f65785776fbdc70fdcc00b196508d2f5c1b789",
     "kit/tiktok_caption.txt": "83026627bb3e82637e65e89b5e99c9dad25c2af172789685a737e61d51ea7601",
     "reel.mp4": "97a53134da79bbf853114ffd465a4486628d54ff39be5938d9616866336897cf",
@@ -21,6 +22,14 @@
     "slides/05.jpg": "2e3e3c4a871bbeab408667d595e010770263efdd77d98803ec7f91093fc62f51",
     "slides/06.jpg": "532c72bf9dc43a16d6f566c215f693c71a7d569e3a32e544c600a78552d25ba7",
     "slides/07.jpg": "a80a2307bef94ae86c2756afb416b20cf92a2b5b17fd8de1857a44ba2b3346d3",
-    "slides.zip": "230bcfcbaf8b995ffab80fd3dedec7b9c1e9ccfee7c999696dc5b412726bea88"
+    "slides.zip": "230bcfcbaf8b995ffab80fd3dedec7b9c1e9ccfee7c999696dc5b412726bea88",
+    "v9/reel.mp4": "97a53134da79bbf853114ffd465a4486628d54ff39be5938d9616866336897cf",
+    "v9/slides/01.jpg": "2fe3b40f3d2f287b8df5cbf6aeddc26859badd842666cd6e2dcaf8f43dae8bae",
+    "v9/slides/02.jpg": "596813fa5cbb6a00f84d9eb6f94e16bff64bcb9c4f0a4bd8a4b6dd65560070fc",
+    "v9/slides/03.jpg": "af32249d3d73d1f19c1e31d2d8effdc5f033f85f48311a0f3fe8f7742518517a",
+    "v9/slides/04.jpg": "e61fd7a8e1369f3778328d49950f46660a63268d4ef5278bd42d9ef59391152c",
+    "v9/slides/05.jpg": "2e3e3c4a871bbeab408667d595e010770263efdd77d98803ec7f91093fc62f51",
+    "v9/slides/06.jpg": "532c72bf9dc43a16d6f566c215f693c71a7d569e3a32e544c600a78552d25ba7",
+    "v9/slides/07.jpg": "a80a2307bef94ae86c2756afb416b20cf92a2b5b17fd8de1857a44ba2b3346d3"
   }
 }

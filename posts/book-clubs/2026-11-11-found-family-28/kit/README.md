@@ -1,6 +1,6 @@
 # Kit: 2026-11-11-found-family-28
 
-Approval: Posted.
+Approval: Review stills (not the TikTok posting file)
 Slot: Thu Nov 12, 12:00 PM ET
 Source: posts/book-clubs/2026-11-11-found-family-28/v8
 Placeholders: none

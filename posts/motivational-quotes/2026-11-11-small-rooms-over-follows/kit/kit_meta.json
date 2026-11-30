@@ -5,12 +5,13 @@
   "review_status": "posted",
   "slot": "3",
   "slot_time": "21:00",
+  "ai_imagery": false,
   "placeholders": [],
-  "built": "2026-11-14T14:33:54-05:00",
+  "built": "2026-11-30T10:27:35-05:00",
   "files": {
     "cover.jpg": "ddcedc1785231c17949306f416ac98d5a08ed392a25ac0c6a691c1ebe876aed5",
-    "kit/README.md": "108601f5c4519e3d4da364ca8dcce2b8f70d4bcc57d88f894ff8deef3df6ebdd",
-    "kit/index.html": "1548cf61aff288319649291be1cbc1ae4be21d32be9a87752b274a13ef5e1e49",
+    "kit/README.md": "8966b76fb3f275d2f0ac432e109ae699b49e38e06cf6add1335864b9250e63ee",
+    "kit/index.html": "802c6da1f56700217945822076679aa45a0a7aaae41c984e1c940fd4daffea82",
     "kit/instagram_caption.txt": "671f93bf90dded5f43c303f93f87580ffd61aec7951c6c6de765b88869420260",
     "kit/tiktok_caption.txt": "7ffc61963d60325c79989c8cebf0d63089ff2b4e882b6e8b4b8904c5d8934dba",
     "reel.mp4": "6d043895f178a929f5587ed41bda6006f8ddda05059b349f232364bdf523edcb",
@@ -20,6 +21,13 @@
     "slides/04.jpg": "2eb1cb1737d904365fe66c266716d1e38b6a105ac1987910dec2f5c5726ef326",
     "slides/05.jpg": "d4e8712f5495dd89b1144fce015d5ac7a4858caaf183a1f3c1b4c4d320fb9256",
     "slides/06.jpg": "273ab59c67ecb9bddcbb98b34c7320eaffb6dd8bd6016364bdd939eaf4db6dd7",
-    "slides.zip": "1fa7f71c2ecbc4e644f630610edb58fb6e410c475c074d16fe5653b47a0d7c84"
+    "slides.zip": "1fa7f71c2ecbc4e644f630610edb58fb6e410c475c074d16fe5653b47a0d7c84",
+    "v8/reel.mp4": "6d043895f178a929f5587ed41bda6006f8ddda05059b349f232364bdf523edcb",
+    "v8/slides/01.jpg": "ddcedc1785231c17949306f416ac98d5a08ed392a25ac0c6a691c1ebe876aed5",
+    "v8/slides/02.jpg": "fb88135614a3b2cc48af4d3930b431be19eeb2c9c8fd77bcf2cdc05833d02d15",
+    "v8/slides/03.jpg": "1a1af854ec895f96d23ea4c0980a74476d37c58a85405696d9c76950e135cd13",
+    "v8/slides/04.jpg": "2eb1cb1737d904365fe66c266716d1e38b6a105ac1987910dec2f5c5726ef326",
+    "v8/slides/05.jpg": "d4e8712f5495dd89b1144fce015d5ac7a4858caaf183a1f3c1b4c4d320fb9256",
+    "v8/slides/06.jpg": "273ab59c67ecb9bddcbb98b34c7320eaffb6dd8bd6016364bdd939eaf4db6dd7"
   }
 }

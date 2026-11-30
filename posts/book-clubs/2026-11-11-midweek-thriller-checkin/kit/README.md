@@ -1,6 +1,6 @@
 # Kit: 2026-11-11-midweek-thriller-checkin
 
-Approval: Posted.
+Approval: Review stills (not the TikTok posting file)
 Slot: Wed Nov 11, 5:00 PM ET
 Source: posts/book-clubs/2026-11-11-midweek-thriller-checkin/v8
 Placeholders: none

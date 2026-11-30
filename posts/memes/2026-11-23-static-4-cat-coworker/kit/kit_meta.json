@@ -2,7 +2,7 @@
   "post": "memes/2026-11-23-static-4-cat-coworker",
   "format": "native-reel",
   "version": "v2",
-  "review_status": "review",
+  "review_status": "ready",
   "slot": "2",
   "slot_time": "19:00",
   "ai_imagery": true,
@@ -16,11 +16,11 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-11-30T10:27:28-05:00",
+  "built": "2026-11-30T10:36:32-05:00",
   "files": {
     "cover.jpg": "3c601a19fc82752cc50ef9cac2a3bda56687141cc2935dccd887f892888ac92d",
-    "kit/README.md": "54cb62c771a2e1299954536bae6f477507070b2bf6beb716b99095bee617dbdd",
-    "kit/index.html": "3f00535d800aafb3eaeb1f46f175c0d4de919acb918cc6946996ea970e7046b7",
+    "kit/README.md": "924f74cec95f239bd69ad909dd87873fd5eaacf08c2188f92be62b1e87d1c7c4",
+    "kit/index.html": "f67c62daa287486089352edcf8f2b63ba65c90f36297d2ae88c1a5c1f273b61b",
     "kit/instagram_caption.txt": "0615c924731de456f6de8b1663c6723589387e7490bfa50224cfbf45c862b34d",
     "kit/snapchat_caption.txt": "d2adca6deb3b4890d6ccc76aeafe37014386e6287f04a88efa784c773bd6b76f",
     "kit/tiktok_caption.txt": "1956b3cf6054674893f4c030afccdfad8494dffe21d771d535fe51c3aa803033",

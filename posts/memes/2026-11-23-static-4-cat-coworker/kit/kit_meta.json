@@ -1,8 +1,8 @@
 {
   "post": "memes/2026-11-23-static-4-cat-coworker",
   "format": "native-reel",
-  "version": "v2",
-  "review_status": "ready",
+  "version": "v3",
+  "review_status": "review",
   "slot": "2",
   "slot_time": "19:00",
   "ai_imagery": true,
@@ -16,18 +16,14 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-11-30T10:36:32-05:00",
+  "built": "2026-11-30T15:00:59-05:00",
   "files": {
-    "cover.jpg": "3c601a19fc82752cc50ef9cac2a3bda56687141cc2935dccd887f892888ac92d",
-    "kit/README.md": "924f74cec95f239bd69ad909dd87873fd5eaacf08c2188f92be62b1e87d1c7c4",
-    "kit/index.html": "f67c62daa287486089352edcf8f2b63ba65c90f36297d2ae88c1a5c1f273b61b",
-    "kit/instagram_caption.txt": "0615c924731de456f6de8b1663c6723589387e7490bfa50224cfbf45c862b34d",
-    "kit/snapchat_caption.txt": "d2adca6deb3b4890d6ccc76aeafe37014386e6287f04a88efa784c773bd6b76f",
-    "kit/tiktok_caption.txt": "1956b3cf6054674893f4c030afccdfad8494dffe21d771d535fe51c3aa803033",
-    "kit/youtube_description.txt": "8abc8b95ffc665244893197e020db9972e42c132f38ed9f455d689a0fc88f231",
-    "kit/youtube_title.txt": "d29c5ddb71c775d3c694a4beb6b56c26bde3e13c77b659242f582644e99c6361",
-    "reel.mp4": "d09f4b3a9ea7a5a9ab7987b15b926a3ef9063e8798a4ff16666b437888fb3bf0",
-    "still.png": "7f42fdfc933cae6720c5574103f94d635ad55497f505e415e9b6fab6d836513e",
-    "still_4x5.png": "cc65c4d5f8c966a30336458b25525a11760453ac7544f13dbdc2a3c6732c9891"
+    "kit/README.md": "83ae1334bb637474538576a56694451bda9f0f0512ede3b640cb3aba32dba7a3",
+    "kit/index.html": "e699981879c0309e591ffe5106da9a5fda328eb7bc40e1c07249a929da5853f4",
+    "kit/instagram_caption.txt": "33aaccc89a1918bafe6fe315978718d7278eaed287ae7a9fca3fbcfc8e778318",
+    "kit/snapchat_caption.txt": "fef4850f65017095869f3b82bc5f93ae4c83d875ec5b48323954661465341cd1",
+    "kit/tiktok_caption.txt": "cfeb8d6fbecba39b118742270753516a042a8315de57a9f8dfc83826b00ab914",
+    "kit/youtube_description.txt": "0295cbd0a0c62535625f735cfd77cfce8a3ef84cf46593bd844ccefa551ee9e4",
+    "kit/youtube_title.txt": "ced715a28db1303f75fa54a98729ffa9b2defa21d4b8cb3bd14d7278fb7150e5"
   }
 }

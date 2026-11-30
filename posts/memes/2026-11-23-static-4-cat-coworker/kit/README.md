@@ -2,7 +2,7 @@
 
 Approval: Ready: cleared by Commander for this slot (one kit for TikTok, Instagram and Snapchat, same asset).
 Slot: Wed Dec 2, 7:00 PM ET
-Source: posts/memes/2026-11-23-static-4-cat-coworker/v4
+Source: posts/memes/2026-11-23-static-4-cat-coworker/v5
 Placeholders: none
 
 ## TikTok caption

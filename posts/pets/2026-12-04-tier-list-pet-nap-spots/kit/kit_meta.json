@@ -2,13 +2,13 @@
   "post": "pets/2026-12-04-tier-list-pet-nap-spots",
   "format": "native-reel",
   "version": "v1",
-  "review_status": "ready",
+  "review_status": "review",
   "slot": "2",
   "slot_time": "19:00",
   "ai_imagery": true,
   "snapchat": {
     "caption_source": "post.md",
-    "reel_seconds": 16.5,
+    "reel_seconds": 20.5,
     "over_60s": false
   },
   "youtube": {
@@ -16,15 +16,15 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-11-30T11:47:24-05:00",
+  "built": "2026-11-30T15:44:10-05:00",
   "files": {
-    "kit/README.md": "14c0146879a1cacb522d655622a4f5abc274962e07e8642f7d09804290478e74",
-    "kit/index.html": "1a57ab472fa312536439f5c6e4b8e22d668f9a347bcce01701503d82893f553b",
+    "kit/README.md": "f8a17e90bd92eb5262c27d6bb2ccf80db8fa1120e38354fe1146576cb87bdd53",
+    "kit/index.html": "ee5a004dbbdd7bda9fbd5f1e59d3ecb8a0971bd26345389b005ecd301942fcd6",
     "kit/instagram_caption.txt": "ecced6d9d7a934857e861aa17c4f1b168ae0ca2aef97c025fee722284adfc138",
     "kit/snapchat_caption.txt": "59e110c5081a7f9baed0c11cc90ae68349a552d83c789c20a0f0ee1df311215b",
     "kit/tiktok_caption.txt": "ecced6d9d7a934857e861aa17c4f1b168ae0ca2aef97c025fee722284adfc138",
     "kit/youtube_description.txt": "ab054069f6a38132fe8472e2240f262bc6e92080b4ea72ded87ea3bb611f8264",
     "kit/youtube_title.txt": "deb2176ac346b18c68b34704bdd46650b8f29c2c5785e0eb9b8d1bf8bb7b7472",
-    "reel.mp4": "eca7168390763111fe5da9f808782f1a21d0655cc1ac35c12543518ba9cff55e"
+    "reel.mp4": "8851fc515f49474b07e9a43c6ef36f5743e59f5ad061274d2d0f6a7008a42ea6"
   }
 }

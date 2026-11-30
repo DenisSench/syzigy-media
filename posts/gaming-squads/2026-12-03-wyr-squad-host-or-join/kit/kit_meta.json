@@ -2,7 +2,7 @@
   "post": "gaming-squads/2026-12-03-wyr-squad-host-or-join",
   "format": "native-reel",
   "version": "v1",
-  "review_status": "ready",
+  "review_status": "review",
   "slot": "1",
   "slot_time": "12:00",
   "ai_imagery": false,
@@ -16,15 +16,15 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-11-30T15:00:07-05:00",
+  "built": "2026-11-30T15:44:08-05:00",
   "files": {
-    "kit/README.md": "8e6430df636a1f31fb19f9bcf69c3d3b6d32938a769f1c1840840273aa4251bd",
-    "kit/index.html": "6463de5def4725840a2fd809c65b920600fecdc8c6ac339f69f59471d3ddccfc",
+    "kit/README.md": "27d56fabedb03933d7200d612ab0ec224db495e253ca8e2870fe3368150a2335",
+    "kit/index.html": "1c6d00672fe82ba001ee0b1a5a31b9b9ae3c8dcf8fa895da781ef95432fc67a0",
     "kit/instagram_caption.txt": "3b15853f7ecaae7922c556a28d3379a6a21ffe0a0ffca46c5f460a7076d9fa27",
     "kit/snapchat_caption.txt": "3a3e966318f8c7601742eb2d8a7047fe2e97e13143a44dc2573d9adbfd3a5732",
     "kit/tiktok_caption.txt": "3b15853f7ecaae7922c556a28d3379a6a21ffe0a0ffca46c5f460a7076d9fa27",
     "kit/youtube_description.txt": "f10430180c2788a539a9d77d7c9ba688df3ceba06acbe7972123e2c8fdc65a39",
     "kit/youtube_title.txt": "c1daac48186ed122742bff8f0c41608adcde8b93f4c9eccba62244ecd47e2a6b",
-    "reel.mp4": "8974be1971224ec0183cb3d014c953af6309108a81616305a87bc59887fda8e8"
+    "reel.mp4": "1b601cf706ba102eb77edbc7125a761e868fd3798a1ed8f0f78aa1df26c2f5b6"
   }
 }

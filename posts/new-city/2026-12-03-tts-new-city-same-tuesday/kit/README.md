@@ -1,6 +1,6 @@
 # Kit: 2026-12-03-tts-new-city-same-tuesday
 
-Approval: Ready: cleared by Commander for this slot (one kit for TikTok, Instagram and Snapchat, same asset).
+Approval: In review: NOT approved yet. Do not post.
 Slot: Thu Dec 3, 7:00 PM ET
 Source: posts/new-city/2026-12-03-tts-new-city-same-tuesday/v1
 Placeholders: none

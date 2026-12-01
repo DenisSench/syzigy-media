@@ -2,7 +2,7 @@
   "post": "book-clubs/2026-12-05-photo-dump-book-club-pick",
   "format": "carousel",
   "version": "v1",
-  "review_status": "review",
+  "review_status": "ready",
   "slot": "1",
   "slot_time": "12:00",
   "ai_imagery": true,
@@ -16,11 +16,11 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-01T09:12:26-05:00",
+  "built": "2026-12-01T09:22:24-05:00",
   "files": {
     "cover.jpg": "1b37ce4ac9929ece29243cfe1b477699c9b27588229245d34b8af8b7bb8cc2eb",
     "kit/README.md": "5feef034104d57e35c8e2e1f33d733ea2bb2e985db90dccc7d007188271000ff",
-    "kit/index.html": "3ae0717cba5af480dcecfcb06c0efd5ed07314dc324b79d3a26688767acb0045",
+    "kit/index.html": "4289d499905a448b8d1a8d558ea3645eec48bb3b574214274e0cff080d342f4b",
     "kit/instagram_caption.txt": "33e4ee105b8f1d66595ce4d3fe99fdbeeaed1dbf961ae62b333bceb8fa374831",
     "kit/snapchat_caption.txt": "0723dd99ce4da4c69dec3725ee3d8c5db23f80a711c65ad2fb6df8565cc86df7",
     "kit/tiktok_caption.txt": "78f61c5289f7fc82bb161c8f6e2e9c808dce1fc51c09291c803ed308a8a243fb",

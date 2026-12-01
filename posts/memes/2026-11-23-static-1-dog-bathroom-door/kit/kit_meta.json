@@ -2,7 +2,7 @@
   "post": "memes/2026-11-23-static-1-dog-bathroom-door",
   "format": "native-reel",
   "version": "v2",
-  "review_status": "review",
+  "review_status": "ready",
   "slot": "2",
   "slot_time": "19:00",
   "ai_imagery": true,
@@ -16,11 +16,11 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-01T09:01:29-05:00",
+  "built": "2026-12-01T09:22:24-05:00",
   "files": {
     "cover.jpg": "f3e22a7d9628d12e8916ec5a56a7d71838f3731fe0bf3df503c819b4b2ef8ee4",
-    "kit/README.md": "13af8c31bf377a4cc697ae57383853497d9582700f68f03fc9e6d017a20fc808",
-    "kit/index.html": "79a51bc21a6afa0c44653463f11bf3285b6b759f4337bbd3554f82ea6cc58545",
+    "kit/README.md": "dbfa414c2555fb1818694d4fed9908d803e6a7576597852a6dd390d77c571b1b",
+    "kit/index.html": "8c45ffb56279f19f8eba9f2a2ec269b38f6b52c2008a7e81cbfea53bb1d81b77",
     "kit/instagram_caption.txt": "379f4393067d6189559a3e6ff47e616834cf17c793f6e2295338a14b689a32ea",
     "kit/snapchat_caption.txt": "92a2f561addad9c2f40fcd04f1f318e0d8934f1443daa7d27a22dbdfa5dc9196",
     "kit/tiktok_caption.txt": "c89dd0b68fa4db63d9a7fecad011a4c969b71a2cdaef77d9f042b3564fc82f22",

@@ -1,6 +1,6 @@
 # Kit: 2026-11-23-static-1-dog-bathroom-door
 
-Approval: In review: NOT approved yet. Do not post.
+Approval: Ready: cleared by Commander for this slot (one kit for TikTok, Instagram and Snapchat, same asset).
 Slot: Sun Dec 6, 7:00 PM ET
 Source: posts/memes/2026-11-23-static-1-dog-bathroom-door/v2
 Placeholders: none

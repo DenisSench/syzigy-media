@@ -1,6 +1,6 @@
 # Kit: 2026-12-05-text-message-new-city-chat
 
-Approval: In review: NOT approved yet. Do not post.
+Approval: Ready: cleared by Commander for this slot (one kit for TikTok, Instagram and Snapchat, same asset).
 Slot: Sat Dec 5, 7:00 PM ET
 Source: posts/new-city/2026-12-05-text-message-new-city-chat/v1
 Placeholders: none

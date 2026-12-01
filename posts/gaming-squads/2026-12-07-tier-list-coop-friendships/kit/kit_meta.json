@@ -2,7 +2,7 @@
   "post": "gaming-squads/2026-12-07-tier-list-coop-friendships",
   "format": "native-reel",
   "version": "v1",
-  "review_status": "review",
+  "review_status": "ready",
   "slot": "1",
   "slot_time": "12:00",
   "ai_imagery": true,
@@ -16,11 +16,11 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-01T09:12:27-05:00",
+  "built": "2026-12-01T09:22:25-05:00",
   "files": {
     "cover.jpg": "b1b634d7f7e6c674d4ec2542ea96dc5e90897fe33ec24cb30071db59f5c50f98",
-    "kit/README.md": "4046d149a1271fce9a0ff0283e6910e070bc7d3de34e067619911c89975fd680",
-    "kit/index.html": "8c3a34510347b2d3bf420f12c0a7e039d54a6e573b405a41acb6152833b7d1d0",
+    "kit/README.md": "0d5ec7941f71acd2ae265db0ef66ef70ac886a0d62ea0559a4aced080bfe6408",
+    "kit/index.html": "e6f7e33bd847b6de0f138e495d21b0895df68a609ec0ab8f99d27d45e69cffd0",
     "kit/instagram_caption.txt": "cac904b6497192f6356658a61d2446ab6b5987d590f83f4dbecfbe617bcd905c",
     "kit/snapchat_caption.txt": "f8ed6b000a98304e34063ddad3e2f0c352c2e35b28cc920253f566c892d88e54",
     "kit/tiktok_caption.txt": "d66226ec80776c03d89ec063852d54a6008a70d2b39b6fb5447997d9aa3f72d1",

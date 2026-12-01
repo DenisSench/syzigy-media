@@ -1101,6 +1101,67 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:approve-quiz-lfg-became-weekly@syzigy-media.vijostudio.com
+DTSTAMP:20261201T140608Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261206T090000
+DTEND;TZID=America/New_York:20261206T091500
+SUMMARY:Approve: Quiz: signs a one-off LFG or pickup group became your week
+ ly friend night
+DESCRIPTION:quiz-lfg-became-weekly is 'Approve' and is due 2026-12-07 19:00
+  ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\, Inst
+ agram and Snapchat. Approve or skip it in the Commander chat (or the dashb
+ oard Approve button).\nKit: https://syzigy-media.vijostudio.com/posts/gami
+ ng-squads/2026-12-07-quiz-lfg-became-weekly/kit/\nDashboard: https://syzig
+ y-media.vijostudio.com/cal-tn3d5sy2/#overview
+URL:https://syzigy-media.vijostudio.com/posts/gaming-squads/2026-12-07-quiz
+ -lfg-became-weekly/kit/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Approve: Quiz: signs a one-off LFG or pickup group became your 
+ weekly friend night in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Approve: Quiz: signs a one-off LFG or pickup group became your 
+ weekly friend night in 5 min
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:approve-tier-list-coop-friendships@syzigy-media.vijostudio.com
+DTSTAMP:20261201T140608Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261206T090000
+DTEND;TZID=America/New_York:20261206T091500
+SUMMARY:Approve: Ranking co-op games by how fast they end friendships
+DESCRIPTION:tier-list-coop-friendships is 'Approve' and is due 2026-12-07 1
+ 2:00 ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\, 
+ Instagram and Snapchat. Approve or skip it in the Commander chat (or the d
+ ashboard Approve button).\nKit: https://syzigy-media.vijostudio.com/posts/
+ gaming-squads/2026-12-07-tier-list-coop-friendships/kit/\nDashboard: https
+ ://syzigy-media.vijostudio.com/cal-tn3d5sy2/#overview
+URL:https://syzigy-media.vijostudio.com/posts/gaming-squads/2026-12-07-tier
+ -list-coop-friendships/kit/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Approve: Ranking co-op games by how fast they end friendships i
+ n 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Approve: Ranking co-op games by how fast they end friendships i
+ n 5 min
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:app-screen-iphone-squad@syzigy-media.vijostudio.com
 DTSTAMP:20261201T135517Z
 SEQUENCE:0
@@ -1180,13 +1241,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tier-list-coop-friendships@syzigy-media.vijostudio.com
-DTSTAMP:20261201T135517Z
-SEQUENCE:0
+DTSTAMP:20261201T140608Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20261207T120000
 DTEND;TZID=America/New_York:20261207T121500
-SUMMARY:[Planned] Ranking co-op games by how fast they end friendships [TT/
- IG/SC/YT]
-DESCRIPTION:Status: Planned\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
+SUMMARY:[Needs you] Ranking co-op games by how fast they end friendships [T
+ T/IG/SC/YT]
+DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
  TikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then pub
  lish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat: h
  and-post the Reel to Spotlight. 1) Download the 9:16 reel to your phone. 2
@@ -1206,26 +1267,26 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Planned] Ranking co-op games by how fast they end friendships 
- [TT/IG/SC/YT] in 30 min
+DESCRIPTION:[Needs you] Ranking co-op games by how fast they end friendship
+ s [TT/IG/SC/YT] in 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Planned] Ranking co-op games by how fast they end friendships 
- [TT/IG/SC/YT] in 5 min
+DESCRIPTION:[Needs you] Ranking co-op games by how fast they end friendship
+ s [TT/IG/SC/YT] in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:quiz-lfg-became-weekly@syzigy-media.vijostudio.com
-DTSTAMP:20261201T135517Z
-SEQUENCE:0
+DTSTAMP:20261201T140608Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20261207T190000
 DTEND;TZID=America/New_York:20261207T191500
-SUMMARY:[Planned] Quiz: signs a one-off LFG or pickup group became your wee
- kly friend night [TT/IG/SC/YT]
-DESCRIPTION:Status: Planned\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
+SUMMARY:[Needs you] Quiz: signs a one-off LFG or pickup group became your w
+ eekly friend night [TT/IG/SC/YT]
+DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
  TikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then pub
  lish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat: h
  and-post the Reel to Spotlight. 1) Download the 9:16 reel to your phone. 2
@@ -1245,14 +1306,14 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Planned] Quiz: signs a one-off LFG or pickup group became your
-  weekly friend night [TT/IG/SC/YT] in 30 min
+DESCRIPTION:[Needs you] Quiz: signs a one-off LFG or pickup group became yo
+ ur weekly friend night [TT/IG/SC/YT] in 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Planned] Quiz: signs a one-off LFG or pickup group became your
-  weekly friend night [TT/IG/SC/YT] in 5 min
+DESCRIPTION:[Needs you] Quiz: signs a one-off LFG or pickup group became yo
+ ur weekly friend night [TT/IG/SC/YT] in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT

@@ -1,0 +1,31 @@
+{
+  "post": "gaming-squads/2026-12-07-tier-list-coop-friendships",
+  "format": "native-reel",
+  "version": "v1",
+  "review_status": "review",
+  "slot": "1",
+  "slot_time": "12:00",
+  "ai_imagery": true,
+  "snapchat": {
+    "caption_source": "post.md",
+    "reel_seconds": 18.0,
+    "over_60s": false
+  },
+  "youtube": {
+    "copy_source": "post.md",
+    "pending": false
+  },
+  "placeholders": [],
+  "built": "2026-12-01T09:06:07-05:00",
+  "files": {
+    "cover.jpg": "b1b634d7f7e6c674d4ec2542ea96dc5e90897fe33ec24cb30071db59f5c50f98",
+    "kit/README.md": "4046d149a1271fce9a0ff0283e6910e070bc7d3de34e067619911c89975fd680",
+    "kit/index.html": "8af2125283ca8040621e5fdfa14b9f085712a681d6a61765c23c32bd33cd10a6",
+    "kit/instagram_caption.txt": "cac904b6497192f6356658a61d2446ab6b5987d590f83f4dbecfbe617bcd905c",
+    "kit/snapchat_caption.txt": "f8ed6b000a98304e34063ddad3e2f0c352c2e35b28cc920253f566c892d88e54",
+    "kit/tiktok_caption.txt": "d66226ec80776c03d89ec063852d54a6008a70d2b39b6fb5447997d9aa3f72d1",
+    "kit/youtube_description.txt": "9f102041f025c58701e5a971e7f80f8211d83c29c3d0305fa488386f8deefe34",
+    "kit/youtube_title.txt": "965a8bda2a0e0cf9e00a48db5918d781004160baa3781e54372b2f070f005a54",
+    "reel.mp4": "5aed263b187f4bd0185a829fc88d4b5f8faf085cf545f2b48cbf217098eb87b6"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "post": "gaming-squads/2026-12-07-quiz-lfg-became-weekly",
+  "format": "native-reel",
+  "version": "v1",
+  "review_status": "review",
+  "slot": "2",
+  "slot_time": "19:00",
+  "ai_imagery": true,
+  "snapchat": {
+    "caption_source": "post.md",
+    "reel_seconds": 26.2,
+    "over_60s": false
+  },
+  "youtube": {
+    "copy_source": "post.md",
+    "pending": false
+  },
+  "placeholders": [],
+  "built": "2026-12-01T09:06:07-05:00",
+  "files": {
+    "cover.jpg": "47b757250ea81375ccbb96eae62597a7a2e493c0cee190b65a75e3c56ef3bc1a",
+    "kit/README.md": "a41ba9aee787e96216e83b6201072a78c302aab5d2ff9964b1299692d4b896ea",
+    "kit/index.html": "1da262f04e23093ece9632ed1ee770654df1013dc22a250ec17207f4976b3f34",
+    "kit/instagram_caption.txt": "479a1b504d26faac1e21fbf997a30d57b25d05d5b468f3b54220e8022c3894a8",
+    "kit/snapchat_caption.txt": "a602cd7a5e1b0cb682bc7237d83921434f2cc072f1bf52bf48a7e3a2e79c63db",
+    "kit/tiktok_caption.txt": "2f57eb6979b5f46ea6dec7341b9ea62311108b7536a6aed0547061f8c07f73f2",
+    "kit/youtube_description.txt": "654e49f0f6d3f4954fe70c600b81b4d583e1034cc648fbe59db272a92c565269",
+    "kit/youtube_title.txt": "b0c7201c61d652194f8ca4cc46692f1562b0a157ebf84908fc2fa45cd2243e48",
+    "reel.mp4": "cd12a9621c945598370c4b9798d2ed190171ab325bd61a3798273db7930fa047"
+  }
+}

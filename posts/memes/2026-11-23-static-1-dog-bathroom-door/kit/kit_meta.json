@@ -2,7 +2,7 @@
   "post": "memes/2026-11-23-static-1-dog-bathroom-door",
   "format": "native-reel",
   "version": "v2",
-  "review_status": "ready",
+  "review_status": "review",
   "slot": "2",
   "slot_time": "19:00",
   "ai_imagery": true,
@@ -16,16 +16,16 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-11-30T10:30:50-05:00",
+  "built": "2026-12-01T09:01:29-05:00",
   "files": {
     "cover.jpg": "f3e22a7d9628d12e8916ec5a56a7d71838f3731fe0bf3df503c819b4b2ef8ee4",
-    "kit/README.md": "535b687748f6bba0a753f8c8fbecf4d19da43aed2a23af42c64a8d94c10f41c3",
-    "kit/index.html": "25755809c62366f9f85694610286a900f3660d3492c297763f3255bd52f4eb46",
-    "kit/instagram_caption.txt": "e5a38b48c551af812b3f80058236b7adb18691b20fa58e5a0266838ee07e2496",
-    "kit/snapchat_caption.txt": "b7f464a414bd9370dc147a13023f6fa7cb2dc00b93387d33afdaf1b0706c1c2c",
-    "kit/tiktok_caption.txt": "7cf9603bed89d4001f921b512d2b917b3df61fbba3b91a56bc7e87f15440919e",
-    "kit/youtube_description.txt": "fa045626e58e944a1227bc30eab0c0b822a6bb829caac62f1397c21cb337447f",
-    "kit/youtube_title.txt": "30f3cc34c62856f6320c93289379d828331a41072165558222d73b9e7d60ed5d",
+    "kit/README.md": "13af8c31bf377a4cc697ae57383853497d9582700f68f03fc9e6d017a20fc808",
+    "kit/index.html": "79a51bc21a6afa0c44653463f11bf3285b6b759f4337bbd3554f82ea6cc58545",
+    "kit/instagram_caption.txt": "379f4393067d6189559a3e6ff47e616834cf17c793f6e2295338a14b689a32ea",
+    "kit/snapchat_caption.txt": "92a2f561addad9c2f40fcd04f1f318e0d8934f1443daa7d27a22dbdfa5dc9196",
+    "kit/tiktok_caption.txt": "c89dd0b68fa4db63d9a7fecad011a4c969b71a2cdaef77d9f042b3564fc82f22",
+    "kit/youtube_description.txt": "d27b4e2d823af8b94fbbe5ad152a5b018d34bbed4616535c219df528ac43ad3a",
+    "kit/youtube_title.txt": "9417a0cef5735165aef72f6197d81e4cbff458a5daa423735ccd46ba41b15295",
     "reel.mp4": "4e52c28e8f8e4e80b2d590ff8be71d15b3cae8b9291dbba8474779860c816467",
     "still.png": "97ccaeda5ec10bf6449c7417680df602cf9b626232291437287d29f2647334c3"
   }

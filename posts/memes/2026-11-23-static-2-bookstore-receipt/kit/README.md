@@ -1,7 +1,7 @@
 # Kit: 2026-11-23-static-2-bookstore-receipt
 
 Approval: In review: NOT approved yet. Do not post.
-Slot: Mon Nov 23, time TBD
+Slot: Tue Dec 8, 7:00 PM ET
 Source: posts/memes/2026-11-23-static-2-bookstore-receipt/v1
 Placeholders: none
 

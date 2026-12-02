@@ -1,32 +1,32 @@
 # Kit: 2026-11-25-static-7-dog-guarding-oven
 
 Approval: In review: NOT approved yet. Do not post.
-Slot: Wed Nov 25, 12:00 PM ET
+Slot: Thu Dec 10, 12:00 PM ET
 Source: posts/memes/2026-11-25-static-7-dog-guarding-oven/v1
 Placeholders: none
 
 ## TikTok caption
 
 ```
-The turkey has not been left alone since 6 AM
+My dog guarding the oven like it owes him money.
 Find your people on Syzigy. Link in bio.
 
-#thanksgiving #dogsoftiktok #petlife #petsoftiktok #syzigy
+#petlife #dogsoftiktok #petsoftiktok #memes #syzigy
 ```
 
 ## Instagram caption
 
 ```
-The turkey has not been left alone since 6 AM
+My dog guarding the oven like it owes him money.
 Find your people on Syzigy. Link in bio.
 
-#thanksgiving #dogsoftiktok #petlife #syzigy
+#petlife #dogsoftiktok #petsoftiktok #syzigy
 ```
 
 ## Snapchat caption (post.md)
 
 ```
-The turkey has not been left alone since 6 AM. Find your people on Syzigy - link in bio. #thanksgiving #dogsoftiktok #syzigy
+My dog guarding the oven like it owes him money. Find your people on Syzigy - link in bio. #petlife #dogsoftiktok #syzigy
 ```
 
 ## YouTube Shorts (from post.md)
@@ -34,12 +34,12 @@ The turkey has not been left alone since 6 AM. Find your people on Syzigy - link
 **Title**
 
 ```
-The turkey has not been left alone since 6 AM #Shorts
+My dog guarding the oven like it owes him money #Shorts
 ```
 
 **Description**
 
 ```
-The turkey has not been left alone since 6 AM
+My dog guarding the oven like it owes him money.
 Find your people on Syzigy. Link in channel.
 ```

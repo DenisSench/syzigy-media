@@ -5,7 +5,7 @@
   "review_status": "review",
   "slot": "2",
   "slot_time": "19:00",
-  "ai_imagery": false,
+  "ai_imagery": true,
   "snapchat": {
     "caption_source": "post.md",
     "reel_seconds": 28.5,
@@ -16,10 +16,10 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-02T12:27:29-05:00",
+  "built": "2026-12-02T12:34:20-05:00",
   "files": {
     "kit/README.md": "99cdc012698ab353675f4204f0c3a2f2b30c8f817470154dc7c016eec66ffc0a",
-    "kit/index.html": "2eb70aa31f4d04447da22867c5d1eafd1b22e280304085652fb319fdcc91455c",
+    "kit/index.html": "ca9f3e33d67a3cfc6355734da8ceb909b2413fd384083a836296a4752c73956c",
     "kit/instagram_caption.txt": "ae9745425fcc77061abe647f052c2d10c476e05b14f6eda5fdffd63396b8e123",
     "kit/snapchat_caption.txt": "57b46e55569acdd9dedb0e9745a490f2e65444c37ca5e61c0db4242b889380f8",
     "kit/tiktok_caption.txt": "74abda99fb81cbe6dd07b366854b7daed8dcc19f6e429ffdb517eae80128b393",

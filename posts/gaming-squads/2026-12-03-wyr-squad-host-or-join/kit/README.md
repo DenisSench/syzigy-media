@@ -1,8 +1,8 @@
 # Kit: 2026-12-03-wyr-squad-host-or-join
 
-Approval: Download reel.mp4 (9:16, 1.7 MB)
+Approval: Download reel.mp4 (9:16, 1.5 MB)
 Slot: Thu Dec 3, 12:00 PM ET
-Source: posts/gaming-squads/2026-12-03-wyr-squad-host-or-join/v2
+Source: posts/gaming-squads/2026-12-03-wyr-squad-host-or-join/v3
 Placeholders: none
 
 ## TikTok caption

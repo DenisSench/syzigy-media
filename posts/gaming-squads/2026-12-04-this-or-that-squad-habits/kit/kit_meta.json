@@ -1,7 +1,7 @@
 {
   "post": "gaming-squads/2026-12-04-this-or-that-squad-habits",
   "format": "native-reel",
-  "version": "v2",
+  "version": "v3",
   "review_status": "review",
   "slot": "1",
   "slot_time": "12:00",
@@ -16,15 +16,15 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-02T12:34:15-05:00",
+  "built": "2026-12-02T12:53:57-05:00",
   "files": {
-    "kit/README.md": "0b5c1ed41f7dbc08c94c16e421c258b1a79fda90242d9975ddf8edbc6617c22d",
-    "kit/index.html": "1a5e37851f276191eff94a1d809807b8e06f9d55a6e07cba3d06471553ad1d7f",
+    "kit/README.md": "55a5d0a9b1b99e2b50ee24263d9ce39f9885aa74c1d5b2d22ee3d9c51c7ce17c",
+    "kit/index.html": "23aafcff82c17f99895c14968eb8321fa7ebcfd1f540790f6ecf028bbcd1d896",
     "kit/instagram_caption.txt": "6540cbebfbf542260506164425718b02c9ee3c287f6ccc62e98216d5a3e3035b",
     "kit/snapchat_caption.txt": "216210fd1fa7b509533bf9ebfe5f71845ccf7e077a8ef33a1ca5eb0a23b43d86",
     "kit/tiktok_caption.txt": "de014ee360c1303d9d443e523ecfa50d75942646a1bd588ae38e90a76e5f381b",
     "kit/youtube_description.txt": "af242b4fa7317b18711465447792b2bae583d8931a7979469b153f1a929a02b0",
     "kit/youtube_title.txt": "f13a4ad8ae92ca4b8a7fca14d37128ed8a76613d0dbffeb204a8d0d81885f597",
-    "reel.mp4": "6ce47f1569ae9266ad5ff254edd75412998c2444b8df8c808d97d4edd99c1144"
+    "reel.mp4": "bc455d8a88a825525d2f86e9da5a56dace17b466ad249640af9a07c36fb4f565"
   }
 }

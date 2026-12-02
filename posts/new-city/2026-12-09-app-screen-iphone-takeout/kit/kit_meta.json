@@ -1,7 +1,7 @@
 {
   "post": "new-city/2026-12-09-app-screen-iphone-takeout",
   "format": "native-reel",
-  "version": "v2",
+  "version": "v3",
   "review_status": "review",
   "slot": "1",
   "slot_time": "12:00",
@@ -16,15 +16,15 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-02T12:34:19-05:00",
+  "built": "2026-12-02T12:53:56-05:00",
   "files": {
-    "kit/README.md": "2d6a7be52559f510c6f08248f67fa04be3b55f35e5e2663a5e7b7a228f0b902d",
-    "kit/index.html": "ed9f46f8b9d982b501080506f1123e2c106d4895b3478f685eae0fbcc365ff80",
+    "kit/README.md": "9d2b1e66f9f98e58759a011eae6ece99fd707e0bad235c25cc12d1ba43a29d98",
+    "kit/index.html": "87a62c02b2b4b18ea6dcc5fc4a01c80ad4ae1e22ba26b6c6b8bf527af7c209db",
     "kit/instagram_caption.txt": "db266968466aa350a76d1e173884d0a54e94525d757bf38da6462c6f744ff47e",
     "kit/snapchat_caption.txt": "b2624937a68ceeca9121a2919343af92bd0d19bf498e1d929a15909197f798aa",
     "kit/tiktok_caption.txt": "d8683f8f2a90d16dd82185e899e32e30e05d96ac8d42a78949566059c3042774",
     "kit/youtube_description.txt": "1253781a85a1fa25944d28a27deaa16d12c05e7fd589b0db693b5af87d2785ea",
     "kit/youtube_title.txt": "428d878a5564c84924078f8714820d156b96f72b4ee88af1843f4565c735f749",
-    "reel.mp4": "27aa5b211dcfa01a3b6ca48b11f4f9440266118b48240d41a2a2c9f7a280e94d"
+    "reel.mp4": "18dfdb3496f3e86657063b0fdc9539e65538cd4cb0d8135bc4ded446cdd1b37c"
   }
 }

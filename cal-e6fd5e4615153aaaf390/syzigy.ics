@@ -677,35 +677,32 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tts-solo-queue-found-them@syzigy-media.vijostudio.com
-DTSTAMP:20261202T173459Z
-SEQUENCE:9
+DTSTAMP:20261202T202017Z
+SEQUENCE:10
 DTSTART;TZID=America/New_York:20261202T120000
 DTEND;TZID=America/New_York:20261202T121500
-SUMMARY:[Partly: YT] I kept getting matched with the same three people. [TT
- /IG/SC/YT]
-DESCRIPTION:Status: Missing: YT\nPlatforms: TikTok+Instagram+Snapchat+YouTu
- be\nTikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then
-  publish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapcha
- t: posted.\nYouTube Shorts: hand-post the same 9:16 reel from the kit. Tit
- le and description are in the kit's YouTube Shorts section when Ella has w
- ritten a ### YouTube block\; otherwise copy is pending.\n\nKit: https://sy
- zigy-media.vijostudio.com/posts/gaming-squads/2026-12-02-tts-solo-queue-fo
- und-them/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn3d5sy2
- /#overview
+SUMMARY:[Posted] I kept getting matched with the same three people. [TT/IG/
+ SC/YT]
+DESCRIPTION:Status: Posted\nPlatforms: TikTok+Instagram+Snapchat+YouTube\nT
+ ikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then publ
+ ish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat: po
+ sted.\nYouTube: posted.\n\nKit: https://syzigy-media.vijostudio.com/posts/
+ gaming-squads/2026-12-02-tts-solo-queue-found-them/kit/\nDashboard: https:
+ //syzigy-media.vijostudio.com/cal-tn3d5sy2/#overview
 URL:https://syzigy-media.vijostudio.com/posts/gaming-squads/2026-12-02-tts-
  solo-queue-found-them/kit/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Partly: YT] I kept getting matched with the same three people.
-  [TT/IG/SC/YT] in 30 min
+DESCRIPTION:[Posted] I kept getting matched with the same three people. [TT
+ /IG/SC/YT] in 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Partly: YT] I kept getting matched with the same three people.
-  [TT/IG/SC/YT] in 5 min
+DESCRIPTION:[Posted] I kept getting matched with the same three people. [TT
+ /IG/SC/YT] in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT

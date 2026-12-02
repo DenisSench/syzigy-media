@@ -629,40 +629,40 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:quiz-pet-people-signs@syzigy-media.vijostudio.com
-DTSTAMP:20261130T205241Z
-SEQUENCE:3
+DTSTAMP:20261202T021758Z
+SEQUENCE:4
 DTSTART;TZID=America/New_York:20261201T190000
 DTEND;TZID=America/New_York:20261201T191500
-SUMMARY:[Scheduled] Quiz: how many of these pet-person signs are you? [TT/I
+SUMMARY:[Needs you] Quiz: how many of these pet-person signs are you? [TT/I
  G/SC/YT]
 DESCRIPTION:⚠ One-off time: evening slot under Denis Nov 30 autonomy plan
-  is 19:00 ET\, not 21:00.\nStatus: Scheduled\nPlatforms: TikTok+Instagram+
- Snapchat+YouTube\nTikTok: photo-carousel inbox draft (lands ~2 h before th
- e slot)\, then publish in the app.\nInstagram: hand-post the Reel from the
-  kit.\nSnapchat: hand-post the Reel to Spotlight. 1) Download the 9:16 ree
- l to your phone. 2) Open Snapchat as @syzigyapp\, swipe up from the camera
-  to open Memories\, then the Camera Roll tab\, and pick the video. 3) Tap 
- Send To\, choose Spotlight\, paste the caption and hashtags\, then Post. O
- r on a computer: my.snapchat.com > Upload to Spotlight. Vertical video\, 6
- 0s or less. Caption is in the kit.\nYouTube Shorts: hand-post the same 9:1
- 6 reel from the kit. Title and description are in the kit's YouTube Shorts
-  section when Ella has written a ### YouTube block\; otherwise copy is pen
- ding.\n\nKit: https://syzigy-media.vijostudio.com/posts/pets/2026-12-01-qu
- iz-pet-people-signs/kit/\nDashboard: https://syzigy-media.vijostudio.com/c
- al-tn3d5sy2/#overview
+  is 19:00 ET\, not 21:00.\nStatus: Overdue\nPlatforms: TikTok+Instagram+Sn
+ apchat+YouTube\nTikTok: photo-carousel inbox draft (lands ~2 h before the 
+ slot)\, then publish in the app.\nInstagram: hand-post the Reel from the k
+ it.\nSnapchat: hand-post the Reel to Spotlight. 1) Download the 9:16 reel 
+ to your phone. 2) Open Snapchat as @syzigyapp\, swipe up from the camera t
+ o open Memories\, then the Camera Roll tab\, and pick the video. 3) Tap Se
+ nd To\, choose Spotlight\, paste the caption and hashtags\, then Post. Or 
+ on a computer: my.snapchat.com > Upload to Spotlight. Vertical video\, 60s
+  or less. Caption is in the kit.\nYouTube Shorts: hand-post the same 9:16 
+ reel from the kit. Title and description are in the kit's YouTube Shorts s
+ ection when Ella has written a ### YouTube block\; otherwise copy is pendi
+ ng.\n\nKit: https://syzigy-media.vijostudio.com/posts/pets/2026-12-01-quiz
+ -pet-people-signs/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal
+ -tn3d5sy2/#overview
 URL:https://syzigy-media.vijostudio.com/posts/pets/2026-12-01-quiz-pet-peop
  le-signs/kit/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Scheduled] Quiz: how many of these pet-person signs are you? [
+DESCRIPTION:[Needs you] Quiz: how many of these pet-person signs are you? [
  TT/IG/SC/YT] in 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Scheduled] Quiz: how many of these pet-person signs are you? [
+DESCRIPTION:[Needs you] Quiz: how many of these pet-person signs are you? [
  TT/IG/SC/YT] in 5 min
 TRIGGER:-PT5M
 END:VALARM

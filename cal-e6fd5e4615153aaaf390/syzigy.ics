@@ -551,11 +551,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:approve-static-4-cat-coworker@syzigy-media.vijostudio.com
-DTSTAMP:20261130T150931Z
-SEQUENCE:0
+DTSTAMP:20261202T171236Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20261201T090000
 DTEND;TZID=America/New_York:20261201T091500
-SUMMARY:Approve: My coworker refuses to let me work
+SUMMARY:Approve: Even Sr. Furry wants to join the chat
 DESCRIPTION:static-4-cat-coworker is 'Approve' and is due 2026-12-02 19:00 
  ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\, Insta
  gram and Snapchat. Approve or skip it in the Commander chat (or the dashbo
@@ -568,12 +568,12 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Approve: My coworker refuses to let me work in 30 min
+DESCRIPTION:Approve: Even Sr. Furry wants to join the chat in 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Approve: My coworker refuses to let me work in 5 min
+DESCRIPTION:Approve: Even Sr. Furry wants to join the chat in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
@@ -677,50 +677,50 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tts-solo-queue-found-them@syzigy-media.vijostudio.com
-DTSTAMP:20261130T205241Z
-SEQUENCE:5
+DTSTAMP:20261202T171236Z
+SEQUENCE:6
 DTSTART;TZID=America/New_York:20261202T120000
 DTEND;TZID=America/New_York:20261202T121500
-SUMMARY:[Scheduled] I kept getting matched with the same three people. [TT/
+SUMMARY:[Needs you] I kept getting matched with the same three people. [TT/
  IG/SC/YT]
-DESCRIPTION:Status: Scheduled\nPlatforms: TikTok+Instagram+Snapchat+YouTube
- \nTikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then p
- ublish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat:
-  hand-post the Reel to Spotlight. 1) Download the 9:16 reel to your phone.
-  2) Open Snapchat as @syzigyapp\, swipe up from the camera to open Memorie
- s\, then the Camera Roll tab\, and pick the video. 3) Tap Send To\, choose
-  Spotlight\, paste the caption and hashtags\, then Post. Or on a computer:
-  my.snapchat.com > Upload to Spotlight. Vertical video\, 60s or less. Capt
- ion is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel from the 
- kit. Title and description are in the kit's YouTube Shorts section when El
- la has written a ### YouTube block\; otherwise copy is pending.\n\nKit: ht
- tps://syzigy-media.vijostudio.com/posts/gaming-squads/2026-12-02-tts-solo-
- queue-found-them/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-
- tn3d5sy2/#overview
+DESCRIPTION:Status: Overdue\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
+ TikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then pub
+ lish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat: h
+ and-post the Reel to Spotlight. 1) Download the 9:16 reel to your phone. 2
+ ) Open Snapchat as @syzigyapp\, swipe up from the camera to open Memories\
+ , then the Camera Roll tab\, and pick the video. 3) Tap Send To\, choose S
+ potlight\, paste the caption and hashtags\, then Post. Or on a computer: m
+ y.snapchat.com > Upload to Spotlight. Vertical video\, 60s or less. Captio
+ n is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel from the ki
+ t. Title and description are in the kit's YouTube Shorts section when Ella
+  has written a ### YouTube block\; otherwise copy is pending.\n\nKit: http
+ s://syzigy-media.vijostudio.com/posts/gaming-squads/2026-12-02-tts-solo-qu
+ eue-found-them/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn
+ 3d5sy2/#overview
 URL:https://syzigy-media.vijostudio.com/posts/gaming-squads/2026-12-02-tts-
  solo-queue-found-them/kit/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Scheduled] I kept getting matched with the same three people. 
+DESCRIPTION:[Needs you] I kept getting matched with the same three people. 
  [TT/IG/SC/YT] in 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Scheduled] I kept getting matched with the same three people. 
+DESCRIPTION:[Needs you] I kept getting matched with the same three people. 
  [TT/IG/SC/YT] in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:static-4-cat-coworker@syzigy-media.vijostudio.com
-DTSTAMP:20261202T165305Z
-SEQUENCE:6
+DTSTAMP:20261202T171236Z
+SEQUENCE:7
 DTSTART;TZID=America/New_York:20261202T190000
 DTEND;TZID=America/New_York:20261202T191500
-SUMMARY:[Needs you] My coworker refuses to let me work [TT/IG/SC/YT]
+SUMMARY:[Needs you] Even Sr. Furry wants to join the chat [TT/IG/SC/YT]
 DESCRIPTION:⚠ One-off time: evening slot under Denis Nov 30 autonomy plan
   is 19:00 ET\, not 21:00.\nStatus: Approve\nPlatforms: TikTok+Instagram+Sn
  apchat+YouTube\nTikTok: photo-carousel inbox draft (lands ~2 h before the 
@@ -742,14 +742,14 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] My coworker refuses to let me work [TT/IG/SC/YT] in
-  30 min
+DESCRIPTION:[Needs you] Even Sr. Furry wants to join the chat [TT/IG/SC/YT]
+  in 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] My coworker refuses to let me work [TT/IG/SC/YT] in
-  5 min
+DESCRIPTION:[Needs you] Even Sr. Furry wants to join the chat [TT/IG/SC/YT]
+  in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT

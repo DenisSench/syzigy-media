@@ -1,7 +1,7 @@
 {
   "post": "memes/2026-11-23-static-4-cat-coworker",
   "format": "native-reel",
-  "version": "v6",
+  "version": "v7",
   "review_status": "review",
   "slot": "2",
   "slot_time": "19:00",
@@ -16,17 +16,17 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-02T11:53:05-05:00",
+  "built": "2026-12-02T12:12:35-05:00",
   "files": {
     "cover.jpg": "559352578cacce944ae1af9b39c73dd8a4f2d20734113b0893242fbf9f1f55ee",
-    "kit/README.md": "8036584e79c9e6bdcf44640ee736b357fa56d3a879b9e1ca756528b2e70526ff",
-    "kit/index.html": "5e92cfa13b3785ec282be32868fa03e91bc187488c852dafc447288fdff1f5da",
-    "kit/instagram_caption.txt": "cf7f1da4fd3142ec674e271bc99e2d1553a2d589a363f67c35ff9a09967a9ab4",
-    "kit/snapchat_caption.txt": "e9e7748ee09af10d0d2159173350e1b1ab307f9d118abdd40fbd255d03d56237",
-    "kit/tiktok_caption.txt": "210bf761b3583613518b8858920b9c21eb10d9200f791a8e232658ce870bdcec",
-    "kit/youtube_description.txt": "0b8166ed00f2c61eae7d5e372538738d692f182505c7b8c41f57de7b5ad0940e",
-    "kit/youtube_title.txt": "7ab3cebdb2c14468f1dc956674eeff70d01a5ef03d12bea346f1cc48fa619474",
-    "reel.mp4": "72fc11688ee1bc75f5a4122a2c5efa5ffb9eca679757171235ab7e698cf16fe1",
+    "kit/README.md": "356642436959c6686219318405038c485f525396370f9a902a6eb2508459c567",
+    "kit/index.html": "d3189172703a7908bd7612b8e081feea3eda4a3eb2f30fcaa791a079bca1ae9d",
+    "kit/instagram_caption.txt": "a6bb0fe0019e57d1261e5ea3d64a990fe901fe9e3a1e474868ceb6db90d97c8f",
+    "kit/snapchat_caption.txt": "cea05c62daca576d0d3cbc9a72e0894347509be09fd541e1e4385f96d29fd3ff",
+    "kit/tiktok_caption.txt": "64c25930561e09fd29b83cf1d8cbecdaee32c4b75e8ae95f7ad1a88b7b4e07fc",
+    "kit/youtube_description.txt": "92fef4a989c1b40fcc85ee6b1962ad7140c2897ccfeee45a9340c018329cae5b",
+    "kit/youtube_title.txt": "bbbe8b44408a2ceee79d1d84cf422da426b52edd561adaa147a3f9261f6fd886",
+    "reel.mp4": "7ef7af0f27c602f29b0e79ff59cdd1998b59932a772194478439bc0bd2291a8d",
     "still.png": "b9352246e283fd4befaf599bd669622ca1dbbeef0d4f265f53b07d9c4cab3424",
     "still_4x5.png": "99086126b9ed8e0f06e138387df214cd9349ab4a9dd5dab192aff1e60e7c1cf3"
   }

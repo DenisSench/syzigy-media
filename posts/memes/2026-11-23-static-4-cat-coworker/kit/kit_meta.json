@@ -1,8 +1,8 @@
 {
   "post": "memes/2026-11-23-static-4-cat-coworker",
   "format": "native-reel",
-  "version": "v5",
-  "review_status": "ready",
+  "version": "v6",
+  "review_status": "review",
   "slot": "2",
   "slot_time": "19:00",
   "ai_imagery": true,
@@ -16,18 +16,18 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-11-30T16:00:26-05:00",
+  "built": "2026-12-02T11:53:05-05:00",
   "files": {
     "cover.jpg": "559352578cacce944ae1af9b39c73dd8a4f2d20734113b0893242fbf9f1f55ee",
-    "kit/README.md": "c6528d32cf550a8622d197efc7735babf7e18cd6e0c8ce3f8df67db5f626dab4",
-    "kit/index.html": "daa2e67899abdec78f1e695070f794a905495ca8a8a0739935b79a97e2b3642a",
+    "kit/README.md": "8036584e79c9e6bdcf44640ee736b357fa56d3a879b9e1ca756528b2e70526ff",
+    "kit/index.html": "5e92cfa13b3785ec282be32868fa03e91bc187488c852dafc447288fdff1f5da",
     "kit/instagram_caption.txt": "cf7f1da4fd3142ec674e271bc99e2d1553a2d589a363f67c35ff9a09967a9ab4",
     "kit/snapchat_caption.txt": "e9e7748ee09af10d0d2159173350e1b1ab307f9d118abdd40fbd255d03d56237",
     "kit/tiktok_caption.txt": "210bf761b3583613518b8858920b9c21eb10d9200f791a8e232658ce870bdcec",
     "kit/youtube_description.txt": "0b8166ed00f2c61eae7d5e372538738d692f182505c7b8c41f57de7b5ad0940e",
     "kit/youtube_title.txt": "7ab3cebdb2c14468f1dc956674eeff70d01a5ef03d12bea346f1cc48fa619474",
-    "reel.mp4": "ad49c9fde66237c07703f381fdad9081b4430764cee24795550fcc5a0e1bed68",
-    "still.png": "339f2740d1de64a575162a48fd839e1bce669ba3f59133e05867a2dafd33ff70",
-    "still_4x5.png": "19c2ab87f30fa013767c26917e5c1c4acef500b42ce5361d3dbaeb53e9d97c8f"
+    "reel.mp4": "72fc11688ee1bc75f5a4122a2c5efa5ffb9eca679757171235ab7e698cf16fe1",
+    "still.png": "b9352246e283fd4befaf599bd669622ca1dbbeef0d4f265f53b07d9c4cab3424",
+    "still_4x5.png": "99086126b9ed8e0f06e138387df214cd9349ab4a9dd5dab192aff1e60e7c1cf3"
   }
 }

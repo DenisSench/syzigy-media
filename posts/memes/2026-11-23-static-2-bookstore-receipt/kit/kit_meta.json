@@ -2,7 +2,7 @@
   "post": "memes/2026-11-23-static-2-bookstore-receipt",
   "format": "native-reel",
   "version": "v2",
-  "review_status": "ready",
+  "review_status": "review",
   "slot": "2",
   "slot_time": "19:00",
   "ai_imagery": true,
@@ -16,18 +16,14 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-02T10:32:20-05:00",
+  "built": "2026-12-02T11:54:15-05:00",
   "files": {
-    "cover.jpg": "1bcd7e06ff23c50f396bb2523fc6df87ce58bae994ab9f029b958f93c6ed531a",
-    "kit/README.md": "4b5f647d358911303bfbb74392b6a80dffe0f34aafe85fb4c47d8fe0179406a5",
-    "kit/index.html": "fb1232e69959dc7e8e55addfd6cd4fb061aeec5a201e3aed721b4eaaeee1f4c0",
+    "kit/README.md": "1293c8dc3eaae49e58cf39e4caeb42a0fde5b30722781cf4fdd0517f5260b1a6",
+    "kit/index.html": "5160c3ec26cd1ccec16ce406000ceab796438f7bf334b710994921c130223467",
     "kit/instagram_caption.txt": "1886ab72001e4a34badb32771205af45db50caed731afce1574d644481833718",
     "kit/snapchat_caption.txt": "090477153e7abacd43953f39de44577878c4a583c83c18a075cb3aa0b1ba853b",
     "kit/tiktok_caption.txt": "ba078de8d7d3bc84d0ebaa01619352a91b78004fa91dae1a8f2db343925eb478",
     "kit/youtube_description.txt": "7df2d84e959525e94bf7af4653d4d37def84a8607286fdd74cc3f7b5ac74608d",
-    "kit/youtube_title.txt": "89778fab426b5a84d370d292628dc5394a58998ef1ce1af2959894486925b603",
-    "reel.mp4": "2d0cd7ff64b5780dc5c8efe47e29724a0eec6adb8232e63a54826130fd35d4f8",
-    "still.png": "e461989350c167b721d17be3913dafdc0b7dc97d2e1894927569c55a8b9e75e9",
-    "still_4x5.png": "56dcd262e8036f76c7207f7cd8bd53e47550206a6e9c79dd3ac88f8a2b4169c0"
+    "kit/youtube_title.txt": "89778fab426b5a84d370d292628dc5394a58998ef1ce1af2959894486925b603"
   }
 }

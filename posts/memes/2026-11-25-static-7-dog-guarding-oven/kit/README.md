@@ -1,6 +1,6 @@
 # Kit: 2026-11-25-static-7-dog-guarding-oven
 
-Approval: Download reel.mp4 (9:16, 1.9 MB)
+Approval: In review: NOT approved yet. Do not post.
 Slot: Thu Dec 10, 12:00 PM ET
 Source: posts/memes/2026-11-25-static-7-dog-guarding-oven/v2
 Placeholders: none

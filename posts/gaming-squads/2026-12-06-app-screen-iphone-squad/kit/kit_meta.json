@@ -2,7 +2,7 @@
   "post": "gaming-squads/2026-12-06-app-screen-iphone-squad",
   "format": "native-reel",
   "version": "v1",
-  "review_status": "ready",
+  "review_status": "review",
   "slot": "1",
   "slot_time": "12:00",
   "ai_imagery": false,
@@ -16,16 +16,14 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-01T09:22:25-05:00",
+  "built": "2026-12-02T11:54:13-05:00",
   "files": {
-    "cover.jpg": "b71ff6e984b99b58effffcf8bf61881090b6435769b9188c73871dd61e683b42",
-    "kit/README.md": "40a8bca3be6db39815321f9ca6c4173a1d6b57e6a4ff329e7978c319b5afc0fd",
-    "kit/index.html": "9fa6e759b01492e3c27c62e7456883f1f0c31b84aba345b21405aefad22cceb7",
+    "kit/README.md": "73854ae921d8046856ae64815a94b65f1afcbbb967dc79dcf6296b1e48e17ffd",
+    "kit/index.html": "bc4febc90bb16820634297f2e5962348d011ac31027b7d635d0b0169b29652cf",
     "kit/instagram_caption.txt": "3262556e081fe4dd16317a1719da9810b81907cca14d100090e00eea4fd824ea",
     "kit/snapchat_caption.txt": "be2ef8b15a7e46161758062c0d90389cf2f37c7e364411cf742e397996055327",
     "kit/tiktok_caption.txt": "75c7f32bb4a9866ce1da54ba8b444bd91e05e2ea4a3436b64123a6bae86f2706",
     "kit/youtube_description.txt": "28b83b11dbe884c08d255e3819265f2dfc04491b076d44dcba09f109def79c24",
-    "kit/youtube_title.txt": "0dda5135939b5863e7c2fa17b2fdfb2403c3f0cf2fee3610c82fecda9f728e84",
-    "reel.mp4": "fe4e01da826866a723892f15ba8c6505e8a1abde35fba3a6b6baf33a599a9eee"
+    "kit/youtube_title.txt": "0dda5135939b5863e7c2fa17b2fdfb2403c3f0cf2fee3610c82fecda9f728e84"
   }
 }

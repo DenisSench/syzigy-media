@@ -1,6 +1,6 @@
 # Kit: 2026-12-07-quiz-lfg-became-weekly
 
-Approval: Ready: cleared by Commander for this slot (one kit for TikTok, Instagram and Snapchat, same asset).
+Approval: In review: NOT approved yet. Do not post.
 Slot: Mon Dec 7, 7:00 PM ET
 Source: posts/gaming-squads/2026-12-07-quiz-lfg-became-weekly/v1
 Placeholders: none

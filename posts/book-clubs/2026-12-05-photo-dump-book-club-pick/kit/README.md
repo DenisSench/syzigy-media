@@ -1,6 +1,6 @@
 # Kit: 2026-12-05-photo-dump-book-club-pick
 
-Approval: Download reel.mp4 (YouTube Shorts and Snapchat)
+Approval: In review: NOT approved yet. Do not post.
 Slot: Sat Dec 5, 12:00 PM ET
 Source: posts/book-clubs/2026-12-05-photo-dump-book-club-pick/v1
 Placeholders: none

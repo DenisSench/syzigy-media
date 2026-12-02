@@ -1,8 +1,8 @@
 # Kit: 2026-11-23-static-4-cat-coworker
 
-Approval: Ready: cleared by Commander for this slot (one kit for TikTok, Instagram and Snapchat, same asset).
+Approval: Download reel.mp4 (9:16, 2.5 MB)
 Slot: Wed Dec 2, 7:00 PM ET
-Source: posts/memes/2026-11-23-static-4-cat-coworker/v5
+Source: posts/memes/2026-11-23-static-4-cat-coworker/v6
 Placeholders: none
 
 ## TikTok caption

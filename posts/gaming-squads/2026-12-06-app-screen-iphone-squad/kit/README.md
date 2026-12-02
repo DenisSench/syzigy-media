@@ -1,6 +1,6 @@
 # Kit: 2026-12-06-app-screen-iphone-squad
 
-Approval: Ready: cleared by Commander for this slot (one kit for TikTok, Instagram and Snapchat, same asset).
+Approval: In review: NOT approved yet. Do not post.
 Slot: Sun Dec 6, 12:00 PM ET
 Source: posts/gaming-squads/2026-12-06-app-screen-iphone-squad/v1
 Placeholders: none

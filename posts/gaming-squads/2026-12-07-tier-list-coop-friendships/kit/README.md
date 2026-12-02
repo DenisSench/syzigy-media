@@ -1,6 +1,6 @@
 # Kit: 2026-12-07-tier-list-coop-friendships
 
-Approval: Ready: cleared by Commander for this slot (one kit for TikTok, Instagram and Snapchat, same asset).
+Approval: In review: NOT approved yet. Do not post.
 Slot: Mon Dec 7, 12:00 PM ET
 Source: posts/gaming-squads/2026-12-07-tier-list-coop-friendships/v1
 Placeholders: none

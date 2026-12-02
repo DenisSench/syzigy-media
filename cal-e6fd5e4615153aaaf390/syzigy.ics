@@ -677,40 +677,35 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tts-solo-queue-found-them@syzigy-media.vijostudio.com
-DTSTAMP:20261202T172825Z
-SEQUENCE:8
+DTSTAMP:20261202T173459Z
+SEQUENCE:9
 DTSTART;TZID=America/New_York:20261202T120000
 DTEND;TZID=America/New_York:20261202T121500
-SUMMARY:[Partly: Snap\, YT] I kept getting matched with the same three peop
- le. [TT/IG/SC/YT]
-DESCRIPTION:Status: Missing: Snap\, YT\nPlatforms: TikTok+Instagram+Snapcha
- t+YouTube\nTikTok: photo-carousel inbox draft (lands ~2 h before the slot)
- \, then publish in the app.\nInstagram: hand-post the Reel from the kit.\n
- Snapchat: hand-post the Reel to Spotlight. 1) Download the 9:16 reel to yo
- ur phone. 2) Open Snapchat as @syzigyapp\, swipe up from the camera to ope
- n Memories\, then the Camera Roll tab\, and pick the video. 3) Tap Send To
- \, choose Spotlight\, paste the caption and hashtags\, then Post. Or on a 
- computer: my.snapchat.com > Upload to Spotlight. Vertical video\, 60s or l
- ess. Caption is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel 
- from the kit. Title and description are in the kit's YouTube Shorts sectio
- n when Ella has written a ### YouTube block\; otherwise copy is pending.\n
- \nKit: https://syzigy-media.vijostudio.com/posts/gaming-squads/2026-12-02-
- tts-solo-queue-found-them/kit/\nDashboard: https://syzigy-media.vijostudio
- .com/cal-tn3d5sy2/#overview
+SUMMARY:[Partly: YT] I kept getting matched with the same three people. [TT
+ /IG/SC/YT]
+DESCRIPTION:Status: Missing: YT\nPlatforms: TikTok+Instagram+Snapchat+YouTu
+ be\nTikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then
+  publish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapcha
+ t: posted.\nYouTube Shorts: hand-post the same 9:16 reel from the kit. Tit
+ le and description are in the kit's YouTube Shorts section when Ella has w
+ ritten a ### YouTube block\; otherwise copy is pending.\n\nKit: https://sy
+ zigy-media.vijostudio.com/posts/gaming-squads/2026-12-02-tts-solo-queue-fo
+ und-them/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn3d5sy2
+ /#overview
 URL:https://syzigy-media.vijostudio.com/posts/gaming-squads/2026-12-02-tts-
  solo-queue-found-them/kit/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Partly: Snap\, YT] I kept getting matched with the same three 
- people. [TT/IG/SC/YT] in 30 min
+DESCRIPTION:[Partly: YT] I kept getting matched with the same three people.
+  [TT/IG/SC/YT] in 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Partly: Snap\, YT] I kept getting matched with the same three 
- people. [TT/IG/SC/YT] in 5 min
+DESCRIPTION:[Partly: YT] I kept getting matched with the same three people.
+  [TT/IG/SC/YT] in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT

@@ -1,8 +1,8 @@
 # Kit: 2026-12-04-tier-list-pet-nap-spots
 
-Approval: In review: NOT approved yet. Do not post.
+Approval: Download reel.mp4 (9:16, 1.3 MB)
 Slot: Fri Dec 4, 7:00 PM ET
-Source: posts/pets/2026-12-04-tier-list-pet-nap-spots/v1
+Source: posts/pets/2026-12-04-tier-list-pet-nap-spots/v2
 Placeholders: none
 
 ## TikTok caption

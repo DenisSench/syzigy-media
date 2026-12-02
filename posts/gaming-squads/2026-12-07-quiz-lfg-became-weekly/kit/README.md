@@ -1,8 +1,8 @@
 # Kit: 2026-12-07-quiz-lfg-became-weekly
 
-Approval: In review: NOT approved yet. Do not post.
+Approval: Download reel.mp4 (9:16, 7.3 MB)
 Slot: Mon Dec 7, 7:00 PM ET
-Source: posts/gaming-squads/2026-12-07-quiz-lfg-became-weekly/v1
+Source: posts/gaming-squads/2026-12-07-quiz-lfg-became-weekly/v2
 Placeholders: none
 
 ## TikTok caption

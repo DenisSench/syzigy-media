@@ -1,8 +1,8 @@
 # Kit: 2026-12-07-tier-list-coop-friendships
 
-Approval: In review: NOT approved yet. Do not post.
+Approval: Download reel.mp4 (9:16, 1.3 MB)
 Slot: Mon Dec 7, 12:00 PM ET
-Source: posts/gaming-squads/2026-12-07-tier-list-coop-friendships/v1
+Source: posts/gaming-squads/2026-12-07-tier-list-coop-friendships/v2
 Placeholders: none
 
 ## TikTok caption

@@ -1,8 +1,8 @@
 # Kit: 2026-12-08-pov-iphone-broll-pets
 
-Approval: In review: NOT approved yet. Do not post.
+Approval: Download reel.mp4 (9:16, 3.2 MB)
 Slot: Tue Dec 8, 12:00 PM ET
-Source: posts/pets/2026-12-08-pov-iphone-broll-pets/v1
+Source: posts/pets/2026-12-08-pov-iphone-broll-pets/v2
 Placeholders: none
 
 ## TikTok caption

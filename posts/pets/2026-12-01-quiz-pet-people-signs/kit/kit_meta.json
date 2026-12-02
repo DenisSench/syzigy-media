@@ -1,8 +1,8 @@
 {
   "post": "pets/2026-12-01-quiz-pet-people-signs",
   "format": "native-reel",
-  "version": "v1",
-  "review_status": "ready",
+  "version": "v2",
+  "review_status": "review",
   "slot": "2",
   "slot_time": "19:00",
   "ai_imagery": true,
@@ -16,15 +16,15 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-11-30T15:52:41-05:00",
+  "built": "2026-12-02T12:27:23-05:00",
   "files": {
-    "kit/README.md": "bbb5052997bab47ba15f38e8acafeee15a0614d90306deb7bbb4f80707cd5a56",
-    "kit/index.html": "2ba0ae972020133d62ab310300401b6b485b4dafc7b6e4daf3aea3f7270ea9d7",
+    "kit/README.md": "be22051afa24c3749947f48d44a400fb6261d75e018b16e17599429abcf886c4",
+    "kit/index.html": "68f709aae859d9d22018b3ec8804311e67bb49acbac1f9045b574924c2c4ad22",
     "kit/instagram_caption.txt": "1b10dbc2c27d6cd75ba96bfc8c9b19d8834461f1df0dbb4e7f5e7b8a7dfcd37f",
     "kit/snapchat_caption.txt": "854265bddfe7eec1c66805541eb145fbbe23892cd9a10b46e6b45551857f7f6f",
     "kit/tiktok_caption.txt": "1b10dbc2c27d6cd75ba96bfc8c9b19d8834461f1df0dbb4e7f5e7b8a7dfcd37f",
     "kit/youtube_description.txt": "d5b583c583c79e9584bbfee4d245f3c20cece6c856040ba8b5f6de049711cbfa",
     "kit/youtube_title.txt": "26d49d0132b38b8906b5e4cbb6088ea5dd47b57dc17161178196045a7dfa9a56",
-    "reel.mp4": "bad381a9210e48660fd655c48edd02c1385baadf8bb6b4185fc9727db8772e06"
+    "reel.mp4": "5711ca2a37cd8d64ace3880b2850497ce855fd4f71616194c9bf57d473bf0a5f"
   }
 }

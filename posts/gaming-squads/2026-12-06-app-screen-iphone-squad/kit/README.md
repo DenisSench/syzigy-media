@@ -1,8 +1,8 @@
 # Kit: 2026-12-06-app-screen-iphone-squad
 
-Approval: In review: NOT approved yet. Do not post.
+Approval: Download reel.mp4 (9:16, 2.9 MB)
 Slot: Sun Dec 6, 12:00 PM ET
-Source: posts/gaming-squads/2026-12-06-app-screen-iphone-squad/v1
+Source: posts/gaming-squads/2026-12-06-app-screen-iphone-squad/v2
 Placeholders: none
 
 ## TikTok caption

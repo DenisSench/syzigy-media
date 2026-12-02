@@ -1,7 +1,7 @@
 {
   "post": "pets/2026-12-08-pov-iphone-broll-pets",
   "format": "native-reel",
-  "version": "v1",
+  "version": "v2",
   "review_status": "review",
   "slot": "1",
   "slot_time": "12:00",
@@ -16,14 +16,15 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-02T12:15:55-05:00",
+  "built": "2026-12-02T12:27:28-05:00",
   "files": {
-    "kit/README.md": "b50e432c60a198eb711664e5d8ff1f7859bb0905c9b3488134ef5bccb664240f",
-    "kit/index.html": "8a1fca0595e67468132754d56be1e0a5e21209c6ce569f571ff045f03878158a",
+    "kit/README.md": "d7fb634071bea77ee0f295bb3285129bd4cd2656881453c42cc0da983b29e768",
+    "kit/index.html": "c90858c9ba1889c7f72ab3b9ca3b25d2da60ff4dc28d61e2b4cd86cebb48e2c5",
     "kit/instagram_caption.txt": "0e8d27c21636e42fd634c88446a1bd051eeeb0c293e54ec10bfe4cfd473a73ed",
     "kit/snapchat_caption.txt": "7d7a0a7c66eed0577d84fdc4c47fe70e421edfe6a82bcd1b7d193ed3c085e048",
     "kit/tiktok_caption.txt": "0e8d27c21636e42fd634c88446a1bd051eeeb0c293e54ec10bfe4cfd473a73ed",
     "kit/youtube_description.txt": "145f63b49d643aa2f76ab36e336b56e3e9800f41a3f12ad00b5c630f4ce4d511",
-    "kit/youtube_title.txt": "a1bc5a33894f014106ec53f630f62d98ccb00d8ca40cc3697e1f539a2ef90a38"
+    "kit/youtube_title.txt": "a1bc5a33894f014106ec53f630f62d98ccb00d8ca40cc3697e1f539a2ef90a38",
+    "reel.mp4": "70aa7f08a26a711b961583139eda31f4d354a6904d9409289072f7f51ff23cda"
   }
 }

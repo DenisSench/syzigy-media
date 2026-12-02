@@ -1,7 +1,7 @@
 {
   "post": "gaming-squads/2026-12-07-quiz-lfg-became-weekly",
   "format": "native-reel",
-  "version": "v1",
+  "version": "v2",
   "review_status": "review",
   "slot": "2",
   "slot_time": "19:00",
@@ -16,14 +16,16 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-02T12:15:53-05:00",
+  "built": "2026-12-02T12:27:27-05:00",
   "files": {
-    "kit/README.md": "a41ba9aee787e96216e83b6201072a78c302aab5d2ff9964b1299692d4b896ea",
-    "kit/index.html": "84ed393bbefe74d4ec8101de1045df3ff616118a105660a7a91befab421cd130",
+    "cover.jpg": "47b757250ea81375ccbb96eae62597a7a2e493c0cee190b65a75e3c56ef3bc1a",
+    "kit/README.md": "e9f8479583ec14304d457f760f2bc2118a8656b7c9390b02d1b69c32d0001d4d",
+    "kit/index.html": "f21dce2e32f85cd79003e5c6f3b420ba9af4ee387b5c6e45e45156b32d6e1a6a",
     "kit/instagram_caption.txt": "479a1b504d26faac1e21fbf997a30d57b25d05d5b468f3b54220e8022c3894a8",
     "kit/snapchat_caption.txt": "a602cd7a5e1b0cb682bc7237d83921434f2cc072f1bf52bf48a7e3a2e79c63db",
     "kit/tiktok_caption.txt": "2f57eb6979b5f46ea6dec7341b9ea62311108b7536a6aed0547061f8c07f73f2",
     "kit/youtube_description.txt": "654e49f0f6d3f4954fe70c600b81b4d583e1034cc648fbe59db272a92c565269",
-    "kit/youtube_title.txt": "b0c7201c61d652194f8ca4cc46692f1562b0a157ebf84908fc2fa45cd2243e48"
+    "kit/youtube_title.txt": "b0c7201c61d652194f8ca4cc46692f1562b0a157ebf84908fc2fa45cd2243e48",
+    "reel.mp4": "1641860e931e9183cc39361dc21910fcbca33d8f6edd7c648735d5d4b4c5c0f0"
   }
 }

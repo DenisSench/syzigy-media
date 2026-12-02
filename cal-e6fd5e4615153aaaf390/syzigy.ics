@@ -579,14 +579,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:quiz-pet-people-signs@syzigy-media.vijostudio.com
-DTSTAMP:20261202T021758Z
-SEQUENCE:4
+DTSTAMP:20261202T172723Z
+SEQUENCE:5
 DTSTART;TZID=America/New_York:20261201T190000
 DTEND;TZID=America/New_York:20261201T191500
 SUMMARY:[Needs you] Quiz: how many of these pet-person signs are you? [TT/I
  G/SC/YT]
 DESCRIPTION:⚠ One-off time: evening slot under Denis Nov 30 autonomy plan
-  is 19:00 ET\, not 21:00.\nStatus: Overdue\nPlatforms: TikTok+Instagram+Sn
+  is 19:00 ET\, not 21:00.\nStatus: Approve\nPlatforms: TikTok+Instagram+Sn
  apchat+YouTube\nTikTok: photo-carousel inbox draft (lands ~2 h before the 
  slot)\, then publish in the app.\nInstagram: hand-post the Reel from the k
  it.\nSnapchat: hand-post the Reel to Spotlight. 1) Download the 9:16 reel 

@@ -1,8 +1,8 @@
 # Kit: 2026-12-01-wyr-new-city-text-first
 
-Approval: In review: NOT approved yet. Do not post.
+Approval: Download reel.mp4 (9:16, 1.6 MB)
 Slot: Wed Dec 9, 7:00 PM ET
-Source: posts/new-city/2026-12-01-wyr-new-city-text-first/v1
+Source: posts/new-city/2026-12-01-wyr-new-city-text-first/v2
 Placeholders: none
 
 ## TikTok caption

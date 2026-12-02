@@ -1,7 +1,7 @@
 {
   "post": "new-city/2026-12-01-wyr-new-city-text-first",
   "format": "native-reel",
-  "version": "v1",
+  "version": "v2",
   "review_status": "review",
   "slot": "2",
   "slot_time": "19:00",
@@ -16,14 +16,15 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-02T12:15:54-05:00",
+  "built": "2026-12-02T12:27:29-05:00",
   "files": {
-    "kit/README.md": "54910c21d1ef54e22e0a1bf0bb8591489f8b24a7b1d206e34bd0583a7ee47221",
-    "kit/index.html": "62760c77e542b45a032bef9d14f0b19237734a6c44848f1ef43d45099f4c99bb",
+    "kit/README.md": "851c23e36e0ed5d453d3104fa5dbf1f9fe703e2d8d13e8c2fd63f141e8d70c1e",
+    "kit/index.html": "aa4751daf07f700424fc6b596c4be79ef378245a83057c030d262e360d924d7e",
     "kit/instagram_caption.txt": "2d8b7006db512f3ddb4c0e1016ff217d2851a362031e769f3073ce45daaec62b",
     "kit/snapchat_caption.txt": "ea0b7dc4191f527c15eb92c6ae88d73b15301dda43084ac09475eb129b10ddf3",
     "kit/tiktok_caption.txt": "8d931ed705c7d784b58635b0bed4ac90d6d7d73d9c2efc6551b6dae4c1021c3d",
     "kit/youtube_description.txt": "81497adb7835a27fd7804e48eee478ee2f817b02a74be5ffde7904f23f2d5c2e",
-    "kit/youtube_title.txt": "d4c0000f93f47a0ba876bd7549993b9a2caf380bec6f46ce90ae32bccd9b7146"
+    "kit/youtube_title.txt": "d4c0000f93f47a0ba876bd7549993b9a2caf380bec6f46ce90ae32bccd9b7146",
+    "reel.mp4": "3d6f3a2b1318b82aaeede8dc2fe8bb0f637f22898a7b7cc59eb6aeecce9eed57"
   }
 }

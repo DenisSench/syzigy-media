@@ -2,7 +2,7 @@
   "post": "memes/2026-11-23-static-2-bookstore-receipt",
   "format": "native-reel",
   "version": "v2",
-  "review_status": "review",
+  "review_status": "ready",
   "slot": "2",
   "slot_time": "19:00",
   "ai_imagery": true,
@@ -16,11 +16,11 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-02T09:45:15-05:00",
+  "built": "2026-12-02T10:32:20-05:00",
   "files": {
     "cover.jpg": "1bcd7e06ff23c50f396bb2523fc6df87ce58bae994ab9f029b958f93c6ed531a",
-    "kit/README.md": "1293c8dc3eaae49e58cf39e4caeb42a0fde5b30722781cf4fdd0517f5260b1a6",
-    "kit/index.html": "37f0460b12695ac9fb3a9d2d84a625809a3daf8eff80216a435675072c1c04e2",
+    "kit/README.md": "4b5f647d358911303bfbb74392b6a80dffe0f34aafe85fb4c47d8fe0179406a5",
+    "kit/index.html": "fb1232e69959dc7e8e55addfd6cd4fb061aeec5a201e3aed721b4eaaeee1f4c0",
     "kit/instagram_caption.txt": "1886ab72001e4a34badb32771205af45db50caed731afce1574d644481833718",
     "kit/snapchat_caption.txt": "090477153e7abacd43953f39de44577878c4a583c83c18a075cb3aa0b1ba853b",
     "kit/tiktok_caption.txt": "ba078de8d7d3bc84d0ebaa01619352a91b78004fa91dae1a8f2db343925eb478",

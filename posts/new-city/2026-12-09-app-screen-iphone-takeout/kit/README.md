@@ -1,6 +1,6 @@
 # Kit: 2026-12-09-app-screen-iphone-takeout
 
-Approval: In review: NOT approved yet. Do not post.
+Approval: Download reel.mp4 (9:16, 1.9 MB)
 Slot: Wed Dec 9, 12:00 PM ET
 Source: posts/new-city/2026-12-09-app-screen-iphone-takeout/v1
 Placeholders: none

@@ -2,7 +2,7 @@
   "post": "memes/2026-11-25-static-7-dog-guarding-oven",
   "format": "native-reel",
   "version": "v2",
-  "review_status": "review",
+  "review_status": "ready",
   "slot": "1",
   "slot_time": "12:00",
   "ai_imagery": true,
@@ -16,11 +16,11 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-02T09:45:15-05:00",
+  "built": "2026-12-02T10:32:21-05:00",
   "files": {
     "cover.jpg": "991ee67a307349fa7fec4b5aa99a8d2bd3c3426a832bf65d7bb6f2d5a25401b5",
-    "kit/README.md": "4196d447e12b2452dd75bd00c37fc0d2c27c42cc71208fc9a8089abe1125047c",
-    "kit/index.html": "55bbe41bb232b4499e3fec240c072c39204a87e624a8a5723b7a4955755eec4f",
+    "kit/README.md": "c2465754a4ac07296f4158c528b907d3c1eb369b63c3e73eda3bc2fdf5b8cef4",
+    "kit/index.html": "2c74f8a5e295a5764d7826a2165714f804f1428ac65c11c48228ffc70a4da561",
     "kit/instagram_caption.txt": "81c95b2848d44536cd56dff7783023d91fd00a463d178aae97f9f2df845ed512",
     "kit/snapchat_caption.txt": "7af3917a75e7cb8079c7ec0ce42631387f6059df7eb7911b304a590559373c58",
     "kit/tiktok_caption.txt": "5e297df3409cc060c6f2f67f5789852ffdf046c394f4934732bb78026f856a18",

@@ -2,7 +2,7 @@
   "post": "gaming-squads/2026-12-10-text-squad-one-quick-game",
   "format": "native-reel",
   "version": "v1",
-  "review_status": "review",
+  "review_status": "ready",
   "slot": "2",
   "slot_time": "19:00",
   "ai_imagery": false,
@@ -16,10 +16,10 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-02T09:51:16-05:00",
+  "built": "2026-12-02T10:32:21-05:00",
   "files": {
-    "kit/README.md": "10b62756e1d42066ac54cc322f0f5e371d46cbf069d753063282966f5c38a86e",
-    "kit/index.html": "1c4afe5b2dce95d2bc08f1a23e5a2ae821aa6b8b51ad90cf3360415c069ee88f",
+    "kit/README.md": "ab4eadb70e58cc1e9bba351ebfd9c5e69b44d4b87663f4c59e8c72400410eee6",
+    "kit/index.html": "0385192d8f6ac0196a1276b2c225991ec3fb182212f6231ab363ddbfc7883f4a",
     "kit/instagram_caption.txt": "ae9745425fcc77061abe647f052c2d10c476e05b14f6eda5fdffd63396b8e123",
     "kit/snapchat_caption.txt": "57b46e55569acdd9dedb0e9745a490f2e65444c37ca5e61c0db4242b889380f8",
     "kit/tiktok_caption.txt": "74abda99fb81cbe6dd07b366854b7daed8dcc19f6e429ffdb517eae80128b393",

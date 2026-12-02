@@ -1,7 +1,7 @@
 {
   "post": "memes/2026-11-25-static-7-dog-guarding-oven",
   "format": "native-reel",
-  "version": "v1",
+  "version": "v2",
   "review_status": "review",
   "slot": "1",
   "slot_time": "12:00",
@@ -16,16 +16,16 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-02T09:36:15-05:00",
+  "built": "2026-12-02T09:45:15-05:00",
   "files": {
-    "cover.jpg": "3740adc95cc46f49c3b2a0a8ab95e91ccefb81155046a9ac336aa13b6da9350b",
-    "kit/README.md": "6715e71a69254c6ea6285af322d40e6d64da149391c16150ddc7493129cfb215",
-    "kit/index.html": "9fbb38d43a6c92313caf4379e7197df892dc52269078fd12994f30daf063a414",
+    "cover.jpg": "991ee67a307349fa7fec4b5aa99a8d2bd3c3426a832bf65d7bb6f2d5a25401b5",
+    "kit/README.md": "4196d447e12b2452dd75bd00c37fc0d2c27c42cc71208fc9a8089abe1125047c",
+    "kit/index.html": "55bbe41bb232b4499e3fec240c072c39204a87e624a8a5723b7a4955755eec4f",
     "kit/instagram_caption.txt": "81c95b2848d44536cd56dff7783023d91fd00a463d178aae97f9f2df845ed512",
     "kit/snapchat_caption.txt": "7af3917a75e7cb8079c7ec0ce42631387f6059df7eb7911b304a590559373c58",
     "kit/tiktok_caption.txt": "5e297df3409cc060c6f2f67f5789852ffdf046c394f4934732bb78026f856a18",
     "kit/youtube_description.txt": "5490104ef8406326cca8389d3f8b3353bf9a405a7faaf37a2d8f970e678c0d0d",
     "kit/youtube_title.txt": "7f36c790953adf5ecdee15925e952efa19bda76562d11bb58301c767c84e9f6d",
-    "reel.mp4": "81837e99aa34829bf70aadcf3a7c9c0784c8bdca6d67b2df6091f56386e2dea7"
+    "reel.mp4": "5ef995e980cc01222193443a9b06eae547925f98ab47b775069ff79cc2fd7fb4"
   }
 }

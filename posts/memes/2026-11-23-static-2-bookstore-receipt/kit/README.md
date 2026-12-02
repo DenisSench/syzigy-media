@@ -2,7 +2,7 @@
 
 Approval: In review: NOT approved yet. Do not post.
 Slot: Tue Dec 8, 7:00 PM ET
-Source: posts/memes/2026-11-23-static-2-bookstore-receipt/v1
+Source: posts/memes/2026-11-23-static-2-bookstore-receipt/v2
 Placeholders: none
 
 ## TikTok caption

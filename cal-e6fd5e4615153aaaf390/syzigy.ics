@@ -1349,13 +1349,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:text-squad-one-quick-game@syzigy-media.vijostudio.com
-DTSTAMP:20261202T143615Z
-SEQUENCE:0
+DTSTAMP:20261202T145117Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20261210T190000
 DTEND;TZID=America/New_York:20261210T191500
-SUMMARY:[Planned] What 'one quick game' means in my squad\, from 9:00 PM to
-  1:40 AM as text cards [TT/IG/SC/YT]
-DESCRIPTION:Status: Planned\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
+SUMMARY:[Needs you] What 'one quick game' means in my squad\, from 9:00 PM 
+ to 1:40 AM as text cards [TT/IG/SC/YT]
+DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
  TikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then pub
  lish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat: h
  and-post the Reel to Spotlight. 1) Download the 9:16 reel to your phone. 2
@@ -1375,14 +1375,14 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Planned] What 'one quick game' means in my squad\, from 9:00 P
- M to 1:40 AM as text cards [TT/IG/SC/YT] in 30 min
+DESCRIPTION:[Needs you] What 'one quick game' means in my squad\, from 9:00
+  PM to 1:40 AM as text cards [TT/IG/SC/YT] in 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Planned] What 'one quick game' means in my squad\, from 9:00 P
- M to 1:40 AM as text cards [TT/IG/SC/YT] in 5 min
+DESCRIPTION:[Needs you] What 'one quick game' means in my squad\, from 9:00
+  PM to 1:40 AM as text cards [TT/IG/SC/YT] in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT

@@ -1,0 +1,30 @@
+{
+  "post": "gaming-squads/2026-12-10-text-squad-one-quick-game",
+  "format": "native-reel",
+  "version": "v1",
+  "review_status": "review",
+  "slot": "2",
+  "slot_time": "19:00",
+  "ai_imagery": false,
+  "snapchat": {
+    "caption_source": "post.md",
+    "reel_seconds": 28.5,
+    "over_60s": false
+  },
+  "youtube": {
+    "copy_source": "post.md",
+    "pending": false
+  },
+  "placeholders": [],
+  "built": "2026-12-02T09:51:16-05:00",
+  "files": {
+    "kit/README.md": "10b62756e1d42066ac54cc322f0f5e371d46cbf069d753063282966f5c38a86e",
+    "kit/index.html": "1c4afe5b2dce95d2bc08f1a23e5a2ae821aa6b8b51ad90cf3360415c069ee88f",
+    "kit/instagram_caption.txt": "ae9745425fcc77061abe647f052c2d10c476e05b14f6eda5fdffd63396b8e123",
+    "kit/snapchat_caption.txt": "57b46e55569acdd9dedb0e9745a490f2e65444c37ca5e61c0db4242b889380f8",
+    "kit/tiktok_caption.txt": "74abda99fb81cbe6dd07b366854b7daed8dcc19f6e429ffdb517eae80128b393",
+    "kit/youtube_description.txt": "ea3271ee566526012bc302d02b9427dd049732348c5d908b2033e97192b25f3d",
+    "kit/youtube_title.txt": "afc41f1ac0a2cdba79c84604c1014923fdc5958f029afe68b274b3c0034c7eff",
+    "reel.mp4": "e0cc538ac08734b1c4b8d4139c827a4ef91e34fc944f68d2693f1bad23ccfd30"
+  }
+}

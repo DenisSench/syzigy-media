@@ -1,0 +1,30 @@
+{
+  "post": "memes/2026-11-23-static-5-one-more-chapter-2am",
+  "format": "native-reel",
+  "version": "v1",
+  "review_status": "review",
+  "slot": "2",
+  "slot_time": "19:00",
+  "ai_imagery": true,
+  "snapchat": {
+    "caption_source": "post.md",
+    "reel_seconds": 8.0,
+    "over_60s": false
+  },
+  "youtube": {
+    "copy_source": "post.md",
+    "pending": false
+  },
+  "placeholders": [],
+  "built": "2026-12-03T16:20:32-05:00",
+  "files": {
+    "kit/README.md": "f1c7952170ca7835a4eeb0d6c878cb2c33bb23c68a251d28475dc7521f620cdf",
+    "kit/index.html": "7b9cb6ecdcc322c9bb8829e7908f685a963adfd1db87938a19a339294b060aa7",
+    "kit/instagram_caption.txt": "cba544ca6031e444e4502fb6e35066034966ce8d6231b5d3af4b81b7c786334e",
+    "kit/snapchat_caption.txt": "4243d032a4c2bbf6f9f0899e2c729118b43f0dcb3f7a0861c1360da08dcdf556",
+    "kit/tiktok_caption.txt": "5a44b20e824f1138c6285fb0e8da239529e60c5baa24b9a65c7f5fddadda06db",
+    "kit/youtube_description.txt": "bdf225c10d41f0386ac5cde02f7a36ad8df6ec5c0cf6295232c1329073bef413",
+    "kit/youtube_title.txt": "bcbe57425f48c64645fb5ed87e5e894b7d1325cc63db026afe62e54be388d7b9",
+    "reel.mp4": "c3fa75010067f103c8dac0542dbcd7234ab257a38f574dbee1b9a8a07f5c616c"
+  }
+}

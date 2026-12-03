@@ -1,0 +1,30 @@
+{
+  "post": "book-clubs/2026-12-11-text-book-finished-tuesday",
+  "format": "native-reel",
+  "version": "v1",
+  "review_status": "review",
+  "slot": "1",
+  "slot_time": "12:00",
+  "ai_imagery": true,
+  "snapchat": {
+    "caption_source": "post.md",
+    "reel_seconds": 30.0,
+    "over_60s": false
+  },
+  "youtube": {
+    "copy_source": "post.md",
+    "pending": false
+  },
+  "placeholders": [],
+  "built": "2026-12-03T16:20:31-05:00",
+  "files": {
+    "kit/README.md": "74cab88bfbe38f0ed6cc8c6f1f675d9b00018344f1e843e9a2cc2cdb5d56e74f",
+    "kit/index.html": "8463c44231b74bb0ef2db260cc5d9f3193999e0f0e1e0625e17ce776185b3ec3",
+    "kit/instagram_caption.txt": "fb25274893873bf864bb435c678cb68ba4ce20b26d4dbb7186283fc9d0638824",
+    "kit/snapchat_caption.txt": "f5936a91d4ce96cb30c3b3982aeae4cbab26aa2bcbf054b2cfba0e248eb3d01d",
+    "kit/tiktok_caption.txt": "d629d992a644accd71b29221cf178b6ae823f7c90c3e57d15db0544cda09b809",
+    "kit/youtube_description.txt": "c1c5df698f39560aa813cb211daa7123a99e76d784091bfd8ea283300f862d28",
+    "kit/youtube_title.txt": "86da56fe7a25d6862f552bb8afecd89cba8af96cdf6b43ec06fc7bfbf5116a0a",
+    "reel.mp4": "3d4a33b311bb6c3d2fd00d831535a387c0d746071d97ca6691104099b4e3caa8"
+  }
+}

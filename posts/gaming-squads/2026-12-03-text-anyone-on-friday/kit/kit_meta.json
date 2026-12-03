@@ -1,7 +1,7 @@
 {
   "post": "gaming-squads/2026-12-03-text-anyone-on-friday",
   "format": "native-reel",
-  "version": "v2",
+  "version": "v3",
   "review_status": "review",
   "slot": "1",
   "slot_time": "12:00",
@@ -16,15 +16,15 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-03T14:01:04-05:00",
+  "built": "2026-12-03T14:41:27-05:00",
   "files": {
-    "kit/README.md": "445dcbe6dae907a005301d62e5e662f2845b5480e01522677945635180d4048d",
-    "kit/index.html": "a2146dbc0e4da9da88d37fa08b8b4be166a429726f36ffda6ced6c5193547bbd",
-    "kit/instagram_caption.txt": "e35ae61deab18319a48cd90f8945b234a15f575856b648398a8a4d0a147b568f",
-    "kit/snapchat_caption.txt": "b85f22cba206967401de1769a2bbc2a2bf6c1ccff509448aa0aa54c3a88b6d3b",
-    "kit/tiktok_caption.txt": "ba78e4c17ca0ddab866de13c280f7336130b73a8ebaed8196cb2bd3fd6c1bcc7",
-    "kit/youtube_description.txt": "844ea35ce7ef2c737aa8f2a4ace92bf209a4100f9cbb738598757de5d0e24685",
-    "kit/youtube_title.txt": "73ff68a16fbb2bdcb2c3caedbe10b921305d3e0fabefb577f1b9d1d9d91f6dbb",
-    "reel.mp4": "c519d737dc5325fda8d54a422f1e2edd168b38e423590e4691d12cfde0b2282c"
+    "kit/README.md": "8c8e487c6cda93d56c802111e0ee2efa25147e96ac61b136e098d8e74bbd92ec",
+    "kit/index.html": "13620ad6ec7c6c0b4f3c681afb7f87d6c655146f892b4ca6bbb63a047032808a",
+    "kit/instagram_caption.txt": "02f39e51df3e9443becf40eb4977a3af8f4f9b8ffeec190b144170afeda28f8b",
+    "kit/snapchat_caption.txt": "45e70d1553d10851fe66f8106dcafa81f6a2de4eeeddaf88ceaafadf701464a7",
+    "kit/tiktok_caption.txt": "9fdd475ba217f87c39c28e9fec22ca858e44d50831f1deae2d1ab5b079db8b84",
+    "kit/youtube_description.txt": "eadc4bcc101aac2e2f3f96e3300aa138fdef2b330706ddfaa6c1706556896bb5",
+    "kit/youtube_title.txt": "fc5e5f0ba1b6b8e7b4adc6659e4c03609c2a7e3bb9936263d12ce637bc3a6c8a",
+    "reel.mp4": "d04d1d658a9d9714211caa4eed6a496f759f949f81a6d9da60bcd0d5d9c4df6d"
   }
 }

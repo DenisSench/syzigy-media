@@ -1,8 +1,8 @@
 # Kit: 2026-12-09-app-screen-iphone-takeout
 
-Approval: Download reel.mp4 (9:16, 1.9 MB)
+Approval: Download reel.mp4 (9:16, 2.6 MB)
 Slot: Wed Dec 9, 12:00 PM ET
-Source: posts/new-city/2026-12-09-app-screen-iphone-takeout/v3
+Source: posts/new-city/2026-12-09-app-screen-iphone-takeout/v6
 Placeholders: none
 
 ## TikTok caption

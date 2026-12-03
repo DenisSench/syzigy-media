@@ -1,0 +1,30 @@
+{
+  "post": "new-city/2026-12-13-app-screen-iphone-neighbors",
+  "format": "native-reel",
+  "version": "v1",
+  "review_status": "review",
+  "slot": "2",
+  "slot_time": "19:00",
+  "ai_imagery": true,
+  "snapchat": {
+    "caption_source": "post.md",
+    "reel_seconds": 18.5,
+    "over_60s": false
+  },
+  "youtube": {
+    "copy_source": "post.md",
+    "pending": false
+  },
+  "placeholders": [],
+  "built": "2026-12-03T17:00:27-05:00",
+  "files": {
+    "kit/README.md": "1fc6d1b1ad98b76e3a3abf825397897a2c3f2477677b5c69d0feb3ab686c1053",
+    "kit/index.html": "6396c32c0aeeeffc00bad5f21249f4636060200504eb2944f8984ee72f093735",
+    "kit/instagram_caption.txt": "5f7b9aea4b759ba4e5f5b88ba15011188264d5302398f9a1e1627a6f07f20895",
+    "kit/snapchat_caption.txt": "d076d7ee72dca1006df90c4edfc3cbadcf688e2d4dab5b71c7074cb6f2dec42f",
+    "kit/tiktok_caption.txt": "0cb40ac3c2a6fd6af1691ce00edbf2d55adb8a8c216454178e0a7681c443eaf5",
+    "kit/youtube_description.txt": "aa967cfea7b162db0b4fd8115dd980a7318c026453fc3f0c30bb1dd89812ca43",
+    "kit/youtube_title.txt": "c2361414916f33126801d7941cb606af7585c51467217898451c4101a1ca3426",
+    "reel.mp4": "eb29daaa77397b5f339a7ebcd5c544697c202643c77cdf5711f382e4b0c52243"
+  }
+}

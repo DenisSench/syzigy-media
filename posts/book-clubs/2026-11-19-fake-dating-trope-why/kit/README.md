@@ -1,6 +1,6 @@
 # Kit: 2026-11-19-fake-dating-trope-why
 
-Status: Review stills (not the TikTok posting file)
+Status: Download reel.mp4 (9:16, 1.1 MB)
 Slot: Thu Nov 19, time TBD
 Source: posts/book-clubs/2026-11-19-fake-dating-trope-why/v10
 Placeholders: none

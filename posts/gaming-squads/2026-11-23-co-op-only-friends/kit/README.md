@@ -1,6 +1,6 @@
 # Kit: 2026-11-23-co-op-only-friends
 
-Approval: Review stills (not the TikTok posting file)
+Approval: Download reel.mp4 (9:16, 0.9 MB)
 Slot: Mon Nov 23, time TBD
 Source: posts/gaming-squads/2026-11-23-co-op-only-friends/v12
 Placeholders: none

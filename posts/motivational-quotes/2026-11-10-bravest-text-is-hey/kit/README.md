@@ -1,6 +1,6 @@
 # Kit: 2026-11-10-bravest-text-is-hey
 
-Approval: Review stills (not the TikTok posting file)
+Approval: Download reel.mp4 (9:16, 1.3 MB)
 Slot: Tue Nov 10, 10:00 PM ET
 Source: posts/motivational-quotes/2026-11-10-bravest-text-is-hey/v8
 Placeholders: none

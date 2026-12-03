@@ -1,6 +1,6 @@
 # Kit: 2026-11-15-sunday-scaries-fyp
 
-Status: Review stills (not the TikTok posting file)
+Status: Download reel.mp4 (9:16, 1.3 MB)
 Slot: Sun Nov 15, time TBD
 Source: posts/motivational-quotes/2026-11-15-sunday-scaries-fyp/v11
 Placeholders: none

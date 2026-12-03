@@ -1,6 +1,6 @@
 # Kit: 2026-11-18-gg-same-person
 
-Status: Review stills (not the TikTok posting file)
+Status: Download reel.mp4 (9:16, 1.3 MB)
 Slot: Wed Nov 18, time TBD
 Source: posts/gaming-squads/2026-11-18-gg-same-person/v10
 Placeholders: none

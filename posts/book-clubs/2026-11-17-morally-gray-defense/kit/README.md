@@ -1,6 +1,6 @@
 # Kit: 2026-11-17-morally-gray-defense
 
-Status: Review stills (not the TikTok posting file)
+Status: Download reel.mp4 (9:16, 1.4 MB)
 Slot: Tue Nov 17, time TBD
 Source: posts/book-clubs/2026-11-17-morally-gray-defense/v10
 Placeholders: none

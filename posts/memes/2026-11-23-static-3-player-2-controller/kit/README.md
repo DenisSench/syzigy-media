@@ -1,6 +1,6 @@
 # Kit: 2026-11-23-static-3-player-2-controller
 
-Approval: Approved by Denis: one approval for TikTok, Instagram and Snapchat (same asset).
+Approval: Download reel.mp4 (9:16, 14.9 MB)
 Slot: Mon Nov 23, time TBD
 Source: posts/memes/2026-11-23-static-3-player-2-controller/v1
 Placeholders: none

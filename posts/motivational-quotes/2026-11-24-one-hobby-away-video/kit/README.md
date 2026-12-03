@@ -1,6 +1,6 @@
 # Kit: 2026-11-24-one-hobby-away-video
 
-Status: Frame stills (review only)
+Status: Download reel.mp4 (9:16, 1.2 MB)
 Slot: Tue Nov 24, time TBD
 Source: posts/motivational-quotes/2026-11-24-one-hobby-away-video/v10
 Placeholders: none

@@ -1,6 +1,6 @@
 # Kit: 2026-11-14-cozy-saturday-short-book
 
-Approval: Review stills (not the TikTok posting file)
+Approval: Download reel.mp4 (YouTube Shorts and Snapchat)
 Slot: Mon Nov 16, 9:00 PM ET
 Source: posts/book-clubs/2026-11-14-cozy-saturday-short-book/v10
 Placeholders: none

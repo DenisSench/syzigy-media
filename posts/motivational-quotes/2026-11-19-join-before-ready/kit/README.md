@@ -1,6 +1,6 @@
 # Kit: 2026-11-19-join-before-ready
 
-Status: Review stills (not the TikTok posting file)
+Status: Download reel.mp4 (9:16, 1.2 MB)
 Slot: Thu Nov 19, time TBD
 Source: posts/motivational-quotes/2026-11-19-join-before-ready/v10
 Placeholders: none

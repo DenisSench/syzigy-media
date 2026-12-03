@@ -1,6 +1,6 @@
 # Kit: 2026-11-15-dnfs-i-still-think-about
 
-Approval: Review stills (not the TikTok posting file)
+Approval: Download reel.mp4 (YouTube Shorts and Snapchat)
 Slot: Tue Nov 17, 5:00 PM ET
 Source: posts/book-clubs/2026-11-15-dnfs-i-still-think-about/v10
 Placeholders: none

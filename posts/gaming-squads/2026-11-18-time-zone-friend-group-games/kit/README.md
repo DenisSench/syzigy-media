@@ -1,6 +1,6 @@
 # Kit: 2026-11-18-time-zone-friend-group-games
 
-Status: Review stills (not the TikTok posting file)
+Status: Download reel.mp4 (9:16, 1.6 MB)
 Slot: Wed Nov 18, time TBD
 Source: posts/gaming-squads/2026-11-18-time-zone-friend-group-games/v10
 Placeholders: none

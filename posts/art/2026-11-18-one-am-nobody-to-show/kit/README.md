@@ -1,6 +1,6 @@
 # Kit: 2026-11-18-one-am-nobody-to-show
 
-Status: Review stills (not the TikTok posting file)
+Status: Download reel.mp4 (9:16, 1.4 MB)
 Slot: Wed Nov 18, time TBD
 Source: posts/art/2026-11-18-one-am-nobody-to-show/v10
 Placeholders: none

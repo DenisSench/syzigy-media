@@ -1,6 +1,6 @@
 # Kit: 2026-11-23-nicknames-make-zero-sense
 
-Approval: Review stills (not the TikTok posting file)
+Approval: Download reel.mp4 (YouTube Shorts and Snapchat)
 Slot: Sun Nov 15, 12:00 PM ET
 Source: posts/pets/2026-11-23-nicknames-make-zero-sense/v12
 Placeholders: none

@@ -1,6 +1,6 @@
 # Kit: 2026-11-19-counted-the-delivery-guy
 
-Status: Review stills (not the TikTok posting file)
+Status: Download reel.mp4 (9:16, 1.3 MB)
 Slot: Thu Nov 19, time TBD
 Source: posts/new-city/2026-11-19-counted-the-delivery-guy/v10
 Placeholders: none

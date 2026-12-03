@@ -1,6 +1,6 @@
 # Kit: 2026-11-18-no-next-to-someone
 
-Status: Review stills (not the TikTok posting file)
+Status: Download reel.mp4 (9:16, 1.5 MB)
 Slot: Wed Nov 18, time TBD
 Source: posts/college/2026-11-18-no-next-to-someone/v10
 Placeholders: none

@@ -1,6 +1,6 @@
 # Kit: 2026-11-17-pet-saw-whole-week
 
-Status: Review stills (not the TikTok posting file)
+Status: Download reel.mp4 (9:16, 1.7 MB)
 Slot: Tue Nov 17, time TBD
 Source: posts/pets/2026-11-17-pet-saw-whole-week/v10
 Placeholders: none

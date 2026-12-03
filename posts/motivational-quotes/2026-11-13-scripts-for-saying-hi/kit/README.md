@@ -1,6 +1,6 @@
 # Kit: 2026-11-13-scripts-for-saying-hi
 
-Approval: Review stills (not the TikTok posting file)
+Approval: Download reel.mp4 (YouTube Shorts and Snapchat)
 Slot: Sun Nov 15, 9:00 PM ET
 Source: posts/motivational-quotes/2026-11-13-scripts-for-saying-hi/v10
 Placeholders: none

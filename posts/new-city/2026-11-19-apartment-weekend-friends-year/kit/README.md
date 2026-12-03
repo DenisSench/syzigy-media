@@ -1,6 +1,6 @@
 # Kit: 2026-11-19-apartment-weekend-friends-year
 
-Status: Review stills (not the TikTok posting file)
+Status: Download reel.mp4 (9:16, 1.5 MB)
 Slot: Thu Nov 19, time TBD
 Source: posts/new-city/2026-11-19-apartment-weekend-friends-year/v10
 Placeholders: none

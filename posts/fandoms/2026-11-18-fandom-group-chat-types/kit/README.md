@@ -1,6 +1,6 @@
 # Kit: 2026-11-18-fandom-group-chat-types
 
-Status: Review stills (not the TikTok posting file)
+Status: Download reel.mp4 (9:16, 1.5 MB)
 Slot: Wed Nov 18, time TBD
 Source: posts/fandoms/2026-11-18-fandom-group-chat-types/v10
 Placeholders: none

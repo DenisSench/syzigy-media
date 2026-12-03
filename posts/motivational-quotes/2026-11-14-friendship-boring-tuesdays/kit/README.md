@@ -1,6 +1,6 @@
 # Kit: 2026-11-14-friendship-boring-tuesdays
 
-Approval: Frame stills (review only)
+Approval: Download reel.mp4 (9:16, 1.2 MB)
 Slot: Tue Nov 17, 12:00 PM ET
 Source: posts/motivational-quotes/2026-11-14-friendship-boring-tuesdays/v10
 Placeholders: none

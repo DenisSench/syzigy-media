@@ -1,6 +1,6 @@
 # Kit: 2026-11-18-pet-sitter-best-friend
 
-Status: Review stills (not the TikTok posting file)
+Status: Download reel.mp4 (9:16, 1.3 MB)
 Slot: Wed Nov 18, time TBD
 Source: posts/pets/2026-11-18-pet-sitter-best-friend/v10
 Placeholders: none

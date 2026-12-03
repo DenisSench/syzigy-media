@@ -1,6 +1,6 @@
 # Kit: 2026-11-12-thriller-thursday-locked-room
 
-Approval: Review stills (not the TikTok posting file)
+Approval: Download reel.mp4 (YouTube Shorts and Snapchat)
 Slot: Fri Nov 13, 9:00 PM ET
 Source: posts/book-clubs/2026-11-12-thriller-thursday-locked-room/v9
 Placeholders: none

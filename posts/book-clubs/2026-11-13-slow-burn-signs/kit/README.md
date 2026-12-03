@@ -1,6 +1,6 @@
 # Kit: 2026-11-13-slow-burn-signs
 
-Approval: Review stills (not the TikTok posting file)
+Approval: Download reel.mp4 (YouTube Shorts and Snapchat)
 Slot: Sun Nov 15, 5:30 PM ET
 Source: posts/book-clubs/2026-11-13-slow-burn-signs/v10
 Placeholders: none

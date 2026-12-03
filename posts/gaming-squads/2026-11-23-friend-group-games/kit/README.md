@@ -1,6 +1,6 @@
 # Kit: 2026-11-23-friend-group-games
 
-Approval: Review stills (not the TikTok posting file)
+Approval: Download reel.mp4 (YouTube Shorts and Snapchat)
 Slot: Fri Nov 13, 5:00 PM ET
 Source: posts/gaming-squads/2026-11-23-friend-group-games/v12
 Placeholders: none

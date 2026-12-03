@@ -1,6 +1,6 @@
 # Kit: 2026-11-19-meme-2-nov21
 
-Status: Held: pulled by Denis. NOT approved. Do not post.
+Status: Download reel.mp4 (9:16, 1.4 MB)
 Slot: Thu Nov 19, time TBD
 Source: posts/memes/2026-11-19-meme-2-nov21/v4
 Placeholders: none

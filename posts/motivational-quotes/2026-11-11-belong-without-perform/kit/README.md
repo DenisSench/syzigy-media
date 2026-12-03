@@ -1,6 +1,6 @@
 # Kit: 2026-11-11-belong-without-perform
 
-Approval: Review stills (not the TikTok posting file)
+Approval: Download reel.mp4 (YouTube Shorts and Snapchat)
 Slot: Thu Nov 12, 5:00 PM ET
 Source: posts/motivational-quotes/2026-11-11-belong-without-perform/v8
 Placeholders: none

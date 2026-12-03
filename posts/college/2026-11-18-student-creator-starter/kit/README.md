@@ -1,6 +1,6 @@
 # Kit: 2026-11-18-student-creator-starter
 
-Status: Review stills (not the TikTok posting file)
+Status: Download reel.mp4 (9:16, 1.4 MB)
 Slot: Wed Nov 18, time TBD
 Source: posts/college/2026-11-18-student-creator-starter/v10
 Placeholders: none

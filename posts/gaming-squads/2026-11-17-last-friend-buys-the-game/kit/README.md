@@ -1,6 +1,6 @@
 # Kit: 2026-11-17-last-friend-buys-the-game
 
-Approval: Review stills (not the TikTok posting file)
+Approval: Download reel.mp4 (9:16, 1.5 MB)
 Slot: Sun Nov 22, 12:00 PM ET
 Source: posts/gaming-squads/2026-11-17-last-friend-buys-the-game/v10
 Placeholders: none

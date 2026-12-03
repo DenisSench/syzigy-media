@@ -1,6 +1,6 @@
 # Kit: 2026-11-13-romance-like-groupchat
 
-Approval: Review stills (not the TikTok posting file)
+Approval: Download reel.mp4 (YouTube Shorts and Snapchat)
 Slot: Sun Nov 15, 3:00 PM ET
 Source: posts/book-clubs/2026-11-13-romance-like-groupchat/v10
 Placeholders: none

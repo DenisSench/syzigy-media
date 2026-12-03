@@ -1,6 +1,6 @@
 # Kit: 2026-11-20-book-felt-like-friend
 
-Status: Review stills (not the TikTok posting file)
+Status: Download reel.mp4 (9:16, 1.3 MB)
 Slot: Fri Nov 20, time TBD
 Source: posts/book-clubs/2026-11-20-book-felt-like-friend/v11
 Placeholders: none

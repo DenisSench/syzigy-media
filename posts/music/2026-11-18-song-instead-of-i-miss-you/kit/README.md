@@ -1,6 +1,6 @@
 # Kit: 2026-11-18-song-instead-of-i-miss-you
 
-Status: Review stills (not the TikTok posting file)
+Status: Download reel.mp4 (9:16, 1.3 MB)
 Slot: Wed Nov 18, time TBD
 Source: posts/music/2026-11-18-song-instead-of-i-miss-you/v10
 Placeholders: none

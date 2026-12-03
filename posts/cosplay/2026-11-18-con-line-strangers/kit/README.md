@@ -1,6 +1,6 @@
 # Kit: 2026-11-18-con-line-strangers
 
-Status: Review stills (not the TikTok posting file)
+Status: Download reel.mp4 (9:16, 1.4 MB)
 Slot: Wed Nov 18, time TBD
 Source: posts/cosplay/2026-11-18-con-line-strangers/v10
 Placeholders: none

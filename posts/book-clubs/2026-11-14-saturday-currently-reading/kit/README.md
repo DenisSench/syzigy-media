@@ -1,6 +1,6 @@
 # Kit: 2026-11-14-saturday-currently-reading
 
-Approval: Review stills (not the TikTok posting file)
+Approval: Download reel.mp4 (9:16, 1.2 MB)
 Slot: Mon Nov 16, 12:00 PM ET
 Source: posts/book-clubs/2026-11-14-saturday-currently-reading/v10
 Placeholders: none

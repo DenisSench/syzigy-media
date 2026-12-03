@@ -1,6 +1,6 @@
 # Kit: 2026-11-21-gaming-chat-is-friend-group
 
-Approval: Review stills (not the TikTok posting file)
+Approval: Download reel.mp4 (9:16, 1.5 MB)
 Slot: Sat Nov 21, 12:00 PM ET
 Source: posts/gaming-squads/2026-11-21-gaming-chat-is-friend-group/v10
 Placeholders: none

@@ -1,6 +1,6 @@
 # Kit: 2026-11-15-cozy-mystery-starter
 
-Approval: Review stills (not the TikTok posting file)
+Approval: Download reel.mp4 (9:16, 1.7 MB)
 Slot: Wed Nov 18, 5:00 PM ET
 Source: posts/book-clubs/2026-11-15-cozy-mystery-starter/v10
 Placeholders: none

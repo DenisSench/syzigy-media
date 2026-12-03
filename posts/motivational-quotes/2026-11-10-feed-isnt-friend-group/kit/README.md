@@ -1,6 +1,6 @@
 # Kit: 2026-11-10-feed-isnt-friend-group
 
-Approval: Review stills (not the TikTok posting file)
+Approval: Download reel.mp4 (YouTube Shorts and Snapchat)
 Slot: Tue Nov 10, 6:00 PM ET
 Source: posts/motivational-quotes/2026-11-10-feed-isnt-friend-group/v8
 Placeholders: none

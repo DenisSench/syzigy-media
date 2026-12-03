@@ -1,6 +1,6 @@
 # Kit: 2026-11-18-dog-small-talk-vs-adult
 
-Status: Review stills (not the TikTok posting file)
+Status: Download reel.mp4 (9:16, 1.5 MB)
 Slot: Wed Nov 18, time TBD
 Source: posts/pets/2026-11-18-dog-small-talk-vs-adult/v10
 Placeholders: none

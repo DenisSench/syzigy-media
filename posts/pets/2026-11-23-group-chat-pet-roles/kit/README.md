@@ -1,6 +1,6 @@
 # Kit: 2026-11-23-group-chat-pet-roles
 
-Status: Review stills (not the TikTok posting file)
+Status: Download reel.mp4 (9:16, 1.3 MB)
 Slot: Mon Nov 23, time TBD
 Source: posts/pets/2026-11-23-group-chat-pet-roles/v12
 Placeholders: none

@@ -680,35 +680,32 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:static-4-cat-coworker@syzigy-media.vijostudio.com
-DTSTAMP:20261203T051353Z
-SEQUENCE:8
+DTSTAMP:20261203T081156Z
+SEQUENCE:9
 DTSTART;TZID=America/New_York:20261202T190000
 DTEND;TZID=America/New_York:20261202T191500
-SUMMARY:[Needs you] Even Sr. Furry wants to join the chat [TT/IG/SC/YT]
+SUMMARY:[Posted] Even Sr. Furry wants to join the chat [TT/IG/SC/YT]
 DESCRIPTION:⚠ One-off time: evening slot under Denis Nov 30 autonomy plan
-  is 19:00 ET\, not 21:00.\nStatus: Approve\nPlatforms: TikTok+Instagram+Sn
- apchat+YouTube\nTikTok: photo-carousel inbox draft (lands ~2 h before the 
- slot)\, then publish in the app.\nInstagram: hand-post the Reel from the k
- it.\nSnapchat: posted.\nYouTube Shorts: hand-post the same 9:16 reel from 
- the kit. Title and description are in the kit's YouTube Shorts section whe
- n Ella has written a ### YouTube block\; otherwise copy is pending.\n\nKit
- : https://syzigy-media.vijostudio.com/posts/memes/2026-11-23-static-4-cat-
- coworker/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn3d5sy2
- /#overview
+  is 19:00 ET\, not 21:00.\nStatus: Posted\nPlatforms: TikTok+Instagram+Sna
+ pchat+YouTube\nTikTok: photo-carousel inbox draft (lands ~2 h before the s
+ lot)\, then publish in the app.\nInstagram: hand-post the Reel from the ki
+ t.\nSnapchat: posted.\nYouTube: posted.\n\nKit: https://syzigy-media.vijos
+ tudio.com/posts/memes/2026-11-23-static-4-cat-coworker/kit/\nDashboard: ht
+ tps://syzigy-media.vijostudio.com/cal-tn3d5sy2/#overview
 URL:https://syzigy-media.vijostudio.com/posts/memes/2026-11-23-static-4-cat
  -coworker/kit/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] Even Sr. Furry wants to join the chat [TT/IG/SC/YT]
-  in 30 min
+DESCRIPTION:[Posted] Even Sr. Furry wants to join the chat [TT/IG/SC/YT] in
+  30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] Even Sr. Furry wants to join the chat [TT/IG/SC/YT]
-  in 5 min
+DESCRIPTION:[Posted] Even Sr. Furry wants to join the chat [TT/IG/SC/YT] in
+  5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT

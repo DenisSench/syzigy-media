@@ -1,7 +1,7 @@
 {
   "post": "gaming-squads/2026-12-03-text-anyone-on-friday",
   "format": "native-reel",
-  "version": "v1",
+  "version": "v2",
   "review_status": "review",
   "slot": "1",
   "slot_time": "12:00",
@@ -16,15 +16,15 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-03T13:37:32-05:00",
+  "built": "2026-12-03T14:01:04-05:00",
   "files": {
-    "kit/README.md": "dce0ae8b4c1959cb6744825b4fef8f7ebd2dfd4d7c39af56a0a5c56eefa33691",
-    "kit/index.html": "aec66d1efb1c59aa53d0d0ed34da32e2c8b28da9ccf27e9f9ebb27bfc826e1ca",
+    "kit/README.md": "445dcbe6dae907a005301d62e5e662f2845b5480e01522677945635180d4048d",
+    "kit/index.html": "a2146dbc0e4da9da88d37fa08b8b4be166a429726f36ffda6ced6c5193547bbd",
     "kit/instagram_caption.txt": "e35ae61deab18319a48cd90f8945b234a15f575856b648398a8a4d0a147b568f",
     "kit/snapchat_caption.txt": "b85f22cba206967401de1769a2bbc2a2bf6c1ccff509448aa0aa54c3a88b6d3b",
     "kit/tiktok_caption.txt": "ba78e4c17ca0ddab866de13c280f7336130b73a8ebaed8196cb2bd3fd6c1bcc7",
     "kit/youtube_description.txt": "844ea35ce7ef2c737aa8f2a4ace92bf209a4100f9cbb738598757de5d0e24685",
     "kit/youtube_title.txt": "73ff68a16fbb2bdcb2c3caedbe10b921305d3e0fabefb577f1b9d1d9d91f6dbb",
-    "reel.mp4": "2f535b913f3373f98c3ba995f960123f6eca4e2afcc800d56bdefa237a0a767c"
+    "reel.mp4": "c519d737dc5325fda8d54a422f1e2edd168b38e423590e4691d12cfde0b2282c"
   }
 }

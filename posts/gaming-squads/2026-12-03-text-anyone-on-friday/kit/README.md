@@ -1,8 +1,8 @@
 # Kit: 2026-12-03-text-anyone-on-friday
 
-Approval: Download reel.mp4 (9:16, 9.6 MB)
+Approval: Download reel.mp4 (9:16, 13.5 MB)
 Slot: Thu Dec 3, 12:00 PM ET
-Source: posts/gaming-squads/2026-12-03-text-anyone-on-friday/v1
+Source: posts/gaming-squads/2026-12-03-text-anyone-on-friday/v2
 Placeholders: none
 
 ## TikTok caption

@@ -2,7 +2,7 @@
 
 Approval: Download reel.mp4 (9:16, 37.8 MB)
 Slot: Thu Dec 3, 7:00 PM ET
-Source: posts/new-city/2026-12-03-tts-new-city-same-tuesday/v4
+Source: posts/new-city/2026-12-03-tts-new-city-same-tuesday/v5
 Placeholders: none
 
 ## TikTok caption

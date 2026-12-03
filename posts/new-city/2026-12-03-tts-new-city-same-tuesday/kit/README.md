@@ -1,8 +1,8 @@
 # Kit: 2026-12-03-tts-new-city-same-tuesday
 
-Approval: Download reel.mp4 (9:16, 42.1 MB)
+Approval: Download reel.mp4 (9:16, 38.8 MB)
 Slot: Thu Dec 3, 7:00 PM ET
-Source: posts/new-city/2026-12-03-tts-new-city-same-tuesday/v6
+Source: posts/new-city/2026-12-03-tts-new-city-same-tuesday/v7
 Placeholders: none
 
 ## TikTok caption

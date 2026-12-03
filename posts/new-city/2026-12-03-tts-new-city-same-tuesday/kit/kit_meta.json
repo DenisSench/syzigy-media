@@ -1,7 +1,7 @@
 {
   "post": "new-city/2026-12-03-tts-new-city-same-tuesday",
   "format": "native-reel",
-  "version": "v6",
+  "version": "v7",
   "review_status": "review",
   "slot": "2",
   "slot_time": "19:00",
@@ -16,15 +16,15 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-03T14:31:53-05:00",
+  "built": "2026-12-03T15:14:30-05:00",
   "files": {
-    "kit/README.md": "10c851cea0a6ad1c70f30ad36549686373d701eb7d985dd276e41cb2c199344d",
-    "kit/index.html": "06670eec8780b5e492a34eb8e02819eb6845ce2cad70094ad18b35afd56d422f",
+    "kit/README.md": "f0127751381e65aba8ff683018f3cc273ae66ee547077c055218c662d9816cf6",
+    "kit/index.html": "cd544b9eb250e9f08d3e2f3897c6c4a29628b764522e1d3f924562b9adb76d51",
     "kit/instagram_caption.txt": "2e6fc01749afd0c76a2694a48b2e716166fdf6a0ec9aa3db6f33d4f86ee8fcbc",
     "kit/snapchat_caption.txt": "550d5b73948edee8918650d5d5c1b24e448e0e726db177055a2a554a5cd7d359",
     "kit/tiktok_caption.txt": "dfa8e900ff49fd948fd2a486d711a7386d9180abc315dbc304e3404042e07a66",
     "kit/youtube_description.txt": "2d5759533bfb68beca57f060766b96fe8099a4ba5f226f5b5914f502793a251c",
     "kit/youtube_title.txt": "b01e9f99e6aea4e5c85c2590401ddd0cdd819fd5068688c000dd85b6ad60eac1",
-    "reel.mp4": "e38c664afbf14527bd2fc1ca28ad7e4db4272bdc27e8cb0a57afd84ab9ec5e3d"
+    "reel.mp4": "55da4bde373aaf00f068673a1763cdb36de35b3a45fd837cdf27d631ef0ec038"
   }
 }

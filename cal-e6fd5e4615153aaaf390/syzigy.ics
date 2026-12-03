@@ -680,8 +680,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:static-4-cat-coworker@syzigy-media.vijostudio.com
-DTSTAMP:20261202T171236Z
-SEQUENCE:7
+DTSTAMP:20261203T051353Z
+SEQUENCE:8
 DTSTART;TZID=America/New_York:20261202T190000
 DTEND;TZID=America/New_York:20261202T191500
 SUMMARY:[Needs you] Even Sr. Furry wants to join the chat [TT/IG/SC/YT]
@@ -689,17 +689,12 @@ DESCRIPTION:⚠ One-off time: evening slot under Denis Nov 30 autonomy plan
   is 19:00 ET\, not 21:00.\nStatus: Approve\nPlatforms: TikTok+Instagram+Sn
  apchat+YouTube\nTikTok: photo-carousel inbox draft (lands ~2 h before the 
  slot)\, then publish in the app.\nInstagram: hand-post the Reel from the k
- it.\nSnapchat: hand-post the Reel to Spotlight. 1) Download the 9:16 reel 
- to your phone. 2) Open Snapchat as @syzigyapp\, swipe up from the camera t
- o open Memories\, then the Camera Roll tab\, and pick the video. 3) Tap Se
- nd To\, choose Spotlight\, paste the caption and hashtags\, then Post. Or 
- on a computer: my.snapchat.com > Upload to Spotlight. Vertical video\, 60s
-  or less. Caption is in the kit.\nYouTube Shorts: hand-post the same 9:16 
- reel from the kit. Title and description are in the kit's YouTube Shorts s
- ection when Ella has written a ### YouTube block\; otherwise copy is pendi
- ng.\n\nKit: https://syzigy-media.vijostudio.com/posts/memes/2026-11-23-sta
- tic-4-cat-coworker/kit/\nDashboard: https://syzigy-media.vijostudio.com/ca
- l-tn3d5sy2/#overview
+ it.\nSnapchat: posted.\nYouTube Shorts: hand-post the same 9:16 reel from 
+ the kit. Title and description are in the kit's YouTube Shorts section whe
+ n Ella has written a ### YouTube block\; otherwise copy is pending.\n\nKit
+ : https://syzigy-media.vijostudio.com/posts/memes/2026-11-23-static-4-cat-
+ coworker/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn3d5sy2
+ /#overview
 URL:https://syzigy-media.vijostudio.com/posts/memes/2026-11-23-static-4-cat
  -coworker/kit/
 TRANSP:TRANSPARENT

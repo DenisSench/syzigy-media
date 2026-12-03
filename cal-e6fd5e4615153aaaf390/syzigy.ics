@@ -550,34 +550,6 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:approve-static-4-cat-coworker@syzigy-media.vijostudio.com
-DTSTAMP:20261202T171236Z
-SEQUENCE:1
-DTSTART;TZID=America/New_York:20261201T090000
-DTEND;TZID=America/New_York:20261201T091500
-SUMMARY:Approve: Even Sr. Furry wants to join the chat
-DESCRIPTION:static-4-cat-coworker is 'Approve' and is due 2026-12-02 19:00 
- ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\, Insta
- gram and Snapchat. Approve or skip it in the Commander chat (or the dashbo
- ard Approve button).\nKit: https://syzigy-media.vijostudio.com/posts/memes
- /2026-11-23-static-4-cat-coworker/kit/\nDashboard: https://syzigy-media.vi
- jostudio.com/cal-tn3d5sy2/#overview
-URL:https://syzigy-media.vijostudio.com/posts/memes/2026-11-23-static-4-cat
- -coworker/kit/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Approve: Even Sr. Furry wants to join the chat in 30 min
-TRIGGER:-PT30M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Approve: Even Sr. Furry wants to join the chat in 5 min
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:quiz-pet-people-signs@syzigy-media.vijostudio.com
 DTSTAMP:20261202T172723Z
 SEQUENCE:5
@@ -1569,6 +1541,64 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[Needs you] My “I’m just browsing” bookstore receipt. [TT
  /IG/SC/YT] in 5 min
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:approve-static-7-dog-guarding-oven@syzigy-media.vijostudio.com
+DTSTAMP:20261203T051318Z
+SEQUENCE:1
+DTSTART;TZID=America/New_York:20261209T090000
+DTEND;TZID=America/New_York:20261209T091500
+SUMMARY:Approve: My dog guarding the oven like it owes him money.
+DESCRIPTION:static-7-dog-guarding-oven is 'Approve' and is due 2026-12-10 1
+ 2:00 ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\, 
+ Instagram and Snapchat. Approve or skip it in the Commander chat (or the d
+ ashboard Approve button).\nKit: https://syzigy-media.vijostudio.com/posts/
+ memes/2026-11-25-static-7-dog-guarding-oven/kit/\nDashboard: https://syzig
+ y-media.vijostudio.com/cal-tn3d5sy2/#overview
+URL:https://syzigy-media.vijostudio.com/posts/memes/2026-11-25-static-7-dog
+ -guarding-oven/kit/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Approve: My dog guarding the oven like it owes him money. in 30
+  min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Approve: My dog guarding the oven like it owes him money. in 5 
+ min
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:approve-text-squad-one-quick-game@syzigy-media.vijostudio.com
+DTSTAMP:20261203T051318Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261209T090000
+DTEND;TZID=America/New_York:20261209T091500
+SUMMARY:Approve: What one quick game means in my squad
+DESCRIPTION:text-squad-one-quick-game is 'Approve' and is due 2026-12-10 19
+ :00 ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\, I
+ nstagram and Snapchat. Approve or skip it in the Commander chat (or the da
+ shboard Approve button).\nKit: https://syzigy-media.vijostudio.com/posts/g
+ aming-squads/2026-12-10-text-squad-one-quick-game/kit/\nDashboard: https:/
+ /syzigy-media.vijostudio.com/cal-tn3d5sy2/#overview
+URL:https://syzigy-media.vijostudio.com/posts/gaming-squads/2026-12-10-text
+ -squad-one-quick-game/kit/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Approve: What one quick game means in my squad in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Approve: What one quick game means in my squad in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT

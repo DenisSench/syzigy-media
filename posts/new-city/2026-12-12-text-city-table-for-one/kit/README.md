@@ -1,6 +1,6 @@
 # Kit: 2026-12-12-text-city-table-for-one
 
-Approval: Download reel.mp4 (9:16, 17.4 MB)
+Approval: Download reel.mp4 (9:16, 16.3 MB)
 Slot: Sat Dec 12, 12:00 PM ET
 Source: posts/new-city/2026-12-12-text-city-table-for-one/v1
 Placeholders: none

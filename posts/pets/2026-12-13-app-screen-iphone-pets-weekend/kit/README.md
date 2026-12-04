@@ -1,8 +1,8 @@
 # Kit: 2026-12-13-app-screen-iphone-pets-weekend
 
-Approval: Download reel.mp4 (9:16, 4.7 MB)
+Approval: Download reel.mp4 (9:16, 4.9 MB)
 Slot: Sun Dec 13, 12:00 PM ET
-Source: posts/pets/2026-12-13-app-screen-iphone-pets-weekend/v1
+Source: posts/pets/2026-12-13-app-screen-iphone-pets-weekend/v2
 Placeholders: none
 
 ## TikTok caption

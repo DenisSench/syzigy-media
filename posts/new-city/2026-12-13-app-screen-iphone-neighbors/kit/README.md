@@ -1,8 +1,8 @@
 # Kit: 2026-12-13-app-screen-iphone-neighbors
 
-Approval: Download reel.mp4 (9:16, 11.8 MB)
+Approval: Download reel.mp4 (9:16, 12.2 MB)
 Slot: Sun Dec 13, 7:00 PM ET
-Source: posts/new-city/2026-12-13-app-screen-iphone-neighbors/v1
+Source: posts/new-city/2026-12-13-app-screen-iphone-neighbors/v2
 Placeholders: none
 
 ## TikTok caption

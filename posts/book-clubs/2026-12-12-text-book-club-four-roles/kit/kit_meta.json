@@ -1,7 +1,7 @@
 {
   "post": "book-clubs/2026-12-12-text-book-club-four-roles",
   "format": "native-reel",
-  "version": "v1",
+  "version": "v2",
   "review_status": "review",
   "slot": "2",
   "slot_time": "19:00",
@@ -16,15 +16,15 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-03T20:12:39-05:00",
+  "built": "2026-12-04T00:11:21-05:00",
   "files": {
-    "kit/README.md": "416ef279983affed62291cc2b532a67932147aab5e4d2c9a0ddc26df74a17305",
-    "kit/index.html": "d62bf2a866dcbe25613536d55805037159bc2acfbb80a31a4038dcbea7e2eb5e",
+    "kit/README.md": "ec86f36cd980c95991022f22fb8ba64c663b92fbba633e25e4495c0cb1a8d02c",
+    "kit/index.html": "3419e2a83d343d70dd5d7dfa3c3ae07617f0c622bdcb3e463f2ed7f79f205937",
     "kit/instagram_caption.txt": "48476743e901dacce6c4fb96d2cf5e60f70d76d0279e641f90a090a6d588bd7e",
     "kit/snapchat_caption.txt": "0b6c747ef285b748645835d0a834ca8652f42a5bcb05f611521e375de916e43b",
     "kit/tiktok_caption.txt": "912ec99fa9ec2a7df43336ad720192e85162fecbead2e8cd91230647444c19c8",
     "kit/youtube_description.txt": "8ef97a1663b3273b551d51621fc448dc2dde03f60b1cfd79d37f18377f33a4e5",
     "kit/youtube_title.txt": "bd9b8ebdbf0cfb900c6f98e535d1e182d3c91d748695c9181db16687611e2832",
-    "reel.mp4": "56e8767b7ab51e66718c8f30f9b744edf6b11ee3f9fbc39931665dcd6dffe41a"
+    "reel.mp4": "b0926ed30e0551d50bbd9b249c5400d57038bc4e5ce8e2832e1d3c3ea6faa2a6"
   }
 }

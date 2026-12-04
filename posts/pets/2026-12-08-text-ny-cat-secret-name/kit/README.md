@@ -1,8 +1,8 @@
 # Kit: 2026-12-08-text-ny-cat-secret-name
 
-Approval: Download reel.mp4 (9:16, 16.8 MB)
+Approval: Download reel.mp4 (9:16, 19.3 MB)
 Slot: Tue Dec 8, 12:00 PM ET
-Source: posts/pets/2026-12-08-text-ny-cat-secret-name/v1
+Source: posts/pets/2026-12-08-text-ny-cat-secret-name/v2
 Placeholders: none
 
 ## TikTok caption

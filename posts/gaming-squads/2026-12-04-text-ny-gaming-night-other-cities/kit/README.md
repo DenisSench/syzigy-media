@@ -1,8 +1,8 @@
 # Kit: 2026-12-04-text-ny-gaming-night-other-cities
 
-Approval: Download reel.mp4 (9:16, 13.6 MB)
+Approval: Download reel.mp4 (9:16, 13.9 MB)
 Slot: Fri Dec 4, 7:00 PM ET
-Source: posts/gaming-squads/2026-12-04-text-ny-gaming-night-other-cities/v2
+Source: posts/gaming-squads/2026-12-04-text-ny-gaming-night-other-cities/v3
 Placeholders: none
 
 ## TikTok caption

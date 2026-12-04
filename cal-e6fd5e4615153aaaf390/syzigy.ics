@@ -590,34 +590,6 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:approve-tts-new-city-same-tuesday@syzigy-media.vijostudio.com
-DTSTAMP:20261130T150931Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261202T090000
-DTEND;TZID=America/New_York:20261202T091500
-SUMMARY:Approve: I moved in August and then I hid in takeout.
-DESCRIPTION:tts-new-city-same-tuesday is 'Approve' and is due 2026-12-03 19
- :00 ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\, I
- nstagram and Snapchat. Approve or skip it in the Commander chat (or the da
- shboard Approve button).\nKit: https://syzigy-media.vijostudio.com/posts/n
- ew-city/2026-12-03-tts-new-city-same-tuesday/kit/\nDashboard: https://syzi
- gy-media.vijostudio.com/cal-tn3d5sy2/#overview
-URL:https://syzigy-media.vijostudio.com/posts/new-city/2026-12-03-tts-new-c
- ity-same-tuesday/kit/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Approve: I moved in August and then I hid in takeout. in 30 min
-TRIGGER:-PT30M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Approve: I moved in August and then I hid in takeout. in 5 min
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:tts-solo-queue-found-them@syzigy-media.vijostudio.com
 DTSTAMP:20261202T202017Z
 SEQUENCE:10
@@ -1600,6 +1572,64 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[Needs you] Would you rather text first in a new-city group cha
  t? [TT/IG/SC/YT] in 5 min
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:approve-static-5-one-more-chapter-2am@syzigy-media.vijostudio.com
+DTSTAMP:20261204T050531Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261210T090000
+DTEND;TZID=America/New_York:20261210T091500
+SUMMARY:Approve: 'Just one more chapter' at 2am.
+DESCRIPTION:static-5-one-more-chapter-2am is 'Approve' and is due 2026-12-1
+ 1 19:00 ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok
+ \, Instagram and Snapchat. Approve or skip it in the Commander chat (or th
+ e dashboard Approve button).\nKit: https://syzigy-media.vijostudio.com/pos
+ ts/memes/2026-11-23-static-5-one-more-chapter-2am/kit/\nDashboard: https:/
+ /syzigy-media.vijostudio.com/cal-tn3d5sy2/#overview
+URL:https://syzigy-media.vijostudio.com/posts/memes/2026-11-23-static-5-one
+ -more-chapter-2am/kit/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Approve: 'Just one more chapter' at 2am. in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Approve: 'Just one more chapter' at 2am. in 5 min
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:approve-text-book-finished-tuesday@syzigy-media.vijostudio.com
+DTSTAMP:20261204T050531Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261210T090000
+DTEND;TZID=America/New_York:20261210T091500
+SUMMARY:Approve: I finished the book on Tuesday and had nobody to tell.
+DESCRIPTION:text-book-finished-tuesday is 'Approve' and is due 2026-12-11 1
+ 2:00 ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\, 
+ Instagram and Snapchat. Approve or skip it in the Commander chat (or the d
+ ashboard Approve button).\nKit: https://syzigy-media.vijostudio.com/posts/
+ book-clubs/2026-12-11-text-book-finished-tuesday/kit/\nDashboard: https://
+ syzigy-media.vijostudio.com/cal-tn3d5sy2/#overview
+URL:https://syzigy-media.vijostudio.com/posts/book-clubs/2026-12-11-text-bo
+ ok-finished-tuesday/kit/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Approve: I finished the book on Tuesday and had nobody to tell.
+  in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Approve: I finished the book on Tuesday and had nobody to tell.
+  in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT

@@ -1,8 +1,8 @@
 # Kit: 2026-12-06-text-ny-train-book-ending
 
-Approval: Download reel.mp4 (9:16, 15.0 MB)
+Approval: Download reel.mp4 (9:16, 12.7 MB)
 Slot: Sun Dec 6, 12:00 PM ET
-Source: posts/book-clubs/2026-12-06-text-ny-train-book-ending/v1
+Source: posts/book-clubs/2026-12-06-text-ny-train-book-ending/v2
 Placeholders: none
 
 ## TikTok caption

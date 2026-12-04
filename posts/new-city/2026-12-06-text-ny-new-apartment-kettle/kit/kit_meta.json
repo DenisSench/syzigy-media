@@ -1,7 +1,7 @@
 {
   "post": "new-city/2026-12-06-text-ny-new-apartment-kettle",
   "format": "native-reel",
-  "version": "v1",
+  "version": "v2",
   "review_status": "review",
   "slot": "2",
   "slot_time": "19:00",
@@ -16,15 +16,15 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-03T23:38:17-05:00",
+  "built": "2026-12-04T00:05:32-05:00",
   "files": {
-    "kit/README.md": "8fcccaf8ccbba72435d5d7bca512eb8e118e1d4b7a80b337008b9a0e6be30d4e",
-    "kit/index.html": "5b5717272f35f1399f9b887a19dd34249d27d9ab15275fd8186b9519c424171e",
-    "kit/instagram_caption.txt": "b7149e0f1ad788cba97bd95108c02ddb510f220b8430611df4aa68859c03062a",
-    "kit/snapchat_caption.txt": "376a42626c2133008fcdba8f4768babfb54df425421cab7ec1867b0be0b9dbdc",
-    "kit/tiktok_caption.txt": "1a3b6af5d0674544f0c43ec198a4a8016e88881e11fab975f3cb44267cbaab1d",
-    "kit/youtube_description.txt": "1bf40dc261cc5a2d008115a573261b2262b0a6b8babb261dfdcc564e7e4ab67f",
-    "kit/youtube_title.txt": "49586855287afea71bd339197f02bf2b9ca30f67a14a99477628b366ca71dce4",
-    "reel.mp4": "4b077df69b9bc23dd540f48096ce74e804114accc85ef5556b8a1663ed72e7b4"
+    "kit/README.md": "6cbfe5b443c185acce965f3a133404c0a61df3fa465c014da2b89c4578843a2c",
+    "kit/index.html": "52a90b19cab61cdfdb864fb2cf1bff457a18f43359788b3e40c75c220e4651a4",
+    "kit/instagram_caption.txt": "5b8b49e2beb033cb2e6ad858b956044ae0f67f92977101cef189c9826d51b37d",
+    "kit/snapchat_caption.txt": "81fc7ff0a0f3c2b37e0d72663e6a81e437eb096342bcc8f3963b3b18b6822421",
+    "kit/tiktok_caption.txt": "73addb064c97c4fd72f0b20acf751a9b200e7256e3a9b769fadc044d7221071a",
+    "kit/youtube_description.txt": "29058df027eaedcbbd97ce95c3b80b4eaf73deaa60bf10eb373631437a900f71",
+    "kit/youtube_title.txt": "22b10e81a625fef68614bdecd8175b8df3ef6aa4c7f70abadad70e7dfdfe0ce6",
+    "reel.mp4": "769f1eeb88c78297a607ac317280fbb095a96b011b844cd287ea8d642781e03b"
   }
 }

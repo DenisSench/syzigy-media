@@ -1,6 +1,6 @@
 # Kit: 2026-12-04-text-ny-coffee-shops-latte
 
-Approval: Download reel.mp4 (9:16, 17.5 MB)
+Approval: Download reel.mp4 (9:16, 17.4 MB)
 Slot: Fri Dec 4, 12:00 PM ET
 Source: posts/new-city/2026-12-04-text-ny-coffee-shops-latte/v1
 Placeholders: none

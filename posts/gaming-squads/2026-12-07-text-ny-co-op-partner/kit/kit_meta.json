@@ -1,0 +1,30 @@
+{
+  "post": "gaming-squads/2026-12-07-text-ny-co-op-partner",
+  "format": "native-reel",
+  "version": "v1",
+  "review_status": "review",
+  "slot": "2",
+  "slot_time": "19:00",
+  "ai_imagery": true,
+  "snapchat": {
+    "caption_source": "post.md",
+    "reel_seconds": 29.2,
+    "over_60s": false
+  },
+  "youtube": {
+    "copy_source": "post.md",
+    "pending": false
+  },
+  "placeholders": [],
+  "built": "2026-12-04T09:38:13-05:00",
+  "files": {
+    "kit/README.md": "9922a8e3ea25134054bd52266dbc1b102e260fe3a5a04835c95bcdf43e4bf042",
+    "kit/index.html": "9a8d86560d925b76e26c97871851cf90a9bf9998eac5bcd4f7313dba2fb11104",
+    "kit/instagram_caption.txt": "c0c3f17546630e791ad45be25926df442d2256b89b26b7d2cd2823b2c1724526",
+    "kit/snapchat_caption.txt": "ad2d462b7e059e5d475b47965d6b4d3b8f6d701b52d16d622ce131ceea7ec085",
+    "kit/tiktok_caption.txt": "c0c3f17546630e791ad45be25926df442d2256b89b26b7d2cd2823b2c1724526",
+    "kit/youtube_description.txt": "fb0fed633b259e226552847c53a0c1671cdd22326da3f26f1ae4ba2f9a6ed9a0",
+    "kit/youtube_title.txt": "94ff3ab5cbb7d7f735bdb7ebf17dd6e8133caf66f94939d3393c78f732a21ff5",
+    "reel.mp4": "7a36b254b93793abe980545ee2a7ed63b46ddb38d38f276e444fbcee69e75e60"
+  }
+}

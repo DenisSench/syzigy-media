@@ -750,37 +750,6 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:approve-text-message-new-city-chat@syzigy-media.vijostudio.com
-DTSTAMP:20261201T135517Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261204T090000
-DTEND;TZID=America/New_York:20261204T091500
-SUMMARY:Approve: Text-message story: far-away chat goes quiet\, then the fi
- rst local hang text after the move
-DESCRIPTION:text-message-new-city-chat is 'Approve' and is due 2026-12-05 1
- 9:00 ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\, 
- Instagram and Snapchat. Approve or skip it in the Commander chat (or the d
- ashboard Approve button).\nKit: https://syzigy-media.vijostudio.com/posts/
- new-city/2026-12-05-text-message-new-city-chat/kit/\nDashboard: https://sy
- zigy-media.vijostudio.com/cal-tn3d5sy2/#overview
-URL:https://syzigy-media.vijostudio.com/posts/new-city/2026-12-05-text-mess
- age-new-city-chat/kit/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Approve: Text-message story: far-away chat goes quiet\, then th
- e first local hang text after the move in 30 min
-TRIGGER:-PT30M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Approve: Text-message story: far-away chat goes quiet\, then th
- e first local hang text after the move in 5 min
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:approve-text-ny-dog-walk-before-noon@syzigy-media.vijostudio.com
 DTSTAMP:20261204T040109Z
 SEQUENCE:0
@@ -806,6 +775,36 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Approve: The only thing I say out loud before noon is his name.
+  in 5 min
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:approve-text-ny-laundromat-night@syzigy-media.vijostudio.com
+DTSTAMP:20261204T140010Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261204T090000
+DTEND;TZID=America/New_York:20261204T091500
+SUMMARY:Approve: My Saturday night plan was a laundromat and a podcast.
+DESCRIPTION:text-ny-laundromat-night is 'Approve' and is due 2026-12-05 19:
+ 00 ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\, In
+ stagram and Snapchat. Approve or skip it in the Commander chat (or the das
+ hboard Approve button).\nKit: https://syzigy-media.vijostudio.com/posts/ne
+ w-city/2026-12-05-text-ny-laundromat-night/kit/\nDashboard: https://syzigy
+ -media.vijostudio.com/cal-tn3d5sy2/#overview
+URL:https://syzigy-media.vijostudio.com/posts/new-city/2026-12-05-text-ny-l
+ aundromat-night/kit/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Approve: My Saturday night plan was a laundromat and a podcast.
+  in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Approve: My Saturday night plan was a laundromat and a podcast.
   in 5 min
 TRIGGER:-PT5M
 END:VALARM
@@ -988,13 +987,13 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:text-message-new-city-chat@syzigy-media.vijostudio.com
-DTSTAMP:20261202T165305Z
-SEQUENCE:2
+UID:text-ny-laundromat-night@syzigy-media.vijostudio.com
+DTSTAMP:20261204T140010Z
+SEQUENCE:0
 DTSTART;TZID=America/New_York:20261205T190000
 DTEND;TZID=America/New_York:20261205T191500
-SUMMARY:[Needs you] Text-message story: far-away chat goes quiet\, then the
-  first local hang text after the move [TT/IG/SC/YT]
+SUMMARY:[Needs you] My Saturday night plan was a laundromat and a podcast. 
+ [TT/IG/SC/YT]
 DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
  TikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then pub
  lish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat: h
@@ -1006,54 +1005,23 @@ DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
  n is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel from the ki
  t. Title and description are in the kit's YouTube Shorts section when Ella
   has written a ### YouTube block\; otherwise copy is pending.\n\nKit: http
- s://syzigy-media.vijostudio.com/posts/new-city/2026-12-05-text-message-new
- -city-chat/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn3d5s
- y2/#overview
-URL:https://syzigy-media.vijostudio.com/posts/new-city/2026-12-05-text-mess
- age-new-city-chat/kit/
+ s://syzigy-media.vijostudio.com/posts/new-city/2026-12-05-text-ny-laundrom
+ at-night/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn3d5sy2
+ /#overview
+URL:https://syzigy-media.vijostudio.com/posts/new-city/2026-12-05-text-ny-l
+ aundromat-night/kit/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] Text-message story: far-away chat goes quiet\, then
-  the first local hang text after the move [TT/IG/SC/YT] in 30 min
+DESCRIPTION:[Needs you] My Saturday night plan was a laundromat and a podca
+ st. [TT/IG/SC/YT] in 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] Text-message story: far-away chat goes quiet\, then
-  the first local hang text after the move [TT/IG/SC/YT] in 5 min
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:approve-quiz-lfg-became-weekly@syzigy-media.vijostudio.com
-DTSTAMP:20261201T140608Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261206T090000
-DTEND;TZID=America/New_York:20261206T091500
-SUMMARY:Approve: Quiz: signs a one-off LFG or pickup group became your week
- ly friend night
-DESCRIPTION:quiz-lfg-became-weekly is 'Approve' and is due 2026-12-07 19:00
-  ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\, Inst
- agram and Snapchat. Approve or skip it in the Commander chat (or the dashb
- oard Approve button).\nKit: https://syzigy-media.vijostudio.com/posts/gami
- ng-squads/2026-12-07-quiz-lfg-became-weekly/kit/\nDashboard: https://syzig
- y-media.vijostudio.com/cal-tn3d5sy2/#overview
-URL:https://syzigy-media.vijostudio.com/posts/gaming-squads/2026-12-07-quiz
- -lfg-became-weekly/kit/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Approve: Quiz: signs a one-off LFG or pickup group became your 
- weekly friend night in 30 min
-TRIGGER:-PT30M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Approve: Quiz: signs a one-off LFG or pickup group became your 
- weekly friend night in 5 min
+DESCRIPTION:[Needs you] My Saturday night plan was a laundromat and a podca
+ st. [TT/IG/SC/YT] in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
@@ -1084,6 +1052,36 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Approve: I put my headphones in the second I hit the sidewalk. 
  in 5 min
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:approve-text-ny-co-op-partner@syzigy-media.vijostudio.com
+DTSTAMP:20261204T140010Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261206T090000
+DTEND;TZID=America/New_York:20261206T091500
+SUMMARY:Approve: I saved every co-op level for a partner who never came.
+DESCRIPTION:text-ny-co-op-partner is 'Approve' and is due 2026-12-07 19:00 
+ ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\, Insta
+ gram and Snapchat. Approve or skip it in the Commander chat (or the dashbo
+ ard Approve button).\nKit: https://syzigy-media.vijostudio.com/posts/gamin
+ g-squads/2026-12-07-text-ny-co-op-partner/kit/\nDashboard: https://syzigy-
+ media.vijostudio.com/cal-tn3d5sy2/#overview
+URL:https://syzigy-media.vijostudio.com/posts/gaming-squads/2026-12-07-text
+ -ny-co-op-partner/kit/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Approve: I saved every co-op level for a partner who never came
+ . in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Approve: I saved every co-op level for a partner who never came
+ . in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
@@ -1166,60 +1164,62 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:approve-pov-iphone-broll-pets@syzigy-media.vijostudio.com
-DTSTAMP:20261202T165305Z
-SEQUENCE:1
+UID:approve-text-ny-cat-secret-name@syzigy-media.vijostudio.com
+DTSTAMP:20261204T140010Z
+SEQUENCE:0
 DTSTART;TZID=America/New_York:20261207T090000
 DTEND;TZID=America/New_York:20261207T091500
-SUMMARY:Approve: POV: my pet watching me try to make a plan.
-DESCRIPTION:pov-iphone-broll-pets is 'Approve' and is due 2026-12-08 12:00 
- ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\, Insta
- gram and Snapchat. Approve or skip it in the Commander chat (or the dashbo
- ard Approve button).\nKit: https://syzigy-media.vijostudio.com/posts/pets/
- 2026-12-08-pov-iphone-broll-pets/kit/\nDashboard: https://syzigy-media.vij
- ostudio.com/cal-tn3d5sy2/#overview
-URL:https://syzigy-media.vijostudio.com/posts/pets/2026-12-08-pov-iphone-br
- oll-pets/kit/
+SUMMARY:Approve: Only my cat and my online friends know her real name.
+DESCRIPTION:text-ny-cat-secret-name is 'Approve' and is due 2026-12-08 12:0
+ 0 ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\, Ins
+ tagram and Snapchat. Approve or skip it in the Commander chat (or the dash
+ board Approve button).\nKit: https://syzigy-media.vijostudio.com/posts/pet
+ s/2026-12-08-text-ny-cat-secret-name/kit/\nDashboard: https://syzigy-media
+ .vijostudio.com/cal-tn3d5sy2/#overview
+URL:https://syzigy-media.vijostudio.com/posts/pets/2026-12-08-text-ny-cat-s
+ ecret-name/kit/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Approve: POV: my pet watching me try to make a plan. in 30 min
+DESCRIPTION:Approve: Only my cat and my online friends know her real name. 
+ in 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Approve: POV: my pet watching me try to make a plan. in 5 min
+DESCRIPTION:Approve: Only my cat and my online friends know her real name. 
+ in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:approve-static-2-bookstore-receipt@syzigy-media.vijostudio.com
-DTSTAMP:20261202T143615Z
+UID:approve-text-ny-subway-pole@syzigy-media.vijostudio.com
+DTSTAMP:20261204T140010Z
 SEQUENCE:0
 DTSTART;TZID=America/New_York:20261207T090000
 DTEND;TZID=America/New_York:20261207T091500
-SUMMARY:Approve: My “I’m just browsing” bookstore receipt.
-DESCRIPTION:static-2-bookstore-receipt is 'Approve' and is due 2026-12-08 1
- 9:00 ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\, 
- Instagram and Snapchat. Approve or skip it in the Commander chat (or the d
- ashboard Approve button).\nKit: https://syzigy-media.vijostudio.com/posts/
- memes/2026-11-23-static-2-bookstore-receipt/kit/\nDashboard: https://syzig
- y-media.vijostudio.com/cal-tn3d5sy2/#overview
-URL:https://syzigy-media.vijostudio.com/posts/memes/2026-11-23-static-2-boo
- kstore-receipt/kit/
+SUMMARY:Approve: I have a favorite pole on the subway and I defend it.
+DESCRIPTION:text-ny-subway-pole is 'Approve' and is due 2026-12-08 19:00 ET
+  on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\, Instagr
+ am and Snapchat. Approve or skip it in the Commander chat (or the dashboar
+ d Approve button).\nKit: https://syzigy-media.vijostudio.com/posts/memes/2
+ 026-12-08-text-ny-subway-pole/kit/\nDashboard: https://syzigy-media.vijost
+ udio.com/cal-tn3d5sy2/#overview
+URL:https://syzigy-media.vijostudio.com/posts/memes/2026-12-08-text-ny-subw
+ ay-pole/kit/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Approve: My “I’m just browsing” bookstore receipt. in 30 
- min
+DESCRIPTION:Approve: I have a favorite pole on the subway and I defend it. 
+ in 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Approve: My “I’m just browsing” bookstore receipt. in 5 m
- in
+DESCRIPTION:Approve: I have a favorite pole on the subway and I defend it. 
+ in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
@@ -1263,13 +1263,13 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:quiz-lfg-became-weekly@syzigy-media.vijostudio.com
-DTSTAMP:20261202T165305Z
-SEQUENCE:3
+UID:text-ny-co-op-partner@syzigy-media.vijostudio.com
+DTSTAMP:20261204T140010Z
+SEQUENCE:0
 DTSTART;TZID=America/New_York:20261207T190000
 DTEND;TZID=America/New_York:20261207T191500
-SUMMARY:[Needs you] Quiz: signs a one-off LFG or pickup group became your w
- eekly friend night [TT/IG/SC/YT]
+SUMMARY:[Needs you] I saved every co-op level for a partner who never came.
+  [TT/IG/SC/YT]
 DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
  TikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then pub
  lish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat: h
@@ -1281,23 +1281,23 @@ DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
  n is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel from the ki
  t. Title and description are in the kit's YouTube Shorts section when Ella
   has written a ### YouTube block\; otherwise copy is pending.\n\nKit: http
- s://syzigy-media.vijostudio.com/posts/gaming-squads/2026-12-07-quiz-lfg-be
- came-weekly/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn3d5
- sy2/#overview
-URL:https://syzigy-media.vijostudio.com/posts/gaming-squads/2026-12-07-quiz
- -lfg-became-weekly/kit/
+ s://syzigy-media.vijostudio.com/posts/gaming-squads/2026-12-07-text-ny-co-
+ op-partner/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn3d5s
+ y2/#overview
+URL:https://syzigy-media.vijostudio.com/posts/gaming-squads/2026-12-07-text
+ -ny-co-op-partner/kit/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] Quiz: signs a one-off LFG or pickup group became yo
- ur weekly friend night [TT/IG/SC/YT] in 30 min
+DESCRIPTION:[Needs you] I saved every co-op level for a partner who never c
+ ame. [TT/IG/SC/YT] in 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] Quiz: signs a one-off LFG or pickup group became yo
- ur weekly friend night [TT/IG/SC/YT] in 5 min
+DESCRIPTION:[Needs you] I saved every co-op level for a partner who never c
+ ame. [TT/IG/SC/YT] in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
@@ -1332,43 +1332,41 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:approve-wyr-new-city-text-first@syzigy-media.vijostudio.com
-DTSTAMP:20261202T165305Z
-SEQUENCE:1
+UID:approve-text-ny-told-mom-plans@syzigy-media.vijostudio.com
+DTSTAMP:20261204T140010Z
+SEQUENCE:0
 DTSTART;TZID=America/New_York:20261208T090000
 DTEND;TZID=America/New_York:20261208T091500
-SUMMARY:Approve: Would you rather text first in a new-city group chat?
-DESCRIPTION:wyr-new-city-text-first is 'Approve' and is due 2026-12-09 19:0
- 0 ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\, Ins
- tagram and Snapchat. Approve or skip it in the Commander chat (or the dash
- board Approve button).\nKit: https://syzigy-media.vijostudio.com/posts/new
- -city/2026-12-01-wyr-new-city-text-first/kit/\nDashboard: https://syzigy-m
- edia.vijostudio.com/cal-tn3d5sy2/#overview
-URL:https://syzigy-media.vijostudio.com/posts/new-city/2026-12-01-wyr-new-c
- ity-text-first/kit/
+SUMMARY:Approve: I told my mom I had plans this week.
+DESCRIPTION:text-ny-told-mom-plans is 'Approve' and is due 2026-12-09 19:00
+  ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\, Inst
+ agram and Snapchat. Approve or skip it in the Commander chat (or the dashb
+ oard Approve button).\nKit: https://syzigy-media.vijostudio.com/posts/new-
+ city/2026-12-09-text-ny-told-mom-plans/kit/\nDashboard: https://syzigy-med
+ ia.vijostudio.com/cal-tn3d5sy2/#overview
+URL:https://syzigy-media.vijostudio.com/posts/new-city/2026-12-09-text-ny-t
+ old-mom-plans/kit/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Approve: Would you rather text first in a new-city group chat? 
- in 30 min
+DESCRIPTION:Approve: I told my mom I had plans this week. in 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Approve: Would you rather text first in a new-city group chat? 
- in 5 min
+DESCRIPTION:Approve: I told my mom I had plans this week. in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pov-iphone-broll-pets@syzigy-media.vijostudio.com
-DTSTAMP:20261202T165305Z
-SEQUENCE:3
+UID:text-ny-cat-secret-name@syzigy-media.vijostudio.com
+DTSTAMP:20261204T140010Z
+SEQUENCE:0
 DTSTART;TZID=America/New_York:20261208T120000
 DTEND;TZID=America/New_York:20261208T121500
-SUMMARY:[Needs you] POV: my pet watching me try to make a plan. [TT/IG/SC/Y
- T]
+SUMMARY:[Needs you] Only my cat and my online friends know her real name. [
+ TT/IG/SC/YT]
 DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
  TikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then pub
  lish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat: h
@@ -1380,34 +1378,34 @@ DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
  n is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel from the ki
  t. Title and description are in the kit's YouTube Shorts section when Ella
   has written a ### YouTube block\; otherwise copy is pending.\n\nKit: http
- s://syzigy-media.vijostudio.com/posts/pets/2026-12-08-pov-iphone-broll-pet
- s/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn3d5sy2/#overv
- iew
-URL:https://syzigy-media.vijostudio.com/posts/pets/2026-12-08-pov-iphone-br
- oll-pets/kit/
+ s://syzigy-media.vijostudio.com/posts/pets/2026-12-08-text-ny-cat-secret-n
+ ame/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn3d5sy2/#ove
+ rview
+URL:https://syzigy-media.vijostudio.com/posts/pets/2026-12-08-text-ny-cat-s
+ ecret-name/kit/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] POV: my pet watching me try to make a plan. [TT/IG/
- SC/YT] in 30 min
+DESCRIPTION:[Needs you] Only my cat and my online friends know her real nam
+ e. [TT/IG/SC/YT] in 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] POV: my pet watching me try to make a plan. [TT/IG/
- SC/YT] in 5 min
+DESCRIPTION:[Needs you] Only my cat and my online friends know her real nam
+ e. [TT/IG/SC/YT] in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:static-2-bookstore-receipt@syzigy-media.vijostudio.com
-DTSTAMP:20261202T165305Z
-SEQUENCE:2
+UID:text-ny-subway-pole@syzigy-media.vijostudio.com
+DTSTAMP:20261204T140010Z
+SEQUENCE:0
 DTSTART;TZID=America/New_York:20261208T190000
 DTEND;TZID=America/New_York:20261208T191500
-SUMMARY:[Needs you] My “I’m just browsing” bookstore receipt. [TT/IG/
- SC/YT]
+SUMMARY:[Needs you] I have a favorite pole on the subway and I defend it. [
+ TT/IG/SC/YT]
 DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
  TikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then pub
  lish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat: h
@@ -1419,81 +1417,81 @@ DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
  n is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel from the ki
  t. Title and description are in the kit's YouTube Shorts section when Ella
   has written a ### YouTube block\; otherwise copy is pending.\n\nKit: http
- s://syzigy-media.vijostudio.com/posts/memes/2026-11-23-static-2-bookstore-
- receipt/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn3d5sy2/
- #overview
-URL:https://syzigy-media.vijostudio.com/posts/memes/2026-11-23-static-2-boo
- kstore-receipt/kit/
+ s://syzigy-media.vijostudio.com/posts/memes/2026-12-08-text-ny-subway-pole
+ /kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn3d5sy2/#overvi
+ ew
+URL:https://syzigy-media.vijostudio.com/posts/memes/2026-12-08-text-ny-subw
+ ay-pole/kit/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] My “I’m just browsing” bookstore receipt. [TT
- /IG/SC/YT] in 30 min
+DESCRIPTION:[Needs you] I have a favorite pole on the subway and I defend i
+ t. [TT/IG/SC/YT] in 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] My “I’m just browsing” bookstore receipt. [TT
- /IG/SC/YT] in 5 min
+DESCRIPTION:[Needs you] I have a favorite pole on the subway and I defend i
+ t. [TT/IG/SC/YT] in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:approve-static-7-dog-guarding-oven@syzigy-media.vijostudio.com
-DTSTAMP:20261203T051318Z
-SEQUENCE:1
-DTSTART;TZID=America/New_York:20261209T090000
-DTEND;TZID=America/New_York:20261209T091500
-SUMMARY:Approve: My dog guarding the oven like it owes him money.
-DESCRIPTION:static-7-dog-guarding-oven is 'Approve' and is due 2026-12-10 1
- 2:00 ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\, 
- Instagram and Snapchat. Approve or skip it in the Commander chat (or the d
- ashboard Approve button).\nKit: https://syzigy-media.vijostudio.com/posts/
- memes/2026-11-25-static-7-dog-guarding-oven/kit/\nDashboard: https://syzig
- y-media.vijostudio.com/cal-tn3d5sy2/#overview
-URL:https://syzigy-media.vijostudio.com/posts/memes/2026-11-25-static-7-dog
- -guarding-oven/kit/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Approve: My dog guarding the oven like it owes him money. in 30
-  min
-TRIGGER:-PT30M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Approve: My dog guarding the oven like it owes him money. in 5 
- min
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:approve-text-squad-one-quick-game@syzigy-media.vijostudio.com
-DTSTAMP:20261203T051318Z
+UID:approve-text-ny-favorite-game-coworkers@syzigy-media.vijostudio.com
+DTSTAMP:20261204T140010Z
 SEQUENCE:0
 DTSTART;TZID=America/New_York:20261209T090000
 DTEND;TZID=America/New_York:20261209T091500
-SUMMARY:Approve: What one quick game means in my squad
-DESCRIPTION:text-squad-one-quick-game is 'Approve' and is due 2026-12-10 19
- :00 ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\, I
- nstagram and Snapchat. Approve or skip it in the Commander chat (or the da
- shboard Approve button).\nKit: https://syzigy-media.vijostudio.com/posts/g
- aming-squads/2026-12-10-text-squad-one-quick-game/kit/\nDashboard: https:/
- /syzigy-media.vijostudio.com/cal-tn3d5sy2/#overview
+SUMMARY:Approve: I stopped bringing up my favorite game around coworkers.
+DESCRIPTION:text-ny-favorite-game-coworkers is 'Approve' and is due 2026-12
+ -10 19:00 ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikT
+ ok\, Instagram and Snapchat. Approve or skip it in the Commander chat (or 
+ the dashboard Approve button).\nKit: https://syzigy-media.vijostudio.com/p
+ osts/gaming-squads/2026-12-10-text-ny-favorite-game-coworkers/kit/\nDashbo
+ ard: https://syzigy-media.vijostudio.com/cal-tn3d5sy2/#overview
 URL:https://syzigy-media.vijostudio.com/posts/gaming-squads/2026-12-10-text
- -squad-one-quick-game/kit/
+ -ny-favorite-game-coworkers/kit/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Approve: What one quick game means in my squad in 30 min
+DESCRIPTION:Approve: I stopped bringing up my favorite game around coworker
+ s. in 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Approve: What one quick game means in my squad in 5 min
+DESCRIPTION:Approve: I stopped bringing up my favorite game around coworker
+ s. in 5 min
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:approve-text-ny-recipe-serves-four@syzigy-media.vijostudio.com
+DTSTAMP:20261204T140010Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261209T090000
+DTEND;TZID=America/New_York:20261209T091500
+SUMMARY:Approve: Every recipe serves four\, and I live alone.
+DESCRIPTION:text-ny-recipe-serves-four is 'Approve' and is due 2026-12-10 1
+ 2:00 ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\, 
+ Instagram and Snapchat. Approve or skip it in the Commander chat (or the d
+ ashboard Approve button).\nKit: https://syzigy-media.vijostudio.com/posts/
+ new-city/2026-12-10-text-ny-recipe-serves-four/kit/\nDashboard: https://sy
+ zigy-media.vijostudio.com/cal-tn3d5sy2/#overview
+URL:https://syzigy-media.vijostudio.com/posts/new-city/2026-12-10-text-ny-r
+ ecipe-serves-four/kit/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Approve: Every recipe serves four\, and I live alone. in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Approve: Every recipe serves four\, and I live alone. in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
@@ -1537,12 +1535,227 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wyr-new-city-text-first@syzigy-media.vijostudio.com
-DTSTAMP:20261202T165305Z
-SEQUENCE:6
+UID:text-ny-told-mom-plans@syzigy-media.vijostudio.com
+DTSTAMP:20261204T140010Z
+SEQUENCE:0
 DTSTART;TZID=America/New_York:20261209T190000
 DTEND;TZID=America/New_York:20261209T191500
-SUMMARY:[Needs you] Would you rather text first in a new-city group chat? [
+SUMMARY:[Needs you] I told my mom I had plans this week. [TT/IG/SC/YT]
+DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
+ TikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then pub
+ lish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat: h
+ and-post the Reel to Spotlight. 1) Download the 9:16 reel to your phone. 2
+ ) Open Snapchat as @syzigyapp\, swipe up from the camera to open Memories\
+ , then the Camera Roll tab\, and pick the video. 3) Tap Send To\, choose S
+ potlight\, paste the caption and hashtags\, then Post. Or on a computer: m
+ y.snapchat.com > Upload to Spotlight. Vertical video\, 60s or less. Captio
+ n is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel from the ki
+ t. Title and description are in the kit's YouTube Shorts section when Ella
+  has written a ### YouTube block\; otherwise copy is pending.\n\nKit: http
+ s://syzigy-media.vijostudio.com/posts/new-city/2026-12-09-text-ny-told-mom
+ -plans/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn3d5sy2/#
+ overview
+URL:https://syzigy-media.vijostudio.com/posts/new-city/2026-12-09-text-ny-t
+ old-mom-plans/kit/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Needs you] I told my mom I had plans this week. [TT/IG/SC/YT] 
+ in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Needs you] I told my mom I had plans this week. [TT/IG/SC/YT] 
+ in 5 min
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:approve-text-ny-fake-phone-call@syzigy-media.vijostudio.com
+DTSTAMP:20261204T140010Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261210T090000
+DTEND;TZID=America/New_York:20261210T091500
+SUMMARY:Approve: I keep a fake phone call ready for crowded sidewalks.
+DESCRIPTION:text-ny-fake-phone-call is 'Approve' and is due 2026-12-11 19:0
+ 0 ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\, Ins
+ tagram and Snapchat. Approve or skip it in the Commander chat (or the dash
+ board Approve button).\nKit: https://syzigy-media.vijostudio.com/posts/new
+ -city/2026-12-11-text-ny-fake-phone-call/kit/\nDashboard: https://syzigy-m
+ edia.vijostudio.com/cal-tn3d5sy2/#overview
+URL:https://syzigy-media.vijostudio.com/posts/new-city/2026-12-11-text-ny-f
+ ake-phone-call/kit/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Approve: I keep a fake phone call ready for crowded sidewalks. 
+ in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Approve: I keep a fake phone call ready for crowded sidewalks. 
+ in 5 min
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:approve-text-ny-margin-notes@syzigy-media.vijostudio.com
+DTSTAMP:20261204T140010Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261210T090000
+DTEND;TZID=America/New_York:20261210T091500
+SUMMARY:Approve: I highlight lines in my books for nobody in particular.
+DESCRIPTION:text-ny-margin-notes is 'Approve' and is due 2026-12-11 12:00 E
+ T on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\, Instag
+ ram and Snapchat. Approve or skip it in the Commander chat (or the dashboa
+ rd Approve button).\nKit: https://syzigy-media.vijostudio.com/posts/book-c
+ lubs/2026-12-11-text-ny-margin-notes/kit/\nDashboard: https://syzigy-media
+ .vijostudio.com/cal-tn3d5sy2/#overview
+URL:https://syzigy-media.vijostudio.com/posts/book-clubs/2026-12-11-text-ny
+ -margin-notes/kit/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Approve: I highlight lines in my books for nobody in particular
+ . in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Approve: I highlight lines in my books for nobody in particular
+ . in 5 min
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:text-ny-recipe-serves-four@syzigy-media.vijostudio.com
+DTSTAMP:20261204T140010Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261210T120000
+DTEND;TZID=America/New_York:20261210T121500
+SUMMARY:[Needs you] Every recipe serves four\, and I live alone. [TT/IG/SC/
+ YT]
+DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
+ TikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then pub
+ lish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat: h
+ and-post the Reel to Spotlight. 1) Download the 9:16 reel to your phone. 2
+ ) Open Snapchat as @syzigyapp\, swipe up from the camera to open Memories\
+ , then the Camera Roll tab\, and pick the video. 3) Tap Send To\, choose S
+ potlight\, paste the caption and hashtags\, then Post. Or on a computer: m
+ y.snapchat.com > Upload to Spotlight. Vertical video\, 60s or less. Captio
+ n is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel from the ki
+ t. Title and description are in the kit's YouTube Shorts section when Ella
+  has written a ### YouTube block\; otherwise copy is pending.\n\nKit: http
+ s://syzigy-media.vijostudio.com/posts/new-city/2026-12-10-text-ny-recipe-s
+ erves-four/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn3d5s
+ y2/#overview
+URL:https://syzigy-media.vijostudio.com/posts/new-city/2026-12-10-text-ny-r
+ ecipe-serves-four/kit/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Needs you] Every recipe serves four\, and I live alone. [TT/IG
+ /SC/YT] in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Needs you] Every recipe serves four\, and I live alone. [TT/IG
+ /SC/YT] in 5 min
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:text-ny-favorite-game-coworkers@syzigy-media.vijostudio.com
+DTSTAMP:20261204T140010Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261210T190000
+DTEND;TZID=America/New_York:20261210T191500
+SUMMARY:[Needs you] I stopped bringing up my favorite game around coworkers
+ . [TT/IG/SC/YT]
+DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
+ TikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then pub
+ lish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat: h
+ and-post the Reel to Spotlight. 1) Download the 9:16 reel to your phone. 2
+ ) Open Snapchat as @syzigyapp\, swipe up from the camera to open Memories\
+ , then the Camera Roll tab\, and pick the video. 3) Tap Send To\, choose S
+ potlight\, paste the caption and hashtags\, then Post. Or on a computer: m
+ y.snapchat.com > Upload to Spotlight. Vertical video\, 60s or less. Captio
+ n is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel from the ki
+ t. Title and description are in the kit's YouTube Shorts section when Ella
+  has written a ### YouTube block\; otherwise copy is pending.\n\nKit: http
+ s://syzigy-media.vijostudio.com/posts/gaming-squads/2026-12-10-text-ny-fav
+ orite-game-coworkers/kit/\nDashboard: https://syzigy-media.vijostudio.com/
+ cal-tn3d5sy2/#overview
+URL:https://syzigy-media.vijostudio.com/posts/gaming-squads/2026-12-10-text
+ -ny-favorite-game-coworkers/kit/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Needs you] I stopped bringing up my favorite game around cowor
+ kers. [TT/IG/SC/YT] in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Needs you] I stopped bringing up my favorite game around cowor
+ kers. [TT/IG/SC/YT] in 5 min
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:text-ny-margin-notes@syzigy-media.vijostudio.com
+DTSTAMP:20261204T140010Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261211T120000
+DTEND;TZID=America/New_York:20261211T121500
+SUMMARY:[Needs you] I highlight lines in my books for nobody in particular.
+  [TT/IG/SC/YT]
+DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
+ TikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then pub
+ lish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat: h
+ and-post the Reel to Spotlight. 1) Download the 9:16 reel to your phone. 2
+ ) Open Snapchat as @syzigyapp\, swipe up from the camera to open Memories\
+ , then the Camera Roll tab\, and pick the video. 3) Tap Send To\, choose S
+ potlight\, paste the caption and hashtags\, then Post. Or on a computer: m
+ y.snapchat.com > Upload to Spotlight. Vertical video\, 60s or less. Captio
+ n is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel from the ki
+ t. Title and description are in the kit's YouTube Shorts section when Ella
+  has written a ### YouTube block\; otherwise copy is pending.\n\nKit: http
+ s://syzigy-media.vijostudio.com/posts/book-clubs/2026-12-11-text-ny-margin
+ -notes/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn3d5sy2/#
+ overview
+URL:https://syzigy-media.vijostudio.com/posts/book-clubs/2026-12-11-text-ny
+ -margin-notes/kit/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Needs you] I highlight lines in my books for nobody in particu
+ lar. [TT/IG/SC/YT] in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Needs you] I highlight lines in my books for nobody in particu
+ lar. [TT/IG/SC/YT] in 5 min
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:text-ny-fake-phone-call@syzigy-media.vijostudio.com
+DTSTAMP:20261204T140010Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261211T190000
+DTEND;TZID=America/New_York:20261211T191500
+SUMMARY:[Needs you] I keep a fake phone call ready for crowded sidewalks. [
  TT/IG/SC/YT]
 DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
  TikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then pub
@@ -1555,235 +1768,23 @@ DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
  n is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel from the ki
  t. Title and description are in the kit's YouTube Shorts section when Ella
   has written a ### YouTube block\; otherwise copy is pending.\n\nKit: http
- s://syzigy-media.vijostudio.com/posts/new-city/2026-12-01-wyr-new-city-tex
- t-first/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn3d5sy2/
+ s://syzigy-media.vijostudio.com/posts/new-city/2026-12-11-text-ny-fake-pho
+ ne-call/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn3d5sy2/
  #overview
-URL:https://syzigy-media.vijostudio.com/posts/new-city/2026-12-01-wyr-new-c
- ity-text-first/kit/
+URL:https://syzigy-media.vijostudio.com/posts/new-city/2026-12-11-text-ny-f
+ ake-phone-call/kit/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] Would you rather text first in a new-city group cha
- t? [TT/IG/SC/YT] in 30 min
+DESCRIPTION:[Needs you] I keep a fake phone call ready for crowded sidewalk
+ s. [TT/IG/SC/YT] in 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] Would you rather text first in a new-city group cha
- t? [TT/IG/SC/YT] in 5 min
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:approve-static-5-one-more-chapter-2am@syzigy-media.vijostudio.com
-DTSTAMP:20261204T050531Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261210T090000
-DTEND;TZID=America/New_York:20261210T091500
-SUMMARY:Approve: 'Just one more chapter' at 2am.
-DESCRIPTION:static-5-one-more-chapter-2am is 'Approve' and is due 2026-12-1
- 1 19:00 ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok
- \, Instagram and Snapchat. Approve or skip it in the Commander chat (or th
- e dashboard Approve button).\nKit: https://syzigy-media.vijostudio.com/pos
- ts/memes/2026-11-23-static-5-one-more-chapter-2am/kit/\nDashboard: https:/
- /syzigy-media.vijostudio.com/cal-tn3d5sy2/#overview
-URL:https://syzigy-media.vijostudio.com/posts/memes/2026-11-23-static-5-one
- -more-chapter-2am/kit/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Approve: 'Just one more chapter' at 2am. in 30 min
-TRIGGER:-PT30M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Approve: 'Just one more chapter' at 2am. in 5 min
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:approve-text-book-finished-tuesday@syzigy-media.vijostudio.com
-DTSTAMP:20261204T050531Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261210T090000
-DTEND;TZID=America/New_York:20261210T091500
-SUMMARY:Approve: I finished the book on Tuesday and had nobody to tell.
-DESCRIPTION:text-book-finished-tuesday is 'Approve' and is due 2026-12-11 1
- 2:00 ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\, 
- Instagram and Snapchat. Approve or skip it in the Commander chat (or the d
- ashboard Approve button).\nKit: https://syzigy-media.vijostudio.com/posts/
- book-clubs/2026-12-11-text-book-finished-tuesday/kit/\nDashboard: https://
- syzigy-media.vijostudio.com/cal-tn3d5sy2/#overview
-URL:https://syzigy-media.vijostudio.com/posts/book-clubs/2026-12-11-text-bo
- ok-finished-tuesday/kit/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Approve: I finished the book on Tuesday and had nobody to tell.
-  in 30 min
-TRIGGER:-PT30M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Approve: I finished the book on Tuesday and had nobody to tell.
-  in 5 min
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:static-7-dog-guarding-oven@syzigy-media.vijostudio.com
-DTSTAMP:20261202T165305Z
-SEQUENCE:3
-DTSTART;TZID=America/New_York:20261210T120000
-DTEND;TZID=America/New_York:20261210T121500
-SUMMARY:[Needs you] My dog guarding the oven like it owes him money. [TT/IG
- /SC/YT]
-DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
- TikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then pub
- lish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat: h
- and-post the Reel to Spotlight. 1) Download the 9:16 reel to your phone. 2
- ) Open Snapchat as @syzigyapp\, swipe up from the camera to open Memories\
- , then the Camera Roll tab\, and pick the video. 3) Tap Send To\, choose S
- potlight\, paste the caption and hashtags\, then Post. Or on a computer: m
- y.snapchat.com > Upload to Spotlight. Vertical video\, 60s or less. Captio
- n is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel from the ki
- t. Title and description are in the kit's YouTube Shorts section when Ella
-  has written a ### YouTube block\; otherwise copy is pending.\n\nKit: http
- s://syzigy-media.vijostudio.com/posts/memes/2026-11-25-static-7-dog-guardi
- ng-oven/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn3d5sy2/
- #overview
-URL:https://syzigy-media.vijostudio.com/posts/memes/2026-11-25-static-7-dog
- -guarding-oven/kit/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[Needs you] My dog guarding the oven like it owes him money. [T
- T/IG/SC/YT] in 30 min
-TRIGGER:-PT30M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[Needs you] My dog guarding the oven like it owes him money. [T
- T/IG/SC/YT] in 5 min
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:text-squad-one-quick-game@syzigy-media.vijostudio.com
-DTSTAMP:20261202T165305Z
-SEQUENCE:3
-DTSTART;TZID=America/New_York:20261210T190000
-DTEND;TZID=America/New_York:20261210T191500
-SUMMARY:[Needs you] What one quick game means in my squad [TT/IG/SC/YT]
-DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
- TikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then pub
- lish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat: h
- and-post the Reel to Spotlight. 1) Download the 9:16 reel to your phone. 2
- ) Open Snapchat as @syzigyapp\, swipe up from the camera to open Memories\
- , then the Camera Roll tab\, and pick the video. 3) Tap Send To\, choose S
- potlight\, paste the caption and hashtags\, then Post. Or on a computer: m
- y.snapchat.com > Upload to Spotlight. Vertical video\, 60s or less. Captio
- n is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel from the ki
- t. Title and description are in the kit's YouTube Shorts section when Ella
-  has written a ### YouTube block\; otherwise copy is pending.\n\nKit: http
- s://syzigy-media.vijostudio.com/posts/gaming-squads/2026-12-10-text-squad-
- one-quick-game/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn
- 3d5sy2/#overview
-URL:https://syzigy-media.vijostudio.com/posts/gaming-squads/2026-12-10-text
- -squad-one-quick-game/kit/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[Needs you] What one quick game means in my squad [TT/IG/SC/YT]
-  in 30 min
-TRIGGER:-PT30M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[Needs you] What one quick game means in my squad [TT/IG/SC/YT]
-  in 5 min
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:text-book-finished-tuesday@syzigy-media.vijostudio.com
-DTSTAMP:20261203T182335Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261211T120000
-DTEND;TZID=America/New_York:20261211T121500
-SUMMARY:[Needs you] I finished the book on Tuesday and had nobody to tell. 
- [TT/IG/SC/YT]
-DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
- TikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then pub
- lish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat: h
- and-post the Reel to Spotlight. 1) Download the 9:16 reel to your phone. 2
- ) Open Snapchat as @syzigyapp\, swipe up from the camera to open Memories\
- , then the Camera Roll tab\, and pick the video. 3) Tap Send To\, choose S
- potlight\, paste the caption and hashtags\, then Post. Or on a computer: m
- y.snapchat.com > Upload to Spotlight. Vertical video\, 60s or less. Captio
- n is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel from the ki
- t. Title and description are in the kit's YouTube Shorts section when Ella
-  has written a ### YouTube block\; otherwise copy is pending.\n\nKit: http
- s://syzigy-media.vijostudio.com/posts/book-clubs/2026-12-11-text-book-fini
- shed-tuesday/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn3d
- 5sy2/#overview
-URL:https://syzigy-media.vijostudio.com/posts/book-clubs/2026-12-11-text-bo
- ok-finished-tuesday/kit/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[Needs you] I finished the book on Tuesday and had nobody to te
- ll. [TT/IG/SC/YT] in 30 min
-TRIGGER:-PT30M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[Needs you] I finished the book on Tuesday and had nobody to te
- ll. [TT/IG/SC/YT] in 5 min
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:static-5-one-more-chapter-2am@syzigy-media.vijostudio.com
-DTSTAMP:20261203T182335Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261211T190000
-DTEND;TZID=America/New_York:20261211T191500
-SUMMARY:[Needs you] 'Just one more chapter' at 2am. [TT/IG/SC/YT]
-DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
- TikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then pub
- lish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat: h
- and-post the Reel to Spotlight. 1) Download the 9:16 reel to your phone. 2
- ) Open Snapchat as @syzigyapp\, swipe up from the camera to open Memories\
- , then the Camera Roll tab\, and pick the video. 3) Tap Send To\, choose S
- potlight\, paste the caption and hashtags\, then Post. Or on a computer: m
- y.snapchat.com > Upload to Spotlight. Vertical video\, 60s or less. Captio
- n is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel from the ki
- t. Title and description are in the kit's YouTube Shorts section when Ella
-  has written a ### YouTube block\; otherwise copy is pending.\n\nKit: http
- s://syzigy-media.vijostudio.com/posts/memes/2026-11-23-static-5-one-more-c
- hapter-2am/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn3d5s
- y2/#overview
-URL:https://syzigy-media.vijostudio.com/posts/memes/2026-11-23-static-5-one
- -more-chapter-2am/kit/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[Needs you] 'Just one more chapter' at 2am. [TT/IG/SC/YT] in 30
-  min
-TRIGGER:-PT30M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[Needs you] 'Just one more chapter' at 2am. [TT/IG/SC/YT] in 5 
- min
+DESCRIPTION:[Needs you] I keep a fake phone call ready for crowded sidewalk
+ s. [TT/IG/SC/YT] in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT

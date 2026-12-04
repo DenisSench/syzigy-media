@@ -1,7 +1,7 @@
 # Kit: 2026-11-25-static-7-dog-guarding-oven
 
 Approval: In review: NOT approved yet. Do not post.
-Slot: Thu Dec 10, 12:00 PM ET
+Slot: Wed Nov 25, time TBD
 Source: posts/memes/2026-11-25-static-7-dog-guarding-oven/v2
 Placeholders: none
 

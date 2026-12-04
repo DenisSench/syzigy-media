@@ -1,0 +1,30 @@
+{
+  "post": "new-city/2026-12-06-text-ny-new-apartment-kettle",
+  "format": "native-reel",
+  "version": "v1",
+  "review_status": "review",
+  "slot": "2",
+  "slot_time": "19:00",
+  "ai_imagery": true,
+  "snapchat": {
+    "caption_source": "post.md",
+    "reel_seconds": 31.0,
+    "over_60s": false
+  },
+  "youtube": {
+    "copy_source": "post.md",
+    "pending": false
+  },
+  "placeholders": [],
+  "built": "2026-12-03T23:38:17-05:00",
+  "files": {
+    "kit/README.md": "8fcccaf8ccbba72435d5d7bca512eb8e118e1d4b7a80b337008b9a0e6be30d4e",
+    "kit/index.html": "5b5717272f35f1399f9b887a19dd34249d27d9ab15275fd8186b9519c424171e",
+    "kit/instagram_caption.txt": "b7149e0f1ad788cba97bd95108c02ddb510f220b8430611df4aa68859c03062a",
+    "kit/snapchat_caption.txt": "376a42626c2133008fcdba8f4768babfb54df425421cab7ec1867b0be0b9dbdc",
+    "kit/tiktok_caption.txt": "1a3b6af5d0674544f0c43ec198a4a8016e88881e11fab975f3cb44267cbaab1d",
+    "kit/youtube_description.txt": "1bf40dc261cc5a2d008115a573261b2262b0a6b8babb261dfdcc564e7e4ab67f",
+    "kit/youtube_title.txt": "49586855287afea71bd339197f02bf2b9ca30f67a14a99477628b366ca71dce4",
+    "reel.mp4": "4b077df69b9bc23dd540f48096ce74e804114accc85ef5556b8a1663ed72e7b4"
+  }
+}

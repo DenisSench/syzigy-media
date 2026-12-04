@@ -1,0 +1,30 @@
+{
+  "post": "gaming-squads/2026-12-04-text-ny-gaming-night-other-cities",
+  "format": "native-reel",
+  "version": "v1",
+  "review_status": "review",
+  "slot": "2",
+  "slot_time": "19:00",
+  "ai_imagery": true,
+  "snapchat": {
+    "caption_source": "post.md",
+    "reel_seconds": 30.0,
+    "over_60s": false
+  },
+  "youtube": {
+    "copy_source": "post.md",
+    "pending": false
+  },
+  "placeholders": [],
+  "built": "2026-12-03T23:01:09-05:00",
+  "files": {
+    "kit/README.md": "e23da90f58a852f71016bf8e776eb14cf29ab7c8f4043190fe78946a8be25608",
+    "kit/index.html": "80e6a5c4bbeb9cafaf9c21dd4880f7143fedcf17618f5ee78b15fd4839785539",
+    "kit/instagram_caption.txt": "3fc4412bc7580acd70cf26e6d92d1aef13a59a4f505c99172a3c70356205bc75",
+    "kit/snapchat_caption.txt": "bf5394399baf752d634842ef4c88547efa08c86f0aefcf7b6d88b969d030a18e",
+    "kit/tiktok_caption.txt": "0a656661f79471e7645828375980db1c1f67a57a05d8c7ccab426a57e88732da",
+    "kit/youtube_description.txt": "be33af55ffb6b09d22cb98703503fee606c9c7e0ae5db0c756de4004af35873b",
+    "kit/youtube_title.txt": "b68ab6a38f7382f25e07829613ce4a1c13f948013f172e010ff55be41292ea81",
+    "reel.mp4": "c7657408bd0f987584bcc433fbee465026e85fdd5d347eb361ab8f684bcce208"
+  }
+}

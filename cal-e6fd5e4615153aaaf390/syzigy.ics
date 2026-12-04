@@ -1059,11 +1059,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:approve-text-ny-block-headphones@syzigy-media.vijostudio.com
-DTSTAMP:20261204T040109Z
-SEQUENCE:0
+DTSTAMP:20261204T054506Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20261206T090000
 DTEND;TZID=America/New_York:20261206T091500
-SUMMARY:Approve: Everyone on my block has headphones in\, me included.
+SUMMARY:Approve: I put my headphones in the second I hit the sidewalk.
 DESCRIPTION:text-ny-block-headphones is 'Approve' and is due 2026-12-07 12:
  00 ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\, In
  stagram and Snapchat. Approve or skip it in the Commander chat (or the das
@@ -1076,13 +1076,13 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Approve: Everyone on my block has headphones in\, me included. 
+DESCRIPTION:Approve: I put my headphones in the second I hit the sidewalk. 
  in 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Approve: Everyone on my block has headphones in\, me included. 
+DESCRIPTION:Approve: I put my headphones in the second I hit the sidewalk. 
  in 5 min
 TRIGGER:-PT5M
 END:VALARM
@@ -1225,11 +1225,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:text-ny-block-headphones@syzigy-media.vijostudio.com
-DTSTAMP:20261204T040109Z
-SEQUENCE:0
+DTSTAMP:20261204T054506Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20261207T120000
 DTEND;TZID=America/New_York:20261207T121500
-SUMMARY:[Needs you] Everyone on my block has headphones in\, me included. [
+SUMMARY:[Needs you] I put my headphones in the second I hit the sidewalk. [
  TT/IG/SC/YT]
 DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
  TikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then pub
@@ -1251,14 +1251,14 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] Everyone on my block has headphones in\, me include
- d. [TT/IG/SC/YT] in 30 min
+DESCRIPTION:[Needs you] I put my headphones in the second I hit the sidewal
+ k. [TT/IG/SC/YT] in 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] Everyone on my block has headphones in\, me include
- d. [TT/IG/SC/YT] in 5 min
+DESCRIPTION:[Needs you] I put my headphones in the second I hit the sidewal
+ k. [TT/IG/SC/YT] in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT

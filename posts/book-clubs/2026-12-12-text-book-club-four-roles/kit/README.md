@@ -1,8 +1,8 @@
 # Kit: 2026-12-12-text-book-club-four-roles
 
-Approval: Download reel.mp4 (9:16, 0.8 MB)
+Approval: Download reel.mp4 (9:16, 0.6 MB)
 Slot: Sat Dec 12, 7:00 PM ET
-Source: posts/book-clubs/2026-12-12-text-book-club-four-roles/v2
+Source: posts/book-clubs/2026-12-12-text-book-club-four-roles/v3
 Placeholders: none
 
 ## TikTok caption

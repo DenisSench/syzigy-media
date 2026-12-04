@@ -889,12 +889,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:approve-text-ny-new-apartment-kettle@syzigy-media.vijostudio.com
-DTSTAMP:20261204T040109Z
-SEQUENCE:0
+DTSTAMP:20261204T053513Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20261205T090000
 DTEND;TZID=America/New_York:20261205T091500
-SUMMARY:Approve: My first night in the new apartment\, I unpacked the kettl
- e first.
+SUMMARY:Approve: My first night in the new apartment\, I unpacked the plant
+ s first.
 DESCRIPTION:text-ny-new-apartment-kettle is 'Approve' and is due 2026-12-06
   19:00 ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\
  , Instagram and Snapchat. Approve or skip it in the Commander chat (or the
@@ -907,14 +907,14 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Approve: My first night in the new apartment\, I unpacked the k
- ettle first. in 30 min
+DESCRIPTION:Approve: My first night in the new apartment\, I unpacked the p
+ lants first. in 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Approve: My first night in the new apartment\, I unpacked the k
- ettle first. in 5 min
+DESCRIPTION:Approve: My first night in the new apartment\, I unpacked the p
+ lants first. in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
@@ -1128,12 +1128,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:text-ny-new-apartment-kettle@syzigy-media.vijostudio.com
-DTSTAMP:20261204T040109Z
-SEQUENCE:0
+DTSTAMP:20261204T053513Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20261206T190000
 DTEND;TZID=America/New_York:20261206T191500
-SUMMARY:[Needs you] My first night in the new apartment\, I unpacked the ke
- ttle first. [TT/IG/SC/YT]
+SUMMARY:[Needs you] My first night in the new apartment\, I unpacked the pl
+ ants first. [TT/IG/SC/YT]
 DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
  TikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then pub
  lish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat: h
@@ -1155,13 +1155,13 @@ STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[Needs you] My first night in the new apartment\, I unpacked th
- e kettle first. [TT/IG/SC/YT] in 30 min
+ e plants first. [TT/IG/SC/YT] in 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[Needs you] My first night in the new apartment\, I unpacked th
- e kettle first. [TT/IG/SC/YT] in 5 min
+ e plants first. [TT/IG/SC/YT] in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT

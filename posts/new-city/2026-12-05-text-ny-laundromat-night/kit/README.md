@@ -1,8 +1,8 @@
 # Kit: 2026-12-05-text-ny-laundromat-night
 
-Approval: Download reel.mp4 (9:16, 17.2 MB)
+Approval: Download reel.mp4 (9:16, 17.0 MB)
 Slot: Sat Dec 5, 7:00 PM ET
-Source: posts/new-city/2026-12-05-text-ny-laundromat-night/v2
+Source: posts/new-city/2026-12-05-text-ny-laundromat-night/v3
 Placeholders: none
 
 ## TikTok caption

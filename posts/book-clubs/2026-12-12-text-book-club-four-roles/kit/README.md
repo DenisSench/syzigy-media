@@ -26,7 +26,7 @@ Find your buddy-read people on Syzigy. Link in bio.
 ## Snapchat caption (post.md)
 
 ```
-The four people in every book club. Find your buddy-read people on Syzigy - link in bio. #booktok #currentlyreading #syzigy
+The four people in every book club. Find your buddy-read people on Syzigy. Link in bio. #booktok #currentlyreading #syzigy
 ```
 
 ## YouTube Shorts (from post.md)

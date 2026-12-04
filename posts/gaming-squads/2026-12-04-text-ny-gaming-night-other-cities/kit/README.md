@@ -26,7 +26,7 @@ Find people who play what you play on Syzigy. Link in bio.
 ## Snapchat caption (post.md)
 
 ```
-Everyone I play with lives somewhere else, and that's ok. Find people who play what you play on Syzigy - link in bio. #gamingfriends #gamenight #syzigy
+Everyone I play with lives somewhere else, and that's ok. Find people who play what you play on Syzigy. Link in bio. #gamingfriends #gamenight #syzigy
 ```
 
 ## YouTube Shorts (from post.md)

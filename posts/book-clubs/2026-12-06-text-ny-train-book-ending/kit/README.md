@@ -26,7 +26,7 @@ Find your buddy-read people on Syzigy. Link in bio.
 ## Snapchat caption (post.md)
 
 ```
-I cried at a book ending on the train and nobody noticed. Find your buddy-read people on Syzigy - link in bio. #booktok #currentlyreading #syzigy
+I cried at a book ending on the train and nobody noticed. Find your buddy-read people on Syzigy. Link in bio. #booktok #currentlyreading #syzigy
 ```
 
 ## YouTube Shorts (from post.md)

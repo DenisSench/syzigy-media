@@ -26,7 +26,7 @@ Find your people in a new city on Syzigy. Link in bio.
 ## Snapchat caption (post.md)
 
 ```
-My first night in the new apartment, I unpacked the plants first. Find your people in a new city on Syzigy - link in bio. #newcity #makingfriends #syzigy
+My first night in the new apartment, I unpacked the plants first. Find your people in a new city on Syzigy. Link in bio. #newcity #makingfriends #syzigy
 ```
 
 ## YouTube Shorts (from post.md)

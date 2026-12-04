@@ -26,7 +26,7 @@ Find your people in a new city on Syzigy. Link in bio.
 ## Snapchat caption (post.md)
 
 ```
-I had a standing Friday table for one. Find your people in a new city on Syzigy - link in bio. #newcity #makingfriends #syzigy
+I had a standing Friday table for one. Find your people in a new city on Syzigy. Link in bio. #newcity #makingfriends #syzigy
 ```
 
 ## YouTube Shorts (from post.md)

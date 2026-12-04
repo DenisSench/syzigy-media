@@ -26,7 +26,7 @@ Find people who get your weird pet nicknames on Syzigy. Link in bio.
 ## Snapchat caption (post.md)
 
 ```
-The only thing I say out loud before noon is his name. Find people who get your weird pet nicknames on Syzigy - link in bio. #petlife #petnames #syzigy
+The only thing I say out loud before noon is his name. Find people who get your weird pet nicknames on Syzigy. Link in bio. #petlife #petnames #syzigy
 ```
 
 ## YouTube Shorts (from post.md)

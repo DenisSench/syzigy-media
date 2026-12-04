@@ -26,7 +26,7 @@ Find your people in a new city on Syzigy. Link in bio.
 ## Snapchat caption (post.md)
 
 ```
-I know every coffee shop on my street. Find your people in a new city on Syzigy - link in bio. #newcity #makingfriends #syzigy
+I know every coffee shop on my street. Find your people in a new city on Syzigy. Link in bio. #newcity #makingfriends #syzigy
 ```
 
 ## YouTube Shorts (from post.md)

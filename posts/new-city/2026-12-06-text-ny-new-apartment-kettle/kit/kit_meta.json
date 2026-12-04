@@ -16,12 +16,12 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-04T00:05:32-05:00",
+  "built": "2026-12-04T09:14:51-05:00",
   "files": {
-    "kit/README.md": "6cbfe5b443c185acce965f3a133404c0a61df3fa465c014da2b89c4578843a2c",
-    "kit/index.html": "52a90b19cab61cdfdb864fb2cf1bff457a18f43359788b3e40c75c220e4651a4",
+    "kit/README.md": "a7cbd0b0b09ad80d14f74e69754bc2d2cbb0f97a572e7cb4c422a6942c73bff9",
+    "kit/index.html": "0719b5b15ba4c5b40f6fbe1e16d2482f33d86d03b924cdc5a9711263be3d44f0",
     "kit/instagram_caption.txt": "5b8b49e2beb033cb2e6ad858b956044ae0f67f92977101cef189c9826d51b37d",
-    "kit/snapchat_caption.txt": "81fc7ff0a0f3c2b37e0d72663e6a81e437eb096342bcc8f3963b3b18b6822421",
+    "kit/snapchat_caption.txt": "75ced39072a465b1f31f82ac32fda6c570895432f73373939ad97bfafd4c7076",
     "kit/tiktok_caption.txt": "73addb064c97c4fd72f0b20acf751a9b200e7256e3a9b769fadc044d7221071a",
     "kit/youtube_description.txt": "29058df027eaedcbbd97ce95c3b80b4eaf73deaa60bf10eb373631437a900f71",
     "kit/youtube_title.txt": "22b10e81a625fef68614bdecd8175b8df3ef6aa4c7f70abadad70e7dfdfe0ce6",

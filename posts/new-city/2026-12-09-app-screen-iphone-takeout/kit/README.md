@@ -26,7 +26,7 @@ Find your people in a new city on Syzigy. Link in bio.
 ## Snapchat caption (post.md)
 
 ```
-Moved in August. Still eating takeout alone on Fridays. Find your people in a new city on Syzigy - link in bio. #newcity #makingfriends #syzigy
+Moved in August. Still eating takeout alone on Fridays. Find your people in a new city on Syzigy. Link in bio. #newcity #makingfriends #syzigy
 ```
 
 ## YouTube Shorts (from post.md)

@@ -26,7 +26,7 @@ Find your people on Syzigy. Link in bio.
 ## Snapchat caption (post.md)
 
 ```
-I put my headphones in the second I hit the sidewalk. Find your people on Syzigy - link in bio. #newcity #makingfriends #syzigy
+I put my headphones in the second I hit the sidewalk. Find your people on Syzigy. Link in bio. #newcity #makingfriends #syzigy
 ```
 
 ## YouTube Shorts (from post.md)

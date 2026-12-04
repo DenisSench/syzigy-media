@@ -2,7 +2,7 @@
 
 Approval: Download reel.mp4 (9:16, 15.8 MB)
 Slot: Sun Dec 6, 7:00 PM ET
-Source: posts/new-city/2026-12-06-text-ny-new-apartment-kettle/v2
+Source: posts/new-city/2026-12-06-text-ny-new-apartment-kettle/v3
 Placeholders: none
 
 ## TikTok caption

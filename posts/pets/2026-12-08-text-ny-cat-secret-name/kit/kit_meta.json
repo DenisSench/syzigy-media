@@ -1,0 +1,30 @@
+{
+  "post": "pets/2026-12-08-text-ny-cat-secret-name",
+  "format": "native-reel",
+  "version": "v1",
+  "review_status": "review",
+  "slot": "1",
+  "slot_time": "12:00",
+  "ai_imagery": true,
+  "snapchat": {
+    "caption_source": "post.md",
+    "reel_seconds": 32.8,
+    "over_60s": false
+  },
+  "youtube": {
+    "copy_source": "post.md",
+    "pending": false
+  },
+  "placeholders": [],
+  "built": "2026-12-04T17:18:17-05:00",
+  "files": {
+    "kit/README.md": "c6e3441fbacafd6663f088b36e12f07a9d9dd7a9a2504a1ef82a657765bab0ea",
+    "kit/index.html": "0f3a20d1f41be089c3eb9728c595266640adcef866499fea930193fc45686bd1",
+    "kit/instagram_caption.txt": "ecb1cd95357668088bba34324ade7b82623616925ba2687bc9198b698cf7d1e8",
+    "kit/snapchat_caption.txt": "be4f37bfa79b8b09d403c1302934156336a47435145f7c8c49cf0e0177dfbec5",
+    "kit/tiktok_caption.txt": "ecb1cd95357668088bba34324ade7b82623616925ba2687bc9198b698cf7d1e8",
+    "kit/youtube_description.txt": "142ed3ff7cbece5fbdffa35cd6dd3c857b8a1cdca395e7450bf8b3609399fbe9",
+    "kit/youtube_title.txt": "eda3b523c8fc72c8700ca6c2fe510f3ab04ff903b31b57d5567d9cbe6f19d9da",
+    "reel.mp4": "2aedd06403417832502621bdcc088a1bcedfcb48f288502b9f629528964cadfa"
+  }
+}

@@ -2,7 +2,7 @@
 
 Approval: Download reel.mp4 (9:16, 34.6 MB)
 Slot: Sat Dec 5, 12:00 PM ET
-Source: posts/pets/2026-12-05-text-ny-dog-walk-before-noon/v1
+Source: posts/pets/2026-12-05-text-ny-dog-walk-before-noon/v2
 Placeholders: none
 
 ## TikTok caption

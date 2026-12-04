@@ -1,7 +1,7 @@
 {
   "post": "new-city/2026-12-12-text-city-table-for-one",
   "format": "native-reel",
-  "version": "v2",
+  "version": "v3",
   "review_status": "review",
   "slot": "1",
   "slot_time": "12:00",
@@ -16,15 +16,15 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-04T09:14:53-05:00",
+  "built": "2026-12-04T17:18:16-05:00",
   "files": {
-    "kit/README.md": "db75b0a464cf05cc606f0d2b5257ab498fd84240eafadec845206e750e92dce0",
-    "kit/index.html": "6ae20096fe0fdd9cca43b7fd2848efb4469bfbb3891512ec0fd7935b460f3fff",
+    "kit/README.md": "4c4d8c0519e5bebd64956b358f19a8dc2b173665528a9ef56bd5c2c9da59faf6",
+    "kit/index.html": "07c235c3bf2a1b6a04a34c0b071168cf5f6a83a330f8433d7ced5f074195bc4d",
     "kit/instagram_caption.txt": "c436bbafca8622ab47f7186ff6ec481cd43041398f93f25d4e3e1bcdb24a95d2",
     "kit/snapchat_caption.txt": "c80683774cd7cacc9949fa8bb21bfc3a2ac1fdb6dd84737e07d3e7bb476c52b2",
     "kit/tiktok_caption.txt": "d6eac0677ceff625106238a8e55158e3d42d6fe02959bb711dff5b48bfbaf33a",
     "kit/youtube_description.txt": "6e745399b3dbd71c2c5d8625159a2f529a00e668a0bf191f4ea4ded056ca4d4d",
     "kit/youtube_title.txt": "11392d001d762e22b47e2b714b15caeac5c66c9058397328e23ab2ab21abf9e8",
-    "reel.mp4": "e8a880dcbb7f8cf46886a5570c357873083ad9b8b70f88cc6d1f00466da28b44"
+    "reel.mp4": "58278bfece0fbe8116849bbd46b2e9c2fbccaeb14d96f5e33605bc4220153a8f"
   }
 }

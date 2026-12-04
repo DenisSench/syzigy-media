@@ -1,7 +1,7 @@
 {
   "post": "memes/2026-12-07-text-ny-block-headphones",
   "format": "native-reel",
-  "version": "v4",
+  "version": "v5",
   "review_status": "review",
   "slot": "1",
   "slot_time": "12:00",
@@ -16,15 +16,15 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-04T09:14:52-05:00",
+  "built": "2026-12-04T17:18:14-05:00",
   "files": {
-    "kit/README.md": "333468609da13728c3e08bfc8a43a9e0b0892e3fad1c06111c8c8012e941be62",
-    "kit/index.html": "b02fad4c39140cc5404cca4e4729b952c5230e471fbb6ea956a329d322ab2961",
+    "kit/README.md": "85744766d561c59b2cf22b851aeaa6796bdd1cd8d20b53076cf21ca7e418def2",
+    "kit/index.html": "87a53f73811af8bba441654a6932a931e479a56cd72a6575ffa5955ed71080ef",
     "kit/instagram_caption.txt": "761fbb25c3d1bc2279bb189d0d874557954b1af800606a2c12b8abfa7d2bcde9",
     "kit/snapchat_caption.txt": "841169416a3cf0defdb4b90e12cc9f1d589a61d15ebdf70a9795c370a718fb90",
     "kit/tiktok_caption.txt": "761fbb25c3d1bc2279bb189d0d874557954b1af800606a2c12b8abfa7d2bcde9",
     "kit/youtube_description.txt": "20ee486a8a93e3bac88ed4418811fecd72f38ffb5903de6afe568b30cee914b1",
     "kit/youtube_title.txt": "3c2ae4ec5a1540ed67caa458337f80343a0b42d74b8f5f9f229a1b6e06cba243",
-    "reel.mp4": "458d3a81099cc0a54c57b47a01cfe36fdb4eecd1af847d965d8b50c7b7ce0ddd"
+    "reel.mp4": "667e080a3fd109f2658e5c53d520f3138dd8769a037316d5e155c715d4e8fcde"
   }
 }

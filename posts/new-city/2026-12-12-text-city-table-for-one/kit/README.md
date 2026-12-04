@@ -2,7 +2,7 @@
 
 Approval: Download reel.mp4 (9:16, 19.0 MB)
 Slot: Sat Dec 12, 12:00 PM ET
-Source: posts/new-city/2026-12-12-text-city-table-for-one/v2
+Source: posts/new-city/2026-12-12-text-city-table-for-one/v3
 Placeholders: none
 
 ## TikTok caption

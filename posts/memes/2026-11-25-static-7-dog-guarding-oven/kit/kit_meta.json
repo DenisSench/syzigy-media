@@ -16,10 +16,10 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-04T18:14:52-05:00",
+  "built": "2026-12-04T18:19:49-05:00",
   "files": {
     "kit/README.md": "22cf8afe345f9f837acb4a4298c46f8be18e3f318f2c8a7bbda71b90c99f8e5b",
-    "kit/index.html": "f8c580c3cfd676c880e51117865e410b8929fd751258934e81f125e618b90921",
+    "kit/index.html": "a36ca8a234e4b8c543da32750d644dcce1ac5bb26694aee7df77feb42b84886d",
     "kit/instagram_caption.txt": "81c95b2848d44536cd56dff7783023d91fd00a463d178aae97f9f2df845ed512",
     "kit/snapchat_caption.txt": "7af3917a75e7cb8079c7ec0ce42631387f6059df7eb7911b304a590559373c58",
     "kit/tiktok_caption.txt": "5e297df3409cc060c6f2f67f5789852ffdf046c394f4934732bb78026f856a18",

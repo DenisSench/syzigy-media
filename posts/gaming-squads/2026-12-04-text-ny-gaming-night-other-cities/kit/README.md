@@ -1,14 +1,14 @@
 # Kit: 2026-12-04-text-ny-gaming-night-other-cities
 
-Approval: Download reel.mp4 (9:16, 13.9 MB)
+Approval: Download reel.mp4 (9:16, 13.6 MB)
 Slot: Fri Dec 4, 7:00 PM ET
-Source: posts/gaming-squads/2026-12-04-text-ny-gaming-night-other-cities/v1
+Source: posts/gaming-squads/2026-12-04-text-ny-gaming-night-other-cities/v2
 Placeholders: none
 
 ## TikTok caption
 
 ```
-Everyone I play with lives somewhere else, and that's ok.
+Everyone I play with is online, and that's ok.
 Find people who play what you play on Syzigy. Link in bio.
 
 #gamingfriends #gamenight #gamertok #cozygames #syzigy
@@ -17,7 +17,7 @@ Find people who play what you play on Syzigy. Link in bio.
 ## Instagram caption
 
 ```
-Everyone I play with lives somewhere else, and that's ok.
+Everyone I play with is online, and that's ok.
 Find people who play what you play on Syzigy. Link in bio.
 
 #gamingfriends #gamenight #gamertok #syzigy
@@ -26,7 +26,7 @@ Find people who play what you play on Syzigy. Link in bio.
 ## Snapchat caption (post.md)
 
 ```
-Everyone I play with lives somewhere else, and that's ok. Find people who play what you play on Syzigy. Link in bio. #gamingfriends #gamenight #syzigy
+Everyone I play with is online, and that's ok. Find people who play what you play on Syzigy. Link in bio. #gamingfriends #gamenight #syzigy
 ```
 
 ## YouTube Shorts (from post.md)
@@ -34,12 +34,12 @@ Everyone I play with lives somewhere else, and that's ok. Find people who play w
 **Title**
 
 ```
-Everyone I play with lives somewhere else, and that's ok #Shorts
+Everyone I play with is online, and that's ok #Shorts
 ```
 
 **Description**
 
 ```
-Everyone I play with lives somewhere else, and that's ok.
+Everyone I play with is online, and that's ok.
 Find people who play what you play on Syzigy. Link in channel.
 ```

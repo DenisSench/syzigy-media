@@ -1,7 +1,7 @@
 {
   "post": "new-city/2026-12-09-app-screen-iphone-takeout",
   "format": "native-reel",
-  "version": "v9",
+  "version": "v10",
   "review_status": "review",
   "slot": "1",
   "slot_time": "12:00",
@@ -16,15 +16,15 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-04T20:44:00-05:00",
+  "built": "2026-12-04T21:20:40-05:00",
   "files": {
-    "kit/README.md": "14bdfa9fe87feefc3874fe502e3119e7824011b449891688db7f225b186e96ab",
-    "kit/index.html": "080ffcd92c143bceb676dc8d494428889426f9ac971d07e5bca382ca0ac062e1",
+    "kit/README.md": "9b7fe2b341003895c3365b95d01f3fc9d5d1d6ce73debeb509b6f44a872e9359",
+    "kit/index.html": "4d6546fffbf2da88015d9608876014e03f239f6ff5de7abb90a52a35312deeba",
     "kit/instagram_caption.txt": "6c772ae086d8975b6260c1189ce404c0f88aa2a79f553646ae0be4716444119d",
     "kit/snapchat_caption.txt": "cc636c90c822968c5153624008abe8f6b447c3e312d0116870f3845f91a11626",
     "kit/tiktok_caption.txt": "1e001511f619a03231db090aa1667b9b5877249671a3b37938594893d7ceb895",
     "kit/youtube_description.txt": "f0a1e6e013cd7d93188d38ae85195dc156f8d3e901eab5fce839b2bb6e93ed58",
     "kit/youtube_title.txt": "428d878a5564c84924078f8714820d156b96f72b4ee88af1843f4565c735f749",
-    "reel.mp4": "23e7cb301fb1c5bd5af61cfcb099e68b7c86279d46f369ce2decec143de2145d"
+    "reel.mp4": "b587173933ec4c1cf665082399f165819dbaf170de578bad09629e657f50eafd"
   }
 }

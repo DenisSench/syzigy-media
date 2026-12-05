@@ -9,7 +9,7 @@ Placeholders: none
 
 ```
 Moved in August. Still eating takeout alone on Fridays.
-Find your people in a new city on Syzigy. Link in bio.
+Syzigy. Link in bio.
 
 #newcity #moving #makingfriends #adultfriendship #syzigy
 ```
@@ -18,7 +18,7 @@ Find your people in a new city on Syzigy. Link in bio.
 
 ```
 Moved in August. Still eating takeout alone on Fridays.
-Find your people in a new city on Syzigy. Link in bio.
+Syzigy. Link in bio.
 
 #newcity #moving #makingfriends #syzigy
 ```
@@ -26,7 +26,7 @@ Find your people in a new city on Syzigy. Link in bio.
 ## Snapchat caption (post.md)
 
 ```
-Moved in August. Still eating takeout alone on Fridays. Find your people in a new city on Syzigy. Link in bio. #newcity #makingfriends #syzigy
+Moved in August. Still eating takeout alone on Fridays. Syzigy. Link in bio. #newcity #makingfriends #syzigy
 ```
 
 ## YouTube Shorts (from post.md)
@@ -41,5 +41,5 @@ Moved in August. Still eating takeout alone on Fridays #Shorts
 
 ```
 Moved in August. Still eating takeout alone on Fridays.
-Find your people in a new city on Syzigy. Link in channel.
+Syzigy. Link in channel.
 ```

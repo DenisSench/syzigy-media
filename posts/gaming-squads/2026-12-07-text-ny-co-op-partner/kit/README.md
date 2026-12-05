@@ -9,7 +9,7 @@ Placeholders: none
 
 ```
 I saved every co-op level for a partner who never came.
-Find people who play what you play on Syzigy. Link in bio.
+Syzigy. Link in bio.
 
 #gamingfriends #gamenight #gamertok #syzigy
 ```
@@ -18,7 +18,7 @@ Find people who play what you play on Syzigy. Link in bio.
 
 ```
 I saved every co-op level for a partner who never came.
-Find people who play what you play on Syzigy. Link in bio.
+Syzigy. Link in bio.
 
 #gamingfriends #gamenight #gamertok #syzigy
 ```
@@ -26,7 +26,7 @@ Find people who play what you play on Syzigy. Link in bio.
 ## Snapchat caption (post.md)
 
 ```
-I saved every co-op level for a partner who never came. Find people who play what you play on Syzigy. Link in bio. #gamingfriends #gamenight #syzigy
+I saved every co-op level for a partner who never came. Syzigy. Link in bio. #gamingfriends #gamenight #syzigy
 ```
 
 ## YouTube Shorts (from post.md)
@@ -41,5 +41,5 @@ I saved every co-op level for a partner who never came #Shorts
 
 ```
 I saved every co-op level for a partner who never came.
-Find people who play what you play on Syzigy. Link in channel.
+Syzigy. Link in channel.
 ```

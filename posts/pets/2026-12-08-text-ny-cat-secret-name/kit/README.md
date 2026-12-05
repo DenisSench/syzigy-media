@@ -2,14 +2,14 @@
 
 Approval: Download reel.mp4 (9:16, 19.5 MB)
 Slot: Tue Dec 8, 12:00 PM ET
-Source: posts/pets/2026-12-08-text-ny-cat-secret-name/v3
+Source: posts/pets/2026-12-08-text-ny-cat-secret-name/v4
 Placeholders: none
 
 ## TikTok caption
 
 ```
 Only my cat and my online friends know her real name.
-Find people who get your weird pet nicknames on Syzigy. Link in bio.
+Syzigy. Link in bio.
 
 #petlife #petsoftiktok #petnames #syzigy
 ```
@@ -18,7 +18,7 @@ Find people who get your weird pet nicknames on Syzigy. Link in bio.
 
 ```
 Only my cat and my online friends know her real name.
-Find people who get your weird pet nicknames on Syzigy. Link in bio.
+Syzigy. Link in bio.
 
 #petlife #petsoftiktok #petnames #syzigy
 ```
@@ -26,7 +26,7 @@ Find people who get your weird pet nicknames on Syzigy. Link in bio.
 ## Snapchat caption (post.md)
 
 ```
-Only my cat and my online friends know her real name. Find people who get your weird pet nicknames on Syzigy. Link in bio. #petlife #petnames #syzigy
+Only my cat and my online friends know her real name. Syzigy. Link in bio. #petlife #petnames #syzigy
 ```
 
 ## YouTube Shorts (from post.md)
@@ -41,5 +41,5 @@ Only my cat and my online friends know her real name #Shorts
 
 ```
 Only my cat and my online friends know her real name.
-Find people who get your weird pet nicknames on Syzigy. Link in channel.
+Syzigy. Link in channel.
 ```

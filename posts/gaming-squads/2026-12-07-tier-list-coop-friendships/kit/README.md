@@ -1,7 +1,7 @@
 # Kit: 2026-12-07-tier-list-coop-friendships
 
 Approval: Download reel.mp4 (9:16, 1.2 MB)
-Slot: Mon Dec 7, 12:00 PM ET
+Slot: Mon Dec 7, time TBD
 Source: posts/gaming-squads/2026-12-07-tier-list-coop-friendships/v3
 Placeholders: none
 

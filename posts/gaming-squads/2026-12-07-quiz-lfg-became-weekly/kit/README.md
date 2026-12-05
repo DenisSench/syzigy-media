@@ -1,7 +1,7 @@
 # Kit: 2026-12-07-quiz-lfg-became-weekly
 
 Approval: Download reel.mp4 (9:16, 7.4 MB)
-Slot: Mon Dec 7, 7:00 PM ET
+Slot: Mon Dec 7, time TBD
 Source: posts/gaming-squads/2026-12-07-quiz-lfg-became-weekly/v3
 Placeholders: none
 

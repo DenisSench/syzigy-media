@@ -1,7 +1,7 @@
 # Kit: 2026-12-04-this-or-that-squad-habits
 
 Approval: Download reel.mp4 (9:16, 1.4 MB)
-Slot: Fri Dec 4, 12:00 PM ET
+Slot: Fri Dec 4, time TBD
 Source: posts/gaming-squads/2026-12-04-this-or-that-squad-habits/v3
 Placeholders: none
 

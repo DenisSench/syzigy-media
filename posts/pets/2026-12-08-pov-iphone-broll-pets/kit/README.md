@@ -1,7 +1,7 @@
 # Kit: 2026-12-08-pov-iphone-broll-pets
 
 Approval: Download reel.mp4 (9:16, 3.2 MB)
-Slot: Tue Dec 8, 12:00 PM ET
+Slot: Tue Dec 8, time TBD
 Source: posts/pets/2026-12-08-pov-iphone-broll-pets/v2
 Placeholders: none
 

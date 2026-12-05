@@ -1,15 +1,15 @@
 # Kit: 2026-12-11-text-ny-margin-notes
 
-Approval: Download reel.mp4 (9:16, 13.4 MB)
+Approval: Download reel.mp4 (9:16, 12.6 MB)
 Slot: Fri Dec 11, 12:00 PM ET
-Source: posts/book-clubs/2026-12-11-text-ny-margin-notes/v2
+Source: posts/book-clubs/2026-12-11-text-ny-margin-notes/v3
 Placeholders: none
 
 ## TikTok caption
 
 ```
 I highlight lines in my books for nobody in particular.
-Find your buddy-read people on Syzigy. Link in bio.
+Syzigy. Link in bio.
 
 #booktok #bookstagram #currentlyreading #bookclub #syzigy
 ```
@@ -18,7 +18,7 @@ Find your buddy-read people on Syzigy. Link in bio.
 
 ```
 I highlight lines in my books for nobody in particular.
-Find your buddy-read people on Syzigy. Link in bio.
+Syzigy. Link in bio.
 
 #booktok #bookstagram #currentlyreading #syzigy
 ```
@@ -26,7 +26,7 @@ Find your buddy-read people on Syzigy. Link in bio.
 ## Snapchat caption (post.md)
 
 ```
-I highlight lines in my books for nobody in particular. Find your buddy-read people on Syzigy. Link in bio. #booktok #currentlyreading #syzigy
+I highlight lines in my books for nobody in particular. Syzigy. Link in bio. #booktok #currentlyreading #syzigy
 ```
 
 ## YouTube Shorts (from post.md)
@@ -41,5 +41,5 @@ I highlight lines in my books for nobody in particular #Shorts
 
 ```
 I highlight lines in my books for nobody in particular.
-Find your buddy-read people on Syzigy. Link in channel.
+Syzigy. Link in channel.
 ```

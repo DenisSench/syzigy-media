@@ -1,7 +1,7 @@
 # Kit: 2026-12-06-app-screen-iphone-squad
 
 Approval: Download reel.mp4 (9:16, 3.4 MB)
-Slot: Sun Dec 6, 12:00 PM ET
+Slot: Sun Dec 6, time TBD
 Source: posts/gaming-squads/2026-12-06-app-screen-iphone-squad/v3
 Placeholders: none
 

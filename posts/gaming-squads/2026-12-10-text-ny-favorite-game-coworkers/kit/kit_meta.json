@@ -1,7 +1,7 @@
 {
   "post": "gaming-squads/2026-12-10-text-ny-favorite-game-coworkers",
   "format": "native-reel",
-  "version": "v2",
+  "version": "v3",
   "review_status": "review",
   "slot": "2",
   "slot_time": "19:00",
@@ -16,15 +16,15 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-04T19:56:31-05:00",
+  "built": "2026-12-04T20:43:58-05:00",
   "files": {
-    "kit/README.md": "78f9a202bd529cdc6b498449a0e02fc19abd066d6f854a3bf809d7e179611eb2",
-    "kit/index.html": "4404b2bd21e83b549bd50a5ef4a36e961cd771f4dd9a7d5b35f6d4a00af32b73",
-    "kit/instagram_caption.txt": "042cf3c0f4e75fa615942254c0e924367120b86f747b1e5182dc040e65aac6ce",
-    "kit/snapchat_caption.txt": "b8d7deeee5bafec5bb5a1b6a9d3f7a555e275b76ef02fa31f64cfcb55c5dfaaa",
-    "kit/tiktok_caption.txt": "042cf3c0f4e75fa615942254c0e924367120b86f747b1e5182dc040e65aac6ce",
-    "kit/youtube_description.txt": "a837d7af8f2dce99def5366dce87c7acb883fbdfd9dad81ddc0e47a8e93e9728",
+    "kit/README.md": "aa98495f2ae7cca31033ae30a81de92732bf1e32b5963c186eaf7210346fb0b1",
+    "kit/index.html": "d1e50d1de3baae5c193f18cf5bdb99bf629347824f906e03e3407512729f976b",
+    "kit/instagram_caption.txt": "71ba9df5a69988a5e26c707e92e0866773adf61dc204e041b704f3fbc13107c0",
+    "kit/snapchat_caption.txt": "eb2cdbc1888180bdc6b9c5c783d5ff0e2bc029626b268ac202d317348f468f3c",
+    "kit/tiktok_caption.txt": "71ba9df5a69988a5e26c707e92e0866773adf61dc204e041b704f3fbc13107c0",
+    "kit/youtube_description.txt": "6885e8bc787aad701c39cf6918186debbf8806c5d6fc1a5d79e1db06cd8563e2",
     "kit/youtube_title.txt": "276e59718eb9ce16f20ad653ec5057ef176fd3b7fd553a5407a943fb9550d4ce",
-    "reel.mp4": "383caa8ae1ab117a72d7064e232f89a1327e23e1dfaa9ae71e14f7430b9556aa"
+    "reel.mp4": "b848a3786fe22b9472b82f928088adc8ba1c49570c254c270903b175c4bd81fa"
   }
 }

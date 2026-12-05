@@ -9,7 +9,7 @@ Placeholders: none
 
 ```
 Every recipe serves four, and I live alone.
-Find your people in a new city on Syzigy. Link in bio.
+Syzigy. Link in bio.
 
 #newcity #moving #makingfriends #adultfriendship #syzigy
 ```
@@ -18,7 +18,7 @@ Find your people in a new city on Syzigy. Link in bio.
 
 ```
 Every recipe serves four, and I live alone.
-Find your people in a new city on Syzigy. Link in bio.
+Syzigy. Link in bio.
 
 #newcity #moving #makingfriends #syzigy
 ```
@@ -26,7 +26,7 @@ Find your people in a new city on Syzigy. Link in bio.
 ## Snapchat caption (post.md)
 
 ```
-Every recipe serves four, and I live alone. Find your people in a new city on Syzigy. Link in bio. #newcity #makingfriends #syzigy
+Every recipe serves four, and I live alone. Syzigy. Link in bio. #newcity #makingfriends #syzigy
 ```
 
 ## YouTube Shorts (from post.md)
@@ -41,5 +41,5 @@ Every recipe serves four, and I live alone #Shorts
 
 ```
 Every recipe serves four, and I live alone.
-Find your people in a new city on Syzigy. Link in channel.
+Syzigy. Link in channel.
 ```

@@ -1,7 +1,7 @@
 # Kit: 2026-12-10-text-squad-one-quick-game
 
 Approval: Download reel.mp4 (9:16, 1.8 MB)
-Slot: Thu Dec 10, 7:00 PM ET
+Slot: Thu Dec 10, time TBD
 Source: posts/gaming-squads/2026-12-10-text-squad-one-quick-game/v3
 Placeholders: none
 

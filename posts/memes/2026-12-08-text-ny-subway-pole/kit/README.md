@@ -1,15 +1,15 @@
 # Kit: 2026-12-08-text-ny-subway-pole
 
-Approval: Download reel.mp4 (9:16, 26.1 MB)
+Approval: Download reel.mp4 (9:16, 26.4 MB)
 Slot: Tue Dec 8, 7:00 PM ET
-Source: posts/memes/2026-12-08-text-ny-subway-pole/v2
+Source: posts/memes/2026-12-08-text-ny-subway-pole/v3
 Placeholders: none
 
 ## TikTok caption
 
 ```
 I have a favorite spot on the train and I defend it.
-Find your people on Syzigy. Link in bio.
+Syzigy. Link in bio.
 
 #makingfriends #adultfriendship #relatable #syzigy
 ```
@@ -18,7 +18,7 @@ Find your people on Syzigy. Link in bio.
 
 ```
 I have a favorite spot on the train and I defend it.
-Find your people on Syzigy. Link in bio.
+Syzigy. Link in bio.
 
 #makingfriends #adultfriendship #relatable #syzigy
 ```
@@ -26,7 +26,7 @@ Find your people on Syzigy. Link in bio.
 ## Snapchat caption (post.md)
 
 ```
-I have a favorite spot on the train and I defend it. Find your people on Syzigy. Link in bio. #makingfriends #adultfriendship #syzigy
+I have a favorite spot on the train and I defend it. Syzigy. Link in bio. #makingfriends #adultfriendship #syzigy
 ```
 
 ## YouTube Shorts (from post.md)
@@ -41,5 +41,5 @@ I have a favorite spot on the train and I defend it #Shorts
 
 ```
 I have a favorite spot on the train and I defend it.
-Find your people on Syzigy. Link in channel.
+Syzigy. Link in channel.
 ```

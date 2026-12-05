@@ -1,6 +1,6 @@
 # Kit: 2026-11-24-gta6-single-player
 
-Approval: Review stills (not the TikTok posting file)
+Approval: Download reel.mp4 (9:16, 9.9 MB)
 Slot: Tue Nov 24, 9:00 PM ET
 Source: posts/gaming-squads/2026-11-24-gta6-single-player/v5
 Placeholders: none

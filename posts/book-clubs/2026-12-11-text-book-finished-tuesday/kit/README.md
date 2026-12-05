@@ -1,7 +1,7 @@
 # Kit: 2026-12-11-text-book-finished-tuesday
 
 Approval: Download reel.mp4 (9:16, 1.5 MB)
-Slot: Fri Dec 11, 12:00 PM ET
+Slot: Fri Dec 11, time TBD
 Source: posts/book-clubs/2026-12-11-text-book-finished-tuesday/v1
 Placeholders: none
 

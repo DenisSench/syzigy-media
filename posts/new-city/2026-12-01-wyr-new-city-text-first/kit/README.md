@@ -1,7 +1,7 @@
 # Kit: 2026-12-01-wyr-new-city-text-first
 
 Approval: Download reel.mp4 (9:16, 12.6 MB)
-Slot: Wed Dec 9, 7:00 PM ET
+Slot: Tue Dec 1, time TBD
 Source: posts/new-city/2026-12-01-wyr-new-city-text-first/v6
 Placeholders: none
 

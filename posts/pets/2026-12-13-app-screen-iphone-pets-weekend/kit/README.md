@@ -26,7 +26,7 @@ Find people who get your weird pet nicknames on Syzigy. Link in bio.
 ## Snapchat caption (post.md)
 
 ```
-Weekend plans: me, the dog, and a quiet apartment. Find pet people on Syzigy - link in bio. #petlife #petsoftiktok #syzigy
+Weekend plans: me, the dog, and a quiet apartment. Find pet people on Syzigy. Link in bio. #petlife #petsoftiktok #syzigy
 ```
 
 ## YouTube Shorts (from post.md)

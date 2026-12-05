@@ -1195,11 +1195,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:approve-text-ny-subway-pole@syzigy-media.vijostudio.com
-DTSTAMP:20261204T140010Z
-SEQUENCE:0
+DTSTAMP:20261205T010844Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20261207T090000
 DTEND;TZID=America/New_York:20261207T091500
-SUMMARY:Approve: I have a favorite pole on the subway and I defend it.
+SUMMARY:Approve: I have a favorite spot on the train and I defend it.
 DESCRIPTION:text-ny-subway-pole is 'Approve' and is due 2026-12-08 19:00 ET
   on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\, Instagr
  am and Snapchat. Approve or skip it in the Commander chat (or the dashboar
@@ -1212,14 +1212,14 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Approve: I have a favorite pole on the subway and I defend it. 
- in 30 min
+DESCRIPTION:Approve: I have a favorite spot on the train and I defend it. i
+ n 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Approve: I have a favorite pole on the subway and I defend it. 
- in 5 min
+DESCRIPTION:Approve: I have a favorite spot on the train and I defend it. i
+ n 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
@@ -1400,12 +1400,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:text-ny-subway-pole@syzigy-media.vijostudio.com
-DTSTAMP:20261204T140010Z
-SEQUENCE:0
+DTSTAMP:20261205T010844Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20261208T190000
 DTEND;TZID=America/New_York:20261208T191500
-SUMMARY:[Needs you] I have a favorite pole on the subway and I defend it. [
- TT/IG/SC/YT]
+SUMMARY:[Needs you] I have a favorite spot on the train and I defend it. [T
+ T/IG/SC/YT]
 DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
  TikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then pub
  lish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat: h
@@ -1426,14 +1426,14 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] I have a favorite pole on the subway and I defend i
- t. [TT/IG/SC/YT] in 30 min
+DESCRIPTION:[Needs you] I have a favorite spot on the train and I defend it
+ . [TT/IG/SC/YT] in 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] I have a favorite pole on the subway and I defend i
- t. [TT/IG/SC/YT] in 5 min
+DESCRIPTION:[Needs you] I have a favorite spot on the train and I defend it
+ . [TT/IG/SC/YT] in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT

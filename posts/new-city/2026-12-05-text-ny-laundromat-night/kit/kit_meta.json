@@ -1,7 +1,7 @@
 {
   "post": "new-city/2026-12-05-text-ny-laundromat-night",
   "format": "native-reel",
-  "version": "v5",
+  "version": "v6",
   "review_status": "review",
   "slot": "2",
   "slot_time": "19:00",
@@ -16,15 +16,15 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-04T23:24:02-05:00",
+  "built": "2026-12-04T23:45:13-05:00",
   "files": {
-    "kit/README.md": "f17da5bda74ae163bd39abe3f3f5860823842462339e88b5f78c49abd93c0259",
-    "kit/index.html": "3c843b34d5e96b4384cfa437fc57792a189dc992f53f112e5d2c76f245b98016",
+    "kit/README.md": "b5f5f9c37797a0d117a9b1d6e39496fe9408412f035aaa92e4f7676839a035c6",
+    "kit/index.html": "9aa293c5722043651c33a8d7a688c9ea94d40a775608cb98be16fd222e251dfc",
     "kit/instagram_caption.txt": "32928123a9dbc9eeb12d575519eceff405142ae5fed0642c2f8d89005219c328",
     "kit/snapchat_caption.txt": "c5db4ef339563f0f5f86b053b274ba78b065369a4872bf1ec3a64192ef4e902d",
     "kit/tiktok_caption.txt": "32928123a9dbc9eeb12d575519eceff405142ae5fed0642c2f8d89005219c328",
     "kit/youtube_description.txt": "188c7be4d39f026c803d1633c0bf25c896adced01ae72b1a2993e44698637368",
     "kit/youtube_title.txt": "7c24a98388179bf7936c65c199c7d9a045e273f00882e46f7a584a3b904b16a5",
-    "reel.mp4": "6b2ea6f03b9fc9da1141c0774facfb9f5e7e04c922d6a86719d98c556f7948a4"
+    "reel.mp4": "83e358d887db0f21fed822fdc142344d5f816bd6a6bc3a13213d9b91223331bd"
   }
 }

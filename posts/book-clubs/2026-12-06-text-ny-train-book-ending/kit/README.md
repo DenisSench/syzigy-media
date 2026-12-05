@@ -2,7 +2,7 @@
 
 Approval: Download reel.mp4 (9:16, 14.4 MB)
 Slot: Sun Dec 6, 12:00 PM ET
-Source: posts/book-clubs/2026-12-06-text-ny-train-book-ending/v6
+Source: posts/book-clubs/2026-12-06-text-ny-train-book-ending/v7
 Placeholders: none
 
 ## TikTok caption

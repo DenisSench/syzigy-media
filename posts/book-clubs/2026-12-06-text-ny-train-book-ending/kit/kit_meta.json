@@ -1,7 +1,7 @@
 {
   "post": "book-clubs/2026-12-06-text-ny-train-book-ending",
   "format": "native-reel",
-  "version": "v6",
+  "version": "v7",
   "review_status": "review",
   "slot": "1",
   "slot_time": "12:00",
@@ -16,15 +16,15 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-04T22:43:21-05:00",
+  "built": "2026-12-04T22:55:44-05:00",
   "files": {
-    "kit/README.md": "a0ceceeacf5f4136ffa7154536ece0cc2823c79f2691ade411a0b1d5100c960d",
-    "kit/index.html": "cce739edd882eaa6508153038189e1c548be28c8eea44159340e371ab285c80f",
+    "kit/README.md": "d4e63d9b651c302a5ccc6ca057b5a7e67ac845f698b8bf9784924d209b2af7d6",
+    "kit/index.html": "0083f46a6224afb46897796c6f29685f906cf4a3508c922f207af90ad64d5a35",
     "kit/instagram_caption.txt": "d6323f77a85a82936fc78b67720e1ff7dc8e7d5c84311e0dd089f2c37247bb39",
     "kit/snapchat_caption.txt": "e7df47a9420db8686896d67c4f98d86aa092ff7f8403f743bd6312588e5871a6",
     "kit/tiktok_caption.txt": "ae3dbeb956d3e5cefa50fabe5f2cc6492bff8c7aac424328b72cbef1016de220",
     "kit/youtube_description.txt": "e8d5e7c3900ff632d4c61d188a8dfc732b4d4c68012b1838f70fb6f7e135e75a",
     "kit/youtube_title.txt": "0b58aed5863790c153e57e45dadae89289c2f2a95eb969b35aa9af8bf256eece",
-    "reel.mp4": "fe99767d5603653f830ac3231c1475cda6fa1e4f24a8809b8c257340810f68ab"
+    "reel.mp4": "f968190ca5ffe46a36e53a269f084145d5f8b6e30c5ba0a9891c5b78fcbf6e42"
   }
 }

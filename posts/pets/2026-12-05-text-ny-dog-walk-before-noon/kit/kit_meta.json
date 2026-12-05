@@ -1,7 +1,7 @@
 {
   "post": "pets/2026-12-05-text-ny-dog-walk-before-noon",
   "format": "native-reel",
-  "version": "v2",
+  "version": "v3",
   "review_status": "review",
   "slot": "1",
   "slot_time": "12:00",
@@ -16,15 +16,15 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-04T20:44:08-05:00",
+  "built": "2026-12-04T20:57:40-05:00",
   "files": {
-    "kit/README.md": "fabafcc0147f1728b130ec5a40f590662d9c55acc29ccaa15ca9f525c7999819",
-    "kit/index.html": "efeab353616c6c7ad10af828f4ed8a22b18d5307f2210f681c4a761a84c983c8",
-    "kit/instagram_caption.txt": "c615116d5541af6ce83e27da869df1cb4a49faee4c5fef3d7bd961b3dcd3c2e2",
-    "kit/snapchat_caption.txt": "f441fcd7f4b5947ece01e4c651c858367583efc279c32eb8c8e703e40c870110",
-    "kit/tiktok_caption.txt": "c615116d5541af6ce83e27da869df1cb4a49faee4c5fef3d7bd961b3dcd3c2e2",
-    "kit/youtube_description.txt": "f03b6fa962069be32bb80061f3b6638e2dcbfa98f62efca3be47f34a7296ed34",
+    "kit/README.md": "3642f6e00706d3f267018b3db525f53c1e247406124dd8a30d99ffde74e66414",
+    "kit/index.html": "1def519cc909478fe9cc492a8809eb9cef9662ff0f28ca88e2c5b51c658984ab",
+    "kit/instagram_caption.txt": "53bb811989631deeeaa4c9a1514aa1fa1de17f9f5b8eceb7594f49bcd9a05927",
+    "kit/snapchat_caption.txt": "2c3474a9e7ea19d628cf0670bef6497568383a4eaceaf02efca4e6f5562c42d1",
+    "kit/tiktok_caption.txt": "53bb811989631deeeaa4c9a1514aa1fa1de17f9f5b8eceb7594f49bcd9a05927",
+    "kit/youtube_description.txt": "bf1a87257f0de310a3c2c4abf5256af1b12b2942be78fcbb33459fe3ca4c13ca",
     "kit/youtube_title.txt": "2035cf8caf54ff64692070a5cd3f5f3ebb2b61fb0d746f2165fb77e85c70aee6",
-    "reel.mp4": "2665973a9ea2e6b271298ade9d3e14eb1da68fd51c6aebbf85ed93753c6dd490"
+    "reel.mp4": "0ee992f55fb47d22c6f6bb7bb60da548aff282c9e0e075faefb526120dd1f70e"
   }
 }

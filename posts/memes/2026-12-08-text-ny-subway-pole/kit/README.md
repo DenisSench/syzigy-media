@@ -1,8 +1,8 @@
 # Kit: 2026-12-08-text-ny-subway-pole
 
-Approval: Download reel.mp4 (9:16, 16.4 MB)
+Approval: Download reel.mp4 (9:16, 26.1 MB)
 Slot: Tue Dec 8, 7:00 PM ET
-Source: posts/memes/2026-12-08-text-ny-subway-pole/v1
+Source: posts/memes/2026-12-08-text-ny-subway-pole/v2
 Placeholders: none
 
 ## TikTok caption

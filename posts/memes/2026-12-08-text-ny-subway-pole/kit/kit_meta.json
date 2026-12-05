@@ -1,7 +1,7 @@
 {
   "post": "memes/2026-12-08-text-ny-subway-pole",
   "format": "native-reel",
-  "version": "v1",
+  "version": "v2",
   "review_status": "review",
   "slot": "2",
   "slot_time": "19:00",
@@ -16,15 +16,15 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-04T18:09:58-05:00",
+  "built": "2026-12-04T19:30:04-05:00",
   "files": {
-    "kit/README.md": "66e972d6707f14b51977f1530d348acaf3a7e4028f9136810ee3cb4cb40f6e43",
-    "kit/index.html": "bab9157e1dbdf02b4d303f3a18c09936f729ff0f3ca133742ffad4559a8a9abe",
+    "kit/README.md": "469a2881a80109329dd3696e8f895280259e93fd8049935a9b247780c22a9ceb",
+    "kit/index.html": "b8d5721ba461ea82c6e7fd697f5f9b98e752412585c514dac5f72e3127e68c4e",
     "kit/instagram_caption.txt": "8ba9889fadfa501ae992f517a51ccafa47d3153e795c2ddd35c69ab295130372",
     "kit/snapchat_caption.txt": "dca3314c45107465e39c94bf2756b881e3b4aff880f04b52a27b46b05c0dc2b4",
     "kit/tiktok_caption.txt": "8ba9889fadfa501ae992f517a51ccafa47d3153e795c2ddd35c69ab295130372",
     "kit/youtube_description.txt": "63ae6d888af8c1e47e4d881b7f1ad62efc35a989f07c63d6dd5fddaa6f6e6b0c",
     "kit/youtube_title.txt": "76e0f83e12829cf3b730a9e30e1efe4619e863cc135841ccf4498d0f01eb4503",
-    "reel.mp4": "1d27c2c35c57d7766f21105a4bd03971b429ec1bc6ccc922728b3f15560b002c"
+    "reel.mp4": "96b7373db1271b1803d3a22cb0bc733b67c74c9c316201aba831b5f39cfc02d8"
   }
 }

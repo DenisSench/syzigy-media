@@ -1,7 +1,7 @@
 {
   "post": "new-city/2026-12-10-text-ny-recipe-serves-four",
   "format": "native-reel",
-  "version": "v2",
+  "version": "v3",
   "review_status": "review",
   "slot": "1",
   "slot_time": "12:00",
@@ -16,15 +16,15 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-04T19:12:21-05:00",
+  "built": "2026-12-04T19:35:53-05:00",
   "files": {
-    "kit/README.md": "5e8aeeb1001f2865d0489eec506d9108090d863064948c5f2744243552ac958c",
-    "kit/index.html": "cccc7a05a9b72dcca63d24b3281bb169c192258a1711557b9ae802a4b725056c",
+    "kit/README.md": "c2d83dbe1a995f2707b153069578c01c07caed53ca11655d43d5d2fdc1968b7e",
+    "kit/index.html": "40dcc2021765f822010653f4c4028d2cc8fb9aaa894728637c424b543748abf6",
     "kit/instagram_caption.txt": "b7cf4898301786bd019b18ebb3ad2a13118ada801cd2b2fbb5b46af6f789bb23",
     "kit/snapchat_caption.txt": "13ce49b99fb83f9c3b278aa0acfde8d670c00adf6c1d51c85366749da2106011",
     "kit/tiktok_caption.txt": "d64e2016d0b97beb9ba84a98813b1e4517ca068c3ebfa7108e6bde1d8d420342",
     "kit/youtube_description.txt": "5e5ea87d5d0ea4646b40d6cf0e793ddb4efa59cd38a074ff0d7feb71349cc673",
     "kit/youtube_title.txt": "f10e1efae14de4866ad835ad83c92491b849edaadb268cf0ad329a2cf219472f",
-    "reel.mp4": "91276f51a3b03122a07e005ee691be0a47216687b66c38226ae2184b9b12e6cb"
+    "reel.mp4": "0898a9899f8aa7c7a03cfae0fc145a8cb89f4989a5bb984a596be276c29a1829"
   }
 }

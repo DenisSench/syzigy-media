@@ -1,8 +1,8 @@
 # Kit: 2026-12-11-text-ny-margin-notes
 
-Approval: Download reel.mp4 (9:16, 14.4 MB)
+Approval: Download reel.mp4 (9:16, 13.1 MB)
 Slot: Fri Dec 11, 12:00 PM ET
-Source: posts/book-clubs/2026-12-11-text-ny-margin-notes/v5
+Source: posts/book-clubs/2026-12-11-text-ny-margin-notes/v6
 Placeholders: none
 
 ## TikTok caption

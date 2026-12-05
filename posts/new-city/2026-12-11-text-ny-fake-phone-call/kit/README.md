@@ -1,8 +1,8 @@
 # Kit: 2026-12-11-text-ny-fake-phone-call
 
-Approval: Download reel.mp4 (9:16, 16.1 MB)
+Approval: Download reel.mp4 (9:16, 15.6 MB)
 Slot: Fri Dec 11, 7:00 PM ET
-Source: posts/new-city/2026-12-11-text-ny-fake-phone-call/v2
+Source: posts/new-city/2026-12-11-text-ny-fake-phone-call/v3
 Placeholders: none
 
 ## TikTok caption

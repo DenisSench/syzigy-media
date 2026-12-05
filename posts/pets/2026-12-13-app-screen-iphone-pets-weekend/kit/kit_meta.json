@@ -1,7 +1,7 @@
 {
   "post": "pets/2026-12-13-app-screen-iphone-pets-weekend",
   "format": "native-reel",
-  "version": "v2",
+  "version": "v3",
   "review_status": "review",
   "slot": "1",
   "slot_time": "12:00",
@@ -16,15 +16,15 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-04T20:44:06-05:00",
+  "built": "2026-12-04T23:40:55-05:00",
   "files": {
-    "kit/README.md": "bc4a22499f7623538722a6c5cfae1bc7f835c1cb0940a53b3b151f9cd710255f",
-    "kit/index.html": "857574930c459abf11686ff201e865f1d0e4906c934a57543721d14ea74c5e53",
-    "kit/instagram_caption.txt": "d77a09cf768844d240aa0829f5308a08d7d8d22397407ddcd25b1d0316e06ed7",
-    "kit/snapchat_caption.txt": "dccac131da68df84f7d0fbc1e78312de6a51916e48fa1c5e6b733f835fa18d82",
-    "kit/tiktok_caption.txt": "edf403d0902d667a79b852d080ea140c528ddd840b44898730e10122eb2c35c8",
-    "kit/youtube_description.txt": "bb2625f391b1a12479c2a9e617eb32d95eab41fbe5cc1587bf98bca09518ce5a",
+    "kit/README.md": "2d94cadef3bb23480b4c5f0c790a8a789dd0e8e26ba2e434174393acdb6235ea",
+    "kit/index.html": "260d25e495855cd96a5bda65ff409d25189b52d580786c234179ca9c5c2efedd",
+    "kit/instagram_caption.txt": "07eacf7eb0388f2832d851ea5569584ffc695218906db49b9d0dad693b851a4b",
+    "kit/snapchat_caption.txt": "05f4e94abe5a77ca01e3fb308d4d6124956c1df3e6a5464ce344996f6f0c5c6f",
+    "kit/tiktok_caption.txt": "e0b021cac0852c45e6c5cbb4a3873391b89b8187b3ef8ad90206f2a9b019cdf8",
+    "kit/youtube_description.txt": "109e24246c3113e883dfd34103b8a895a4c3e8a143094ff29bb09eed3d9497a0",
     "kit/youtube_title.txt": "d56242c25aeb689c92b97611dd73e15dbda6190a92970991882cad7e3157d23f",
-    "reel.mp4": "5f12ade43996f739e2bedb5aebc139d825cc8f6d21b9db53c3c00dbe626f5c22"
+    "reel.mp4": "b43ea6488b207034fafcde2fb60c1cb8efb1bd714cbc555f17f1ba02ded43571"
   }
 }

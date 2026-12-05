@@ -1,8 +1,8 @@
 # Kit: 2026-12-05-text-message-new-city-chat
 
-Approval: Download reel.mp4 (9:16, 22.2 MB)
+Approval: Download reel.mp4 (9:16, 42.0 MB)
 Slot: Sat Dec 5, time TBD
-Source: posts/new-city/2026-12-05-text-message-new-city-chat/v8
+Source: posts/new-city/2026-12-05-text-message-new-city-chat/v9
 Placeholders: none
 
 ## TikTok caption

@@ -1,8 +1,8 @@
 # Kit: 2026-12-01-wyr-new-city-text-first
 
-Approval: Download reel.mp4 (9:16, 17.3 MB)
+Approval: Download reel.mp4 (9:16, 14.0 MB)
 Slot: Tue Dec 1, time TBD
-Source: posts/new-city/2026-12-01-wyr-new-city-text-first/v7
+Source: posts/new-city/2026-12-01-wyr-new-city-text-first/v8
 Placeholders: none
 
 ## TikTok caption

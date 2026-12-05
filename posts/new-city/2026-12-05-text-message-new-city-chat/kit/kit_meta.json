@@ -1,7 +1,7 @@
 {
   "post": "new-city/2026-12-05-text-message-new-city-chat",
   "format": "native-reel",
-  "version": "v8",
+  "version": "v9",
   "review_status": "review",
   "slot": "",
   "slot_time": "",
@@ -16,16 +16,16 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-04T21:28:15-05:00",
+  "built": "2026-12-04T22:11:02-05:00",
   "files": {
     "cover.jpg": "065aa2c3e54fffdde36171de2e9f39e905513002592666d11ec45e6e1d13e7c7",
-    "kit/README.md": "915c3058169879777f30ad4da15257468895a9810f8f2e9a04d32cd71322e45d",
-    "kit/index.html": "3e49c66a4d17a13bdfce93d34edc57cd64dc6254ade83437ba75958660fc893e",
+    "kit/README.md": "e5cfa9a4229dbf2379bfe51de2fc32500555f4c7e1c810bf3e2851c07e9d8c5c",
+    "kit/index.html": "66354959286bb6c79379086d88b21d02bfcd2d66fa89961e885f1f2a52beec44",
     "kit/instagram_caption.txt": "6258d972f5fdfb843d83fa7782bb9fbe7aa5ab6a8757a0a556e77057377de91b",
     "kit/snapchat_caption.txt": "ba7378a8d9430820eb501db1903045f8d249779d856da16bc7cfd0cdcbc8975d",
     "kit/tiktok_caption.txt": "d44e66e8cddf0b93d6c148e2c16810789cf25c45655d3e8e8375d119b12b479d",
     "kit/youtube_description.txt": "71f879e39a81502632bd0702749add4d59f91cea74286d1bf773ec3aa1b57269",
     "kit/youtube_title.txt": "02c01f737014a70d629f970065b3a949b565d69d4c2fc241c0c01b3d66e06878",
-    "reel.mp4": "86d845ed2095fc6e59a906a3aa84e64f1a8c9de9785cdff9c77fb6d1481fee08"
+    "reel.mp4": "d5e8865736eeebcef408ecc693e0c0ea9422417c197a9d8411e53f527f8b7ddb"
   }
 }

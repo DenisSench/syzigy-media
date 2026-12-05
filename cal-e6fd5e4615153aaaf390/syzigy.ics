@@ -652,64 +652,6 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:approve-text-ny-coffee-shops-latte@syzigy-media.vijostudio.com
-DTSTAMP:20261204T040109Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261203T090000
-DTEND;TZID=America/New_York:20261203T091500
-SUMMARY:Approve: I know every coffee shop on my street.
-DESCRIPTION:text-ny-coffee-shops-latte is 'Approve' and is due 2026-12-04 1
- 2:00 ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\, 
- Instagram and Snapchat. Approve or skip it in the Commander chat (or the d
- ashboard Approve button).\nKit: https://syzigy-media.vijostudio.com/posts/
- new-city/2026-12-04-text-ny-coffee-shops-latte/kit/\nDashboard: https://sy
- zigy-media.vijostudio.com/cal-tn3d5sy2/#overview
-URL:https://syzigy-media.vijostudio.com/posts/new-city/2026-12-04-text-ny-c
- offee-shops-latte/kit/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Approve: I know every coffee shop on my street. in 30 min
-TRIGGER:-PT30M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Approve: I know every coffee shop on my street. in 5 min
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:approve-text-ny-gaming-night-other-cities@syzigy-media.vijostudio.com
-DTSTAMP:20261204T040109Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261203T090000
-DTEND;TZID=America/New_York:20261203T091500
-SUMMARY:Approve: Everyone I play with lives somewhere else\, and that's ok.
-DESCRIPTION:text-ny-gaming-night-other-cities is 'Approve' and is due 2026-
- 12-04 19:00 ET on TikTok\, Instagram and Snapchat.\nOne approval covers Ti
- kTok\, Instagram and Snapchat. Approve or skip it in the Commander chat (o
- r the dashboard Approve button).\nKit: https://syzigy-media.vijostudio.com
- /posts/gaming-squads/2026-12-04-text-ny-gaming-night-other-cities/kit/\nDa
- shboard: https://syzigy-media.vijostudio.com/cal-tn3d5sy2/#overview
-URL:https://syzigy-media.vijostudio.com/posts/gaming-squads/2026-12-04-text
- -ny-gaming-night-other-cities/kit/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Approve: Everyone I play with lives somewhere else\, and that's
-  ok. in 30 min
-TRIGGER:-PT30M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Approve: Everyone I play with lives somewhere else\, and that's
-  ok. in 5 min
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:tts-new-city-same-tuesday@syzigy-media.vijostudio.com
 DTSTAMP:20261202T165305Z
 SEQUENCE:6
@@ -1707,6 +1649,62 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[Needs you] I stopped bringing up my favorite game around cowor
  kers. [TT/IG/SC/YT] in 5 min
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:approve-text-book-club-four-roles@syzigy-media.vijostudio.com
+DTSTAMP:20261205T050141Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261211T090000
+DTEND;TZID=America/New_York:20261211T091500
+SUMMARY:Approve: The four people in every book club.
+DESCRIPTION:text-book-club-four-roles is 'Approve' and is due 2026-12-12 19
+ :00 ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\, I
+ nstagram and Snapchat. Approve or skip it in the Commander chat (or the da
+ shboard Approve button).\nKit: https://syzigy-media.vijostudio.com/posts/b
+ ook-clubs/2026-12-12-text-book-club-four-roles/kit/\nDashboard: https://sy
+ zigy-media.vijostudio.com/cal-tn3d5sy2/#overview
+URL:https://syzigy-media.vijostudio.com/posts/book-clubs/2026-12-12-text-bo
+ ok-club-four-roles/kit/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Approve: The four people in every book club. in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Approve: The four people in every book club. in 5 min
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:approve-text-city-table-for-one@syzigy-media.vijostudio.com
+DTSTAMP:20261205T050141Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261211T090000
+DTEND;TZID=America/New_York:20261211T091500
+SUMMARY:Approve: I had a standing Friday table for one.
+DESCRIPTION:text-city-table-for-one is 'Approve' and is due 2026-12-12 12:0
+ 0 ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\, Ins
+ tagram and Snapchat. Approve or skip it in the Commander chat (or the dash
+ board Approve button).\nKit: https://syzigy-media.vijostudio.com/posts/new
+ -city/2026-12-12-text-city-table-for-one/kit/\nDashboard: https://syzigy-m
+ edia.vijostudio.com/cal-tn3d5sy2/#overview
+URL:https://syzigy-media.vijostudio.com/posts/new-city/2026-12-12-text-city
+ -table-for-one/kit/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Approve: I had a standing Friday table for one. in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Approve: I had a standing Friday table for one. in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT

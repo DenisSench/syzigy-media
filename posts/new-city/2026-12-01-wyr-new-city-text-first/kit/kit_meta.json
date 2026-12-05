@@ -1,7 +1,7 @@
 {
   "post": "new-city/2026-12-01-wyr-new-city-text-first",
   "format": "native-reel",
-  "version": "v6",
+  "version": "v7",
   "review_status": "review",
   "slot": "",
   "slot_time": "",
@@ -16,15 +16,15 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-04T20:44:05-05:00",
+  "built": "2026-12-04T21:31:19-05:00",
   "files": {
-    "kit/README.md": "41952aea4be3d71d14f43792cfaa3ac8b2ece5fb9e22d701bf02a997d110179f",
-    "kit/index.html": "8ef117e505ccfd852f6d718999ed7330d3a5b5f2548767bdacd1bfebdc865ee2",
-    "kit/instagram_caption.txt": "2d8b7006db512f3ddb4c0e1016ff217d2851a362031e769f3073ce45daaec62b",
-    "kit/snapchat_caption.txt": "ea0b7dc4191f527c15eb92c6ae88d73b15301dda43084ac09475eb129b10ddf3",
-    "kit/tiktok_caption.txt": "8d931ed705c7d784b58635b0bed4ac90d6d7d73d9c2efc6551b6dae4c1021c3d",
-    "kit/youtube_description.txt": "81497adb7835a27fd7804e48eee478ee2f817b02a74be5ffde7904f23f2d5c2e",
-    "kit/youtube_title.txt": "d4c0000f93f47a0ba876bd7549993b9a2caf380bec6f46ce90ae32bccd9b7146",
-    "reel.mp4": "42513bc8b42a0c52b992931ba56f49f987ec51c159c554a2699f2cc93fba5a05"
+    "kit/README.md": "4c16da372400dd3cfa4f7bb22faa66ee3fbb54f2c68f7ff86ed050b38a1e0d80",
+    "kit/index.html": "863680c66b08882e647d10b17238f4fe75c4a62bb9a313303d10844a8ce9c27d",
+    "kit/instagram_caption.txt": "56827366665c22910909e6e75b3c76d5619b3c7e124a486b80ec195569aa2567",
+    "kit/snapchat_caption.txt": "8eca9857ff224d3d517f7b05750c9489e3774c7295f3444a645854908917b802",
+    "kit/tiktok_caption.txt": "baca7947cd83e1be51ebf7e6a1f9e6c5cc943b9bf8842f42ffce129d19ba124c",
+    "kit/youtube_description.txt": "e83a27fbe269ece3c67810992d1701ed670ee45ac31e03a247e9c949b8bdb710",
+    "kit/youtube_title.txt": "6bbe19fc1c440b2e22e9700de0ff8e6428bca3b0051cc439bc188426aa892d29",
+    "reel.mp4": "c9e66be09c18ac3c51eae0a1f8a6ce56a4a65779324039438ef8642460c5cea1"
   }
 }

@@ -1,15 +1,15 @@
 # Kit: 2026-12-01-wyr-new-city-text-first
 
-Approval: Download reel.mp4 (9:16, 12.6 MB)
+Approval: Download reel.mp4 (9:16, 17.3 MB)
 Slot: Tue Dec 1, time TBD
-Source: posts/new-city/2026-12-01-wyr-new-city-text-first/v6
+Source: posts/new-city/2026-12-01-wyr-new-city-text-first/v7
 Placeholders: none
 
 ## TikTok caption
 
 ```
-Would you rather: text first in a new-city group chat
-Find your people in a new city on Syzigy. Link in bio.
+Would you rather: go first and meet new people
+Syzigy. Link in bio.
 
 #newcity #moving #makingfriends #adultfriendship #syzigy
 ```
@@ -17,8 +17,8 @@ Find your people in a new city on Syzigy. Link in bio.
 ## Instagram caption
 
 ```
-Would you rather: text first in a new-city group chat
-Find your people in a new city on Syzigy. Link in bio.
+Would you rather: go first and meet new people
+Syzigy. Link in bio.
 
 #newcity #moving #makingfriends #syzigy
 ```
@@ -26,7 +26,7 @@ Find your people in a new city on Syzigy. Link in bio.
 ## Snapchat caption (post.md)
 
 ```
-Would you rather: text first in a new-city group chat. Find your people in a new city on Syzigy - link in bio. #newcity #makingfriends #syzigy
+Would you rather: go first and meet new people. Syzigy. Link in bio. #newcity #makingfriends #syzigy
 ```
 
 ## YouTube Shorts (from post.md)
@@ -34,12 +34,12 @@ Would you rather: text first in a new-city group chat. Find your people in a new
 **Title**
 
 ```
-Would you rather: text first in a new-city group chat #Shorts
+Would you rather: go first and meet new people #Shorts
 ```
 
 **Description**
 
 ```
-Would you rather: text first in a new-city group chat
-Find your people in a new city on Syzigy. Link in channel.
+Would you rather: go first and meet new people
+Syzigy. Link in channel.
 ```

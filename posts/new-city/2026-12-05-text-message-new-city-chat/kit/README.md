@@ -1,15 +1,15 @@
 # Kit: 2026-12-05-text-message-new-city-chat
 
-Approval: Download reel.mp4 (9:16, 22.0 MB)
+Approval: Download reel.mp4 (9:16, 22.2 MB)
 Slot: Sat Dec 5, time TBD
-Source: posts/new-city/2026-12-05-text-message-new-city-chat/v7
+Source: posts/new-city/2026-12-05-text-message-new-city-chat/v8
 Placeholders: none
 
 ## TikTok caption
 
 ```
 I sent my first want to hang text after the move.
-Find your people in a new city on Syzigy. Link in bio.
+Syzigy. Link in bio.
 
 #newcity #moving #makingfriends #adultfriendship #syzigy
 ```
@@ -18,7 +18,7 @@ Find your people in a new city on Syzigy. Link in bio.
 
 ```
 I sent my first want to hang text after the move.
-Find your people in a new city on Syzigy. Link in bio.
+Syzigy. Link in bio.
 
 #newcity #moving #makingfriends #syzigy
 ```
@@ -26,7 +26,7 @@ Find your people in a new city on Syzigy. Link in bio.
 ## Snapchat caption (post.md)
 
 ```
-I sent my first want to hang text after the move. Find your people in a new city on Syzigy - link in bio. #newcity #makingfriends #syzigy
+I sent my first want to hang text after the move. Syzigy. Link in bio. #newcity #makingfriends #syzigy
 ```
 
 ## YouTube Shorts (from post.md)
@@ -41,5 +41,5 @@ I sent my first want to hang text after the move #Shorts
 
 ```
 I sent my first want to hang text after the move.
-Find your people in a new city on Syzigy. Link in channel.
+Syzigy. Link in channel.
 ```

@@ -1,8 +1,8 @@
 # Kit: 2026-12-09-text-ny-told-mom-plans
 
-Approval: Download reel.mp4 (9:16, 24.6 MB)
+Approval: Download reel.mp4 (9:16, 33.4 MB)
 Slot: Wed Dec 9, 7:00 PM ET
-Source: posts/new-city/2026-12-09-text-ny-told-mom-plans/v1
+Source: posts/new-city/2026-12-09-text-ny-told-mom-plans/v2
 Placeholders: none
 
 ## TikTok caption

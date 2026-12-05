@@ -1,7 +1,7 @@
 {
   "post": "new-city/2026-12-09-text-ny-told-mom-plans",
   "format": "native-reel",
-  "version": "v1",
+  "version": "v2",
   "review_status": "review",
   "slot": "2",
   "slot_time": "19:00",
@@ -16,15 +16,15 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-04T18:09:58-05:00",
+  "built": "2026-12-04T19:46:43-05:00",
   "files": {
-    "kit/README.md": "8341f19fd766225b69c6c7df45641e974e3bac1b25fca83fe09d26cdd9859866",
-    "kit/index.html": "dc88d8a60af1b5c6fac6f94438861ce205b376dff60c5f7d722f6bc80b52f01d",
+    "kit/README.md": "d02ac5daf4bfb5e98f225a03d300c24fdecaf990005f8cbc7308d017861906ca",
+    "kit/index.html": "a5cf82e067b24b531c7ef8f16118cd21e2556f716a6e0f91be0f420e9971c903",
     "kit/instagram_caption.txt": "52747a7d1ac0da4b0034725fd51ca84e009bb8068b3358542f51a51150a0d133",
     "kit/snapchat_caption.txt": "bf6fc92ed4d3a63ae346ea79de5708874fed353fdea7827328bd587293715f60",
     "kit/tiktok_caption.txt": "52747a7d1ac0da4b0034725fd51ca84e009bb8068b3358542f51a51150a0d133",
     "kit/youtube_description.txt": "98440a4382eb98f68519ef88ef03f68a10564dbd88e1799ad3833d0ba2136113",
     "kit/youtube_title.txt": "2fa3342250c1555261536d1d3f75db2b9e887cd962be295a1278cfe73614bbce",
-    "reel.mp4": "aed43d54e866386ce25fed2b4486e37242d63681ac0f529be674400d1f304668"
+    "reel.mp4": "2aed90be6f512b62d4ce6ac154876d424d9ca43b02e8b2dfaf06caf3550c059a"
   }
 }

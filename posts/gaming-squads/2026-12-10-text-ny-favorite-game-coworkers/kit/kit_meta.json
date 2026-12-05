@@ -1,7 +1,7 @@
 {
   "post": "gaming-squads/2026-12-10-text-ny-favorite-game-coworkers",
   "format": "native-reel",
-  "version": "v1",
+  "version": "v2",
   "review_status": "review",
   "slot": "2",
   "slot_time": "19:00",
@@ -16,15 +16,15 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-04T18:19:17-05:00",
+  "built": "2026-12-04T19:56:31-05:00",
   "files": {
-    "kit/README.md": "2a765ae1f91749c253486618d50d9f803a458237a39e7fba94db2380822d4a0a",
-    "kit/index.html": "a1ac808c66c49dc3820cdf944543ff325632d1b498048bbb6973ea8b522fac00",
+    "kit/README.md": "78f9a202bd529cdc6b498449a0e02fc19abd066d6f854a3bf809d7e179611eb2",
+    "kit/index.html": "4404b2bd21e83b549bd50a5ef4a36e961cd771f4dd9a7d5b35f6d4a00af32b73",
     "kit/instagram_caption.txt": "042cf3c0f4e75fa615942254c0e924367120b86f747b1e5182dc040e65aac6ce",
     "kit/snapchat_caption.txt": "b8d7deeee5bafec5bb5a1b6a9d3f7a555e275b76ef02fa31f64cfcb55c5dfaaa",
     "kit/tiktok_caption.txt": "042cf3c0f4e75fa615942254c0e924367120b86f747b1e5182dc040e65aac6ce",
     "kit/youtube_description.txt": "a837d7af8f2dce99def5366dce87c7acb883fbdfd9dad81ddc0e47a8e93e9728",
     "kit/youtube_title.txt": "276e59718eb9ce16f20ad653ec5057ef176fd3b7fd553a5407a943fb9550d4ce",
-    "reel.mp4": "c23612000f1f22f09dd5451cc6334ca63b582e1922a9453e94c3317542bf1c04"
+    "reel.mp4": "383caa8ae1ab117a72d7064e232f89a1327e23e1dfaa9ae71e14f7430b9556aa"
   }
 }

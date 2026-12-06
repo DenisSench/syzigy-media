@@ -692,66 +692,6 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:approve-text-ny-dog-walk-before-noon@syzigy-media.vijostudio.com
-DTSTAMP:20261204T040109Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261204T090000
-DTEND;TZID=America/New_York:20261204T091500
-SUMMARY:Approve: The only thing I say out loud before noon is his name.
-DESCRIPTION:text-ny-dog-walk-before-noon is 'Approve' and is due 2026-12-05
-  12:00 ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\
- , Instagram and Snapchat. Approve or skip it in the Commander chat (or the
-  dashboard Approve button).\nKit: https://syzigy-media.vijostudio.com/post
- s/pets/2026-12-05-text-ny-dog-walk-before-noon/kit/\nDashboard: https://sy
- zigy-media.vijostudio.com/cal-tn3d5sy2/#overview
-URL:https://syzigy-media.vijostudio.com/posts/pets/2026-12-05-text-ny-dog-w
- alk-before-noon/kit/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Approve: The only thing I say out loud before noon is his name.
-  in 30 min
-TRIGGER:-PT30M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Approve: The only thing I say out loud before noon is his name.
-  in 5 min
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:approve-text-ny-laundromat-night@syzigy-media.vijostudio.com
-DTSTAMP:20261204T140010Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261204T090000
-DTEND;TZID=America/New_York:20261204T091500
-SUMMARY:Approve: My Saturday night plan was a laundromat and a podcast.
-DESCRIPTION:text-ny-laundromat-night is 'Approve' and is due 2026-12-05 19:
- 00 ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\, In
- stagram and Snapchat. Approve or skip it in the Commander chat (or the das
- hboard Approve button).\nKit: https://syzigy-media.vijostudio.com/posts/ne
- w-city/2026-12-05-text-ny-laundromat-night/kit/\nDashboard: https://syzigy
- -media.vijostudio.com/cal-tn3d5sy2/#overview
-URL:https://syzigy-media.vijostudio.com/posts/new-city/2026-12-05-text-ny-l
- aundromat-night/kit/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Approve: My Saturday night plan was a laundromat and a podcast.
-  in 30 min
-TRIGGER:-PT30M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Approve: My Saturday night plan was a laundromat and a podcast.
-  in 5 min
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:text-ny-coffee-shops-latte@syzigy-media.vijostudio.com
 DTSTAMP:20261204T040109Z
 SEQUENCE:0
@@ -1783,6 +1723,66 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[Needs you] I keep a fake phone call ready for crowded sidewalk
  s. [TT/IG/SC/YT] in 5 min
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:approve-app-screen-iphone-neighbors@syzigy-media.vijostudio.com
+DTSTAMP:20261206T051922Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261212T090000
+DTEND;TZID=America/New_York:20261212T091500
+SUMMARY:Approve: I knew four restaurant names and zero neighbors.
+DESCRIPTION:app-screen-iphone-neighbors is 'Approve' and is due 2026-12-13 
+ 19:00 ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\,
+  Instagram and Snapchat. Approve or skip it in the Commander chat (or the 
+ dashboard Approve button).\nKit: https://syzigy-media.vijostudio.com/posts
+ /new-city/2026-12-13-app-screen-iphone-neighbors/kit/\nDashboard: https://
+ syzigy-media.vijostudio.com/cal-tn3d5sy2/#overview
+URL:https://syzigy-media.vijostudio.com/posts/new-city/2026-12-13-app-scree
+ n-iphone-neighbors/kit/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Approve: I knew four restaurant names and zero neighbors. in 30
+  min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Approve: I knew four restaurant names and zero neighbors. in 5 
+ min
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:approve-app-screen-iphone-pets-weekend@syzigy-media.vijostudio.com
+DTSTAMP:20261206T051922Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261212T090000
+DTEND;TZID=America/New_York:20261212T091500
+SUMMARY:Approve: Weekend plans: me\, the dog\, and a quiet apartment.
+DESCRIPTION:app-screen-iphone-pets-weekend is 'Approve' and is due 2026-12-
+ 13 12:00 ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTo
+ k\, Instagram and Snapchat. Approve or skip it in the Commander chat (or t
+ he dashboard Approve button).\nKit: https://syzigy-media.vijostudio.com/po
+ sts/pets/2026-12-13-app-screen-iphone-pets-weekend/kit/\nDashboard: https:
+ //syzigy-media.vijostudio.com/cal-tn3d5sy2/#overview
+URL:https://syzigy-media.vijostudio.com/posts/pets/2026-12-13-app-screen-ip
+ hone-pets-weekend/kit/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Approve: Weekend plans: me\, the dog\, and a quiet apartment. i
+ n 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Approve: Weekend plans: me\, the dog\, and a quiet apartment. i
+ n 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT

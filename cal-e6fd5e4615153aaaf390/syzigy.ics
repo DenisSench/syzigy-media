@@ -769,67 +769,6 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:approve-text-ny-new-apartment-kettle@syzigy-media.vijostudio.com
-DTSTAMP:20261204T053513Z
-SEQUENCE:1
-DTSTART;TZID=America/New_York:20261205T090000
-DTEND;TZID=America/New_York:20261205T091500
-SUMMARY:Approve: My first night in the new apartment\, I unpacked the plant
- s first.
-DESCRIPTION:text-ny-new-apartment-kettle is 'Approve' and is due 2026-12-06
-  19:00 ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\
- , Instagram and Snapchat. Approve or skip it in the Commander chat (or the
-  dashboard Approve button).\nKit: https://syzigy-media.vijostudio.com/post
- s/new-city/2026-12-06-text-ny-new-apartment-kettle/kit/\nDashboard: https:
- //syzigy-media.vijostudio.com/cal-tn3d5sy2/#overview
-URL:https://syzigy-media.vijostudio.com/posts/new-city/2026-12-06-text-ny-n
- ew-apartment-kettle/kit/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Approve: My first night in the new apartment\, I unpacked the p
- lants first. in 30 min
-TRIGGER:-PT30M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Approve: My first night in the new apartment\, I unpacked the p
- lants first. in 5 min
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:approve-text-ny-train-book-ending@syzigy-media.vijostudio.com
-DTSTAMP:20261204T040109Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261205T090000
-DTEND;TZID=America/New_York:20261205T091500
-SUMMARY:Approve: I cried at a book ending on the train and nobody noticed.
-DESCRIPTION:text-ny-train-book-ending is 'Approve' and is due 2026-12-06 12
- :00 ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\, I
- nstagram and Snapchat. Approve or skip it in the Commander chat (or the da
- shboard Approve button).\nKit: https://syzigy-media.vijostudio.com/posts/b
- ook-clubs/2026-12-06-text-ny-train-book-ending/kit/\nDashboard: https://sy
- zigy-media.vijostudio.com/cal-tn3d5sy2/#overview
-URL:https://syzigy-media.vijostudio.com/posts/book-clubs/2026-12-06-text-ny
- -train-book-ending/kit/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Approve: I cried at a book ending on the train and nobody notic
- ed. in 30 min
-TRIGGER:-PT30M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Approve: I cried at a book ending on the train and nobody notic
- ed. in 5 min
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:text-ny-dog-walk-before-noon@syzigy-media.vijostudio.com
 DTSTAMP:20261204T040109Z
 SEQUENCE:0

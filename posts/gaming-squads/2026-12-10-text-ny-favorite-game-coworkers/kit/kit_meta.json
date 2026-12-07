@@ -2,7 +2,7 @@
   "post": "gaming-squads/2026-12-10-text-ny-favorite-game-coworkers",
   "format": "native-reel",
   "version": "v4",
-  "review_status": "review",
+  "review_status": "ready",
   "slot": "2",
   "slot_time": "19:00",
   "ai_imagery": true,
@@ -16,10 +16,10 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-07T09:07:33-05:00",
+  "built": "2026-12-07T09:17:07-05:00",
   "files": {
     "kit/README.md": "b7fd1cd436ccbfa61d114a7be4bb3c9fc77d42d590f5a0fd3ef53bc27f413d05",
-    "kit/index.html": "13c664ca02a12dcb42247eaafbb446637c4dba4127f246b1c6c5c45101827b29",
+    "kit/index.html": "548d7019ffa32ed76dbfd75cec84f6214c7a8dd50caee2bd112f424e1f614c56",
     "kit/instagram_caption.txt": "71ba9df5a69988a5e26c707e92e0866773adf61dc204e041b704f3fbc13107c0",
     "kit/snapchat_caption.txt": "eb2cdbc1888180bdc6b9c5c783d5ff0e2bc029626b268ac202d317348f468f3c",
     "kit/tiktok_caption.txt": "71ba9df5a69988a5e26c707e92e0866773adf61dc204e041b704f3fbc13107c0",

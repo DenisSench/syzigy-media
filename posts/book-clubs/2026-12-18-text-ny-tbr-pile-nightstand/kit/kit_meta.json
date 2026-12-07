@@ -1,0 +1,30 @@
+{
+  "post": "book-clubs/2026-12-18-text-ny-tbr-pile-nightstand",
+  "format": "native-reel",
+  "version": "v1",
+  "review_status": "review",
+  "slot": "2",
+  "slot_time": "19:00",
+  "ai_imagery": true,
+  "snapchat": {
+    "caption_source": "post.md",
+    "reel_seconds": 29.5,
+    "over_60s": false
+  },
+  "youtube": {
+    "copy_source": "post.md",
+    "pending": false
+  },
+  "placeholders": [],
+  "built": "2026-12-07T10:50:09-05:00",
+  "files": {
+    "kit/README.md": "ab480ef214ad1432193c1ed89dfde1ad69a39e5dbc03290d231b6435c39dfa07",
+    "kit/index.html": "caf2865357df18b0974f7d514abfc914d9b2b88c80a2dbec4d0bb1bee284fb63",
+    "kit/instagram_caption.txt": "fa0e610cfe67a1498f213e4a40dbf97835d42cbecfb2cdf5e25fa5c5481eaedb",
+    "kit/snapchat_caption.txt": "ecea10dab41d0d36449ef694aa13cff588cdae239be3a081d94d7c9b99a263a7",
+    "kit/tiktok_caption.txt": "f97f8a93ba411798ad323683f51238f854bd54c7d8dbb3ff6781ec4bb67e1245",
+    "kit/youtube_description.txt": "1c3f5ba654c87bb3585830ae689911f41fc8cbe684e056db0c91bc1f2e255e78",
+    "kit/youtube_title.txt": "6d92a88fbc64de3abad60f41ee6eff37778399462b20c4f8c0430f3f4d0ee41a",
+    "reel.mp4": "99da51c7a48daddf0fe4f023cff92594edaa872d3a154a482a0f87ca03d8a5e2"
+  }
+}

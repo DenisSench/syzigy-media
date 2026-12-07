@@ -1,0 +1,30 @@
+{
+  "post": "new-city/2026-12-13-mf-v1-friends-without-leaving-my-block",
+  "format": "native-reel",
+  "version": "v1",
+  "review_status": "review",
+  "slot": "2",
+  "slot_time": "19:00",
+  "ai_imagery": true,
+  "snapchat": {
+    "caption_source": "post.md",
+    "reel_seconds": 29.5,
+    "over_60s": false
+  },
+  "youtube": {
+    "copy_source": "post.md",
+    "pending": false
+  },
+  "placeholders": [],
+  "built": "2026-12-07T09:26:56-05:00",
+  "files": {
+    "kit/README.md": "60a74c49590e9662ddef0ddcb863e3bf95d8f5f6a6ef0efafd71c482e2113b65",
+    "kit/index.html": "f8d4e91d3910fa3a1ff20c0121b7dd8d8dd390c234dae24ce019cf5327b2fa68",
+    "kit/instagram_caption.txt": "bc83cb2f1ca2d96e0bc02673330b82d050ef99a0d622c06dda0748243749ebbc",
+    "kit/snapchat_caption.txt": "ae8353ff269f23e4b4c5b55b6af36a9ae4115389f6a0d1066aa14307f14137ae",
+    "kit/tiktok_caption.txt": "38925b25b693bb3eadc1f72a7a48a4e2927b04f93b4e865ab9c9f51e334a17ea",
+    "kit/youtube_description.txt": "e39941e5a140f301561e2524f03076184f2f9d6579f8a74242226fc22fb9885b",
+    "kit/youtube_title.txt": "345ca779ee2eaa12dab18321735932d2641c6395830cba9472b42671c94fb981",
+    "reel.mp4": "ac54ad5d5d4e613ec440476fa47afc9a8f23f30e3882cdb6c44577a1b96da5eb"
+  }
+}

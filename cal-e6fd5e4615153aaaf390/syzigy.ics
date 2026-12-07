@@ -1346,11 +1346,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:approve-mf-v1-friends-without-leaving-my-block@syzigy-media.vijostudio.
  com
-DTSTAMP:20261207T134817Z
-SEQUENCE:0
+DTSTAMP:20261207T142655Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20261212T090000
 DTEND;TZID=America/New_York:20261212T091500
-SUMMARY:Approve: I made two friends this month without leaving my block.
+SUMMARY:Approve: I made two friends my first week without leaving my block.
 DESCRIPTION:mf-v1-friends-without-leaving-my-block is 'Approve' and is due 
  2026-12-13 19:00 ET on TikTok\, Instagram and Snapchat.\nOne approval cove
  rs TikTok\, Instagram and Snapchat. Approve or skip it in the Commander ch
@@ -1363,14 +1363,14 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Approve: I made two friends this month without leaving my block
- . in 30 min
+DESCRIPTION:Approve: I made two friends my first week without leaving my bl
+ ock. in 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Approve: I made two friends this month without leaving my block
- . in 5 min
+DESCRIPTION:Approve: I made two friends my first week without leaving my bl
+ ock. in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
@@ -1552,12 +1552,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mf-v1-friends-without-leaving-my-block@syzigy-media.vijostudio.com
-DTSTAMP:20261207T134817Z
-SEQUENCE:0
+DTSTAMP:20261207T142655Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20261213T190000
 DTEND;TZID=America/New_York:20261213T191500
-SUMMARY:[Needs you] I made two friends this month without leaving my block.
-  [TT/IG/SC/YT]
+SUMMARY:[Needs you] I made two friends my first week without leaving my blo
+ ck. [TT/IG/SC/YT]
 DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
  TikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then pub
  lish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat: h
@@ -1578,14 +1578,14 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] I made two friends this month without leaving my bl
- ock. [TT/IG/SC/YT] in 30 min
+DESCRIPTION:[Needs you] I made two friends my first week without leaving my
+  block. [TT/IG/SC/YT] in 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] I made two friends this month without leaving my bl
- ock. [TT/IG/SC/YT] in 5 min
+DESCRIPTION:[Needs you] I made two friends my first week without leaving my
+  block. [TT/IG/SC/YT] in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT

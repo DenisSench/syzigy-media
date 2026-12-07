@@ -1,8 +1,8 @@
 # Kit: 2026-12-14-text-ny-boss-win-nobody-saw
 
-Approval: Download reel.mp4 (9:16, 19.2 MB)
+Approval: Download reel.mp4 (9:16, 13.3 MB)
 Slot: Thu Dec 17, 7:00 PM ET
-Source: posts/gaming-squads/2026-12-14-text-ny-boss-win-nobody-saw/v3
+Source: posts/gaming-squads/2026-12-14-text-ny-boss-win-nobody-saw/v4
 Placeholders: none
 
 ## TikTok caption

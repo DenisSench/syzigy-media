@@ -1,7 +1,7 @@
 {
   "post": "gaming-squads/2026-12-14-text-ny-boss-win-nobody-saw",
   "format": "native-reel",
-  "version": "v1",
+  "version": "v2",
   "review_status": "review",
   "slot": "2",
   "slot_time": "19:00",
@@ -16,15 +16,15 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-07T09:34:35-05:00",
+  "built": "2026-12-07T09:46:47-05:00",
   "files": {
-    "kit/README.md": "4266ba6bcaca6bcb17ff0eae612ca17be4f0da5c06626f0d79ea85bbba9f97b5",
-    "kit/index.html": "21d4e5d4146d5a4699a180359f373e31058f10adc9ec66b950ea24d96325ef69",
+    "kit/README.md": "274622d825bd4a2808592e1a023bfa4a5e41fc9930d6e27737e9af66c641bb54",
+    "kit/index.html": "ca22b489286bc83705a39fb9faf61d40adea0aacd99e2c302266ef6dc6ef2a3b",
     "kit/instagram_caption.txt": "caba2ffa16cc484e9b1be3e8fe43d262839afb3a426d765cb4cd40ea8b07f62b",
     "kit/snapchat_caption.txt": "94dd10f0935717b03eb2d4f2083f8794569ecf06148facc122084b6aa93be219",
     "kit/tiktok_caption.txt": "7a41cb183532ec4644cc0d593cd0d8f2ddf8d6d12bbcd1f0ee5f0c7d0be4ad4d",
     "kit/youtube_description.txt": "316d7086898bab518540fcc9a0738d3cdc6ef2f749a31025ee1e992b981cc98f",
     "kit/youtube_title.txt": "e613b3498a7a1553b061d49f58f85060cd97c5933a0f7ba5d451dc3782bfac2f",
-    "reel.mp4": "59d83b0b4c9d8d26025cd3275bbbac99fafe2e003b921c55f981550c5ea0992c"
+    "reel.mp4": "5b1aea201e067a6dcd4dfdd646c25b44a8eea3fb4022a4699942e57594c1393d"
   }
 }

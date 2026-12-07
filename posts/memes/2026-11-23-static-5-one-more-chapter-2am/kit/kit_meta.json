@@ -3,8 +3,8 @@
   "format": "native-reel",
   "version": "v1",
   "review_status": "review",
-  "slot": "2",
-  "slot_time": "19:00",
+  "slot": "",
+  "slot_time": "",
   "ai_imagery": true,
   "snapchat": {
     "caption_source": "post.md",
@@ -16,10 +16,10 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-03T16:20:32-05:00",
+  "built": "2026-12-07T11:53:56-05:00",
   "files": {
-    "kit/README.md": "f1c7952170ca7835a4eeb0d6c878cb2c33bb23c68a251d28475dc7521f620cdf",
-    "kit/index.html": "7b9cb6ecdcc322c9bb8829e7908f685a963adfd1db87938a19a339294b060aa7",
+    "kit/README.md": "52c484cfa1a642f26b59437c2809f8149537d10c4ea30534fe41855554a1e414",
+    "kit/index.html": "9623bb01e6bc6019f3197fd36b0b5948e74034b8692115da770489570daecb7e",
     "kit/instagram_caption.txt": "cba544ca6031e444e4502fb6e35066034966ce8d6231b5d3af4b81b7c786334e",
     "kit/snapchat_caption.txt": "4243d032a4c2bbf6f9f0899e2c729118b43f0dcb3f7a0861c1360da08dcdf556",
     "kit/tiktok_caption.txt": "5a44b20e824f1138c6285fb0e8da239529e60c5baa24b9a65c7f5fddadda06db",

@@ -1,6 +1,6 @@
 # Kit: 2026-12-02-tts-solo-queue-found-them
 
-Approval: Ready: cleared by Commander for this slot (one kit for TikTok, Instagram and Snapchat, same asset).
+Approval: Download reel.mp4 (9:16, 15.8 MB)
 Slot: Wed Dec 2, 12:00 PM ET
 Source: posts/gaming-squads/2026-12-02-tts-solo-queue-found-them/v1
 Placeholders: none

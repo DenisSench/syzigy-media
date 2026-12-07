@@ -1,7 +1,7 @@
 # Kit: 2026-12-13-app-screen-iphone-neighbors
 
 Approval: Download reel.mp4 (9:16, 9.3 MB)
-Slot: Sun Dec 13, 7:00 PM ET
+Slot: Sun Dec 13, time TBD
 Source: posts/new-city/2026-12-13-app-screen-iphone-neighbors/v3
 Placeholders: none
 

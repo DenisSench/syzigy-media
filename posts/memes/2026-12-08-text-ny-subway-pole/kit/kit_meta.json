@@ -2,7 +2,7 @@
   "post": "memes/2026-12-08-text-ny-subway-pole",
   "format": "native-reel",
   "version": "v4",
-  "review_status": "review",
+  "review_status": "ready",
   "slot": "2",
   "slot_time": "19:00",
   "ai_imagery": true,
@@ -16,10 +16,10 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-07T08:49:06-05:00",
+  "built": "2026-12-07T09:00:57-05:00",
   "files": {
     "kit/README.md": "9602a008436b8c98ab715b805c1e949863ba43ac6f08308e9f1717810aaaf0dd",
-    "kit/index.html": "c71affb8817b2de0cdb8677fd901a13f8fc048fa649b73156fddb7df9ec393f9",
+    "kit/index.html": "ad66e5846fe0e440bf05cb90c48fd30a245ce179c7599d807373960c061598fe",
     "kit/instagram_caption.txt": "41cc702050779edfce4552ee8c0cfa80016b0381a0b2a8f314d0a9fdc560fd47",
     "kit/snapchat_caption.txt": "f9f67a1145e715c0da821dff0422966009067b2a35415623435a1ee14d466012",
     "kit/tiktok_caption.txt": "41cc702050779edfce4552ee8c0cfa80016b0381a0b2a8f314d0a9fdc560fd47",

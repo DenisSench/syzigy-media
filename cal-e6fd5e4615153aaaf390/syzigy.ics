@@ -925,66 +925,6 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:approve-text-ny-cat-secret-name@syzigy-media.vijostudio.com
-DTSTAMP:20261204T140010Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261207T090000
-DTEND;TZID=America/New_York:20261207T091500
-SUMMARY:Approve: Only my cat and my online friends know her real name.
-DESCRIPTION:text-ny-cat-secret-name is 'Approve' and is due 2026-12-08 12:0
- 0 ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\, Ins
- tagram and Snapchat. Approve or skip it in the Commander chat (or the dash
- board Approve button).\nKit: https://syzigy-media.vijostudio.com/posts/pet
- s/2026-12-08-text-ny-cat-secret-name/kit/\nDashboard: https://syzigy-media
- .vijostudio.com/cal-tn3d5sy2/#overview
-URL:https://syzigy-media.vijostudio.com/posts/pets/2026-12-08-text-ny-cat-s
- ecret-name/kit/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Approve: Only my cat and my online friends know her real name. 
- in 30 min
-TRIGGER:-PT30M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Approve: Only my cat and my online friends know her real name. 
- in 5 min
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:approve-text-ny-subway-pole@syzigy-media.vijostudio.com
-DTSTAMP:20261205T010844Z
-SEQUENCE:1
-DTSTART;TZID=America/New_York:20261207T090000
-DTEND;TZID=America/New_York:20261207T091500
-SUMMARY:Approve: I have a favorite spot on the train and I defend it.
-DESCRIPTION:text-ny-subway-pole is 'Approve' and is due 2026-12-08 19:00 ET
-  on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\, Instagr
- am and Snapchat. Approve or skip it in the Commander chat (or the dashboar
- d Approve button).\nKit: https://syzigy-media.vijostudio.com/posts/memes/2
- 026-12-08-text-ny-subway-pole/kit/\nDashboard: https://syzigy-media.vijost
- udio.com/cal-tn3d5sy2/#overview
-URL:https://syzigy-media.vijostudio.com/posts/memes/2026-12-08-text-ny-subw
- ay-pole/kit/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Approve: I have a favorite spot on the train and I defend it. i
- n 30 min
-TRIGGER:-PT30M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Approve: I have a favorite spot on the train and I defend it. i
- n 5 min
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:text-ny-block-headphones@syzigy-media.vijostudio.com
 DTSTAMP:20261207T134050Z
 SEQUENCE:2
@@ -1064,79 +1004,109 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:text-ny-cat-secret-name@syzigy-media.vijostudio.com
-DTSTAMP:20261207T134858Z
-SEQUENCE:2
+DTSTAMP:20261207T140056Z
+SEQUENCE:3
 DTSTART;TZID=America/New_York:20261208T120000
 DTEND;TZID=America/New_York:20261208T121500
-SUMMARY:[Needs you] Only my cat and my online friends know her real name. [
+SUMMARY:[Scheduled] Only my cat and my online friends know her real name. [
  TT/IG/SC/YT]
-DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
- TikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then pub
- lish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat: h
- and-post the Reel to Spotlight. 1) Download the 9:16 reel to your phone. 2
- ) Open Snapchat as @syzigyapp\, swipe up from the camera to open Memories\
- , then the Camera Roll tab\, and pick the video. 3) Tap Send To\, choose S
- potlight\, paste the caption and hashtags\, then Post. Or on a computer: m
- y.snapchat.com > Upload to Spotlight. Vertical video\, 60s or less. Captio
- n is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel from the ki
- t. Title and description are in the kit's YouTube Shorts section when Ella
-  has written a ### YouTube block\; otherwise copy is pending.\n\nKit: http
- s://syzigy-media.vijostudio.com/posts/pets/2026-12-08-text-ny-cat-secret-n
- ame/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn3d5sy2/#ove
- rview
+DESCRIPTION:Status: Scheduled\nPlatforms: TikTok+Instagram+Snapchat+YouTube
+ \nTikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then p
+ ublish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat:
+  hand-post the Reel to Spotlight. 1) Download the 9:16 reel to your phone.
+  2) Open Snapchat as @syzigyapp\, swipe up from the camera to open Memorie
+ s\, then the Camera Roll tab\, and pick the video. 3) Tap Send To\, choose
+  Spotlight\, paste the caption and hashtags\, then Post. Or on a computer:
+  my.snapchat.com > Upload to Spotlight. Vertical video\, 60s or less. Capt
+ ion is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel from the 
+ kit. Title and description are in the kit's YouTube Shorts section when El
+ la has written a ### YouTube block\; otherwise copy is pending.\n\nKit: ht
+ tps://syzigy-media.vijostudio.com/posts/pets/2026-12-08-text-ny-cat-secret
+ -name/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn3d5sy2/#o
+ verview
 URL:https://syzigy-media.vijostudio.com/posts/pets/2026-12-08-text-ny-cat-s
  ecret-name/kit/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] Only my cat and my online friends know her real nam
+DESCRIPTION:[Scheduled] Only my cat and my online friends know her real nam
  e. [TT/IG/SC/YT] in 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] Only my cat and my online friends know her real nam
+DESCRIPTION:[Scheduled] Only my cat and my online friends know her real nam
  e. [TT/IG/SC/YT] in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:text-ny-subway-pole@syzigy-media.vijostudio.com
-DTSTAMP:20261207T134858Z
-SEQUENCE:3
+DTSTAMP:20261207T140056Z
+SEQUENCE:4
 DTSTART;TZID=America/New_York:20261208T190000
 DTEND;TZID=America/New_York:20261208T191500
-SUMMARY:[Needs you] I have a favorite spot on the train and I defend it. [T
+SUMMARY:[Scheduled] I have a favorite spot on the train and I defend it. [T
  T/IG/SC/YT]
-DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
- TikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then pub
- lish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat: h
- and-post the Reel to Spotlight. 1) Download the 9:16 reel to your phone. 2
- ) Open Snapchat as @syzigyapp\, swipe up from the camera to open Memories\
- , then the Camera Roll tab\, and pick the video. 3) Tap Send To\, choose S
- potlight\, paste the caption and hashtags\, then Post. Or on a computer: m
- y.snapchat.com > Upload to Spotlight. Vertical video\, 60s or less. Captio
- n is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel from the ki
- t. Title and description are in the kit's YouTube Shorts section when Ella
-  has written a ### YouTube block\; otherwise copy is pending.\n\nKit: http
- s://syzigy-media.vijostudio.com/posts/memes/2026-12-08-text-ny-subway-pole
- /kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn3d5sy2/#overvi
- ew
+DESCRIPTION:Status: Scheduled\nPlatforms: TikTok+Instagram+Snapchat+YouTube
+ \nTikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then p
+ ublish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat:
+  hand-post the Reel to Spotlight. 1) Download the 9:16 reel to your phone.
+  2) Open Snapchat as @syzigyapp\, swipe up from the camera to open Memorie
+ s\, then the Camera Roll tab\, and pick the video. 3) Tap Send To\, choose
+  Spotlight\, paste the caption and hashtags\, then Post. Or on a computer:
+  my.snapchat.com > Upload to Spotlight. Vertical video\, 60s or less. Capt
+ ion is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel from the 
+ kit. Title and description are in the kit's YouTube Shorts section when El
+ la has written a ### YouTube block\; otherwise copy is pending.\n\nKit: ht
+ tps://syzigy-media.vijostudio.com/posts/memes/2026-12-08-text-ny-subway-po
+ le/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn3d5sy2/#over
+ view
 URL:https://syzigy-media.vijostudio.com/posts/memes/2026-12-08-text-ny-subw
  ay-pole/kit/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] I have a favorite spot on the train and I defend it
+DESCRIPTION:[Scheduled] I have a favorite spot on the train and I defend it
  . [TT/IG/SC/YT] in 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] I have a favorite spot on the train and I defend it
+DESCRIPTION:[Scheduled] I have a favorite spot on the train and I defend it
  . [TT/IG/SC/YT] in 5 min
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:approve-text-ny-favorite-game-coworkers@syzigy-media.vijostudio.com
+DTSTAMP:20261204T140010Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261209T090000
+DTEND;TZID=America/New_York:20261209T091500
+SUMMARY:Approve: I stopped bringing up my favorite game around coworkers.
+DESCRIPTION:text-ny-favorite-game-coworkers is 'Approve' and is due 2026-12
+ -10 19:00 ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikT
+ ok\, Instagram and Snapchat. Approve or skip it in the Commander chat (or 
+ the dashboard Approve button).\nKit: https://syzigy-media.vijostudio.com/p
+ osts/gaming-squads/2026-12-10-text-ny-favorite-game-coworkers/kit/\nDashbo
+ ard: https://syzigy-media.vijostudio.com/cal-tn3d5sy2/#overview
+URL:https://syzigy-media.vijostudio.com/posts/gaming-squads/2026-12-10-text
+ -ny-favorite-game-coworkers/kit/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Approve: I stopped bringing up my favorite game around coworker
+ s. in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Approve: I stopped bringing up my favorite game around coworker
+ s. in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
@@ -1258,39 +1228,39 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:text-ny-favorite-game-coworkers@syzigy-media.vijostudio.com
-DTSTAMP:20261207T134817Z
-SEQUENCE:1
+DTSTAMP:20261207T140107Z
+SEQUENCE:2
 DTSTART;TZID=America/New_York:20261210T190000
 DTEND;TZID=America/New_York:20261210T191500
-SUMMARY:[Scheduled] I stopped bringing up my favorite game around coworkers
+SUMMARY:[Needs you] I stopped bringing up my favorite game around coworkers
  . [TT/IG/SC/YT]
-DESCRIPTION:Status: Scheduled\nPlatforms: TikTok+Instagram+Snapchat+YouTube
- \nTikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then p
- ublish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat:
-  hand-post the Reel to Spotlight. 1) Download the 9:16 reel to your phone.
-  2) Open Snapchat as @syzigyapp\, swipe up from the camera to open Memorie
- s\, then the Camera Roll tab\, and pick the video. 3) Tap Send To\, choose
-  Spotlight\, paste the caption and hashtags\, then Post. Or on a computer:
-  my.snapchat.com > Upload to Spotlight. Vertical video\, 60s or less. Capt
- ion is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel from the 
- kit. Title and description are in the kit's YouTube Shorts section when El
- la has written a ### YouTube block\; otherwise copy is pending.\n\nKit: ht
- tps://syzigy-media.vijostudio.com/posts/gaming-squads/2026-12-10-text-ny-f
- avorite-game-coworkers/kit/\nDashboard: https://syzigy-media.vijostudio.co
- m/cal-tn3d5sy2/#overview
+DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
+ TikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then pub
+ lish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat: h
+ and-post the Reel to Spotlight. 1) Download the 9:16 reel to your phone. 2
+ ) Open Snapchat as @syzigyapp\, swipe up from the camera to open Memories\
+ , then the Camera Roll tab\, and pick the video. 3) Tap Send To\, choose S
+ potlight\, paste the caption and hashtags\, then Post. Or on a computer: m
+ y.snapchat.com > Upload to Spotlight. Vertical video\, 60s or less. Captio
+ n is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel from the ki
+ t. Title and description are in the kit's YouTube Shorts section when Ella
+  has written a ### YouTube block\; otherwise copy is pending.\n\nKit: http
+ s://syzigy-media.vijostudio.com/posts/gaming-squads/2026-12-10-text-ny-fav
+ orite-game-coworkers/kit/\nDashboard: https://syzigy-media.vijostudio.com/
+ cal-tn3d5sy2/#overview
 URL:https://syzigy-media.vijostudio.com/posts/gaming-squads/2026-12-10-text
  -ny-favorite-game-coworkers/kit/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Scheduled] I stopped bringing up my favorite game around cowor
+DESCRIPTION:[Needs you] I stopped bringing up my favorite game around cowor
  kers. [TT/IG/SC/YT] in 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Scheduled] I stopped bringing up my favorite game around cowor
+DESCRIPTION:[Needs you] I stopped bringing up my favorite game around cowor
  kers. [TT/IG/SC/YT] in 5 min
 TRIGGER:-PT5M
 END:VALARM

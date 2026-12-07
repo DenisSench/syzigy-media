@@ -2,7 +2,7 @@
   "post": "pets/2026-12-08-text-ny-cat-secret-name",
   "format": "native-reel",
   "version": "v4",
-  "review_status": "review",
+  "review_status": "ready",
   "slot": "1",
   "slot_time": "12:00",
   "ai_imagery": true,
@@ -16,10 +16,10 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-07T08:49:05-05:00",
+  "built": "2026-12-07T09:00:56-05:00",
   "files": {
     "kit/README.md": "f4b9da3bd245d6ec680b2dab0a3507a8682c2cfc1bd8540da5c1dc849bb2325a",
-    "kit/index.html": "dc80de21ac65065e3e548a99f3b5b2fd5a08de0b1bcfb238e5295b022df3a122",
+    "kit/index.html": "9659c7062c65be438768d668da829c1d6c255554694318148213f6a7d639aecb",
     "kit/instagram_caption.txt": "ab590132ddbbe2667f39352f340060c802b58943a12ae432f8f192ed7fd6069f",
     "kit/snapchat_caption.txt": "eabc5d389c0d00519ca8a00a22f0760416ac78de3f2f0209d5e8c7d14aaa5cd3",
     "kit/tiktok_caption.txt": "ab590132ddbbe2667f39352f340060c802b58943a12ae432f8f192ed7fd6069f",

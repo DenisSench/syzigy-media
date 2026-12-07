@@ -1,7 +1,7 @@
 # Kit: 2026-12-18-text-ny-fish-tank-audience
 
 Approval: Download reel.mp4 (9:16, 36.6 MB)
-Slot: Fri Dec 18, 12:00 PM ET
+Slot: Mon Dec 21, 12:00 PM ET
 Source: posts/pets/2026-12-18-text-ny-fish-tank-audience/v1
 Placeholders: none
 

@@ -1,7 +1,7 @@
 # Kit: 2026-12-18-text-ny-tbr-pile-nightstand
 
 Approval: Download reel.mp4 (9:16, 15.8 MB)
-Slot: Fri Dec 18, 7:00 PM ET
+Slot: Mon Dec 21, 7:00 PM ET
 Source: posts/book-clubs/2026-12-18-text-ny-tbr-pile-nightstand/v1
 Placeholders: none
 

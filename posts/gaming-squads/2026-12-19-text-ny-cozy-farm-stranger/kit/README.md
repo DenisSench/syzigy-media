@@ -1,7 +1,7 @@
 # Kit: 2026-12-19-text-ny-cozy-farm-stranger
 
 Approval: Download reel.mp4 (9:16, 25.2 MB)
-Slot: Sat Dec 19, 12:00 PM ET
+Slot: Tue Dec 22, 12:00 PM ET
 Source: posts/gaming-squads/2026-12-19-text-ny-cozy-farm-stranger/v1
 Placeholders: none
 

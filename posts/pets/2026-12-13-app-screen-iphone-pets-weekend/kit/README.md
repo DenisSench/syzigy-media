@@ -1,7 +1,7 @@
 # Kit: 2026-12-13-app-screen-iphone-pets-weekend
 
 Approval: Download reel.mp4 (9:16, 15.0 MB)
-Slot: Wed Dec 16, 12:00 PM ET
+Slot: Sun Dec 13, 12:00 PM ET
 Source: posts/pets/2026-12-13-app-screen-iphone-pets-weekend/v5
 Placeholders: none
 

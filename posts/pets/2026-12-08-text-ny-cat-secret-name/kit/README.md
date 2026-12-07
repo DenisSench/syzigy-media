@@ -1,7 +1,7 @@
 # Kit: 2026-12-08-text-ny-cat-secret-name
 
 Approval: Download reel.mp4 (9:16, 19.5 MB)
-Slot: Fri Dec 11, 12:00 PM ET
+Slot: Sat Dec 12, 12:00 PM ET
 Source: posts/pets/2026-12-08-text-ny-cat-secret-name/v4
 Placeholders: none
 

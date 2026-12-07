@@ -1,8 +1,8 @@
 # Kit: 2026-12-12-mf-v2-found-online-people
 
-Approval: Download reel.mp4 (9:16, 16.9 MB)
+Approval: Download reel.mp4 (9:16, 18.4 MB)
 Slot: Sat Dec 12, 7:00 PM ET
-Source: posts/gaming-squads/2026-12-12-mf-v2-found-online-people/v1
+Source: posts/gaming-squads/2026-12-12-mf-v2-found-online-people/v2
 Placeholders: none
 
 ## TikTok caption

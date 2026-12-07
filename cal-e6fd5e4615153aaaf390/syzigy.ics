@@ -1453,11 +1453,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:approve-mf-v3-open-on-app-screen@syzigy-media.vijostudio.com
-DTSTAMP:20261207T134817Z
-SEQUENCE:0
+DTSTAMP:20261207T150252Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20261213T090000
 DTEND;TZID=America/New_York:20261213T091500
-SUMMARY:Approve: Before any awkward first meeting\, I took the app route.
+SUMMARY:Approve: This is how I started meeting people my first week.
 DESCRIPTION:mf-v3-open-on-app-screen is 'Approve' and is due 2026-12-14 12:
  00 ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\, In
  stagram and Snapchat. Approve or skip it in the Commander chat (or the das
@@ -1470,14 +1470,14 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Approve: Before any awkward first meeting\, I took the app rout
- e. in 30 min
+DESCRIPTION:Approve: This is how I started meeting people my first week. in
+  30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Approve: Before any awkward first meeting\, I took the app rout
- e. in 5 min
+DESCRIPTION:Approve: This is how I started meeting people my first week. in
+  5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
@@ -1591,12 +1591,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mf-v3-open-on-app-screen@syzigy-media.vijostudio.com
-DTSTAMP:20261207T134817Z
-SEQUENCE:0
+DTSTAMP:20261207T150252Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20261214T120000
 DTEND;TZID=America/New_York:20261214T121500
-SUMMARY:[Needs you] Before any awkward first meeting\, I took the app route
- . [TT/IG/SC/YT]
+SUMMARY:[Needs you] This is how I started meeting people my first week. [TT
+ /IG/SC/YT]
 DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
  TikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then pub
  lish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat: h
@@ -1617,14 +1617,14 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] Before any awkward first meeting\, I took the app r
- oute. [TT/IG/SC/YT] in 30 min
+DESCRIPTION:[Needs you] This is how I started meeting people my first week.
+  [TT/IG/SC/YT] in 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] Before any awkward first meeting\, I took the app r
- oute. [TT/IG/SC/YT] in 5 min
+DESCRIPTION:[Needs you] This is how I started meeting people my first week.
+  [TT/IG/SC/YT] in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT

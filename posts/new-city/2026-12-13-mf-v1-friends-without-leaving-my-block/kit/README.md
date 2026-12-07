@@ -1,8 +1,8 @@
 # Kit: 2026-12-13-mf-v1-friends-without-leaving-my-block
 
-Approval: Download reel.mp4 (9:16, 22.7 MB)
+Approval: Download reel.mp4 (9:16, 22.6 MB)
 Slot: Sun Dec 13, 7:00 PM ET
-Source: posts/new-city/2026-12-13-mf-v1-friends-without-leaving-my-block/v1
+Source: posts/new-city/2026-12-13-mf-v1-friends-without-leaving-my-block/v2
 Placeholders: none
 
 ## TikTok caption

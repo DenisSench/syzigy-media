@@ -1,7 +1,7 @@
 {
   "post": "gaming-squads/2026-12-12-mf-v2-found-online-people",
   "format": "native-reel",
-  "version": "v1",
+  "version": "v2",
   "review_status": "review",
   "slot": "2",
   "slot_time": "19:00",
@@ -16,15 +16,15 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-07T09:26:55-05:00",
+  "built": "2026-12-07T10:02:52-05:00",
   "files": {
-    "kit/README.md": "f8fb82336b31f8b7fecfe4d264d6baf5094fdbb74ad6ed4abb3fc085e508c7e3",
-    "kit/index.html": "2dc73e75a906211fc59c45834127be384cc671225c07978068befd7a55c12bfa",
+    "kit/README.md": "6cf44cf1a9d6886403e3c05205f711047e0fd67ca364ef93b572109b00efc3e4",
+    "kit/index.html": "3943f0022fa26af52448c1a58aac2004a1a238d7c6ed7edfcb795f0abf1bd8e5",
     "kit/instagram_caption.txt": "a2eac6fb1dc8735d7f808761f2301d853bbf01cd92a152c0fffa7e9a0dc1f316",
     "kit/snapchat_caption.txt": "b803ea6d6528509b542e7d146c7a0090bd946b721046aeabb868fb04a30e66b0",
     "kit/tiktok_caption.txt": "52865c5a11ec190766e04a965f4935bb758b05740a8d358c8281d3c08c462ab4",
     "kit/youtube_description.txt": "68b2f60dad8222c375fd941c7c134cdb3ae01290a3a76f045875b92b71d4df62",
     "kit/youtube_title.txt": "346336816fc55ad6cc500642551604eee39303c74a787a1585c6822bc20680a9",
-    "reel.mp4": "46dfe7780cb0ee54fb311c0d15ef1dec00514f7685a1f7e04a22b7323ec26820"
+    "reel.mp4": "e034ff4414a0d4f4e431a6508b1b69959562a50c5c065a7c812ef56674e91ba8"
   }
 }

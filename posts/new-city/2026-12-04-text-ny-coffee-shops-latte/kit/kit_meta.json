@@ -1,7 +1,7 @@
 {
   "post": "new-city/2026-12-04-text-ny-coffee-shops-latte",
   "format": "native-reel",
-  "version": "v3",
+  "version": "v4",
   "review_status": "review",
   "slot": "1",
   "slot_time": "12:00",
@@ -16,15 +16,15 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-07T12:18:19-05:00",
+  "built": "2026-12-07T12:19:11-05:00",
   "files": {
-    "kit/README.md": "e5c51d4bf5594dd4bab1b77a004a9943714e37257af045107b628a111cdb347f",
-    "kit/index.html": "e687978655f5acfd7ba801ba62e4f9169e81e0c50bf90daf3479f3d80eb20739",
-    "kit/instagram_caption.txt": "72ea299fd919febe27cca84939d019d0634ab8d698bf9eb29e3e3d45d6013347",
-    "kit/snapchat_caption.txt": "8771695b80d915ec8a05d44c37fbe7ee3021ae41b150ea64e085910ee1f37570",
-    "kit/tiktok_caption.txt": "fd0d4f3d1b55bb083dbc061ec5dd2bf9d7a21146b495a3a039945dd86acd97bc",
-    "kit/youtube_description.txt": "5196b3f9bab09a23618df3abdae925e6b9b3c1ac20242328c8705538731676fd",
+    "kit/README.md": "6bba66b23a1905625bc6ac7403c6a164f4cfb9176f54a9802fae38207b3833ec",
+    "kit/index.html": "14d7f5152ddec6ef8876c6ddd11e30964a55a98cd0e15258d49869f107f67d03",
+    "kit/instagram_caption.txt": "40a9a60b8352684267654dff58fcb24db9eb2215b44369311c46b3fbb0be9f7c",
+    "kit/snapchat_caption.txt": "e37eb09bd2400ef3e5de1f23fd3f1c429aaedf8562b2ca9b3a62a3797dd5b3a7",
+    "kit/tiktok_caption.txt": "0101db7138004c013d563b744a45f8a161afa557bb65b698b528e748a078309c",
+    "kit/youtube_description.txt": "9077c475c3341b6f0885102e958222d8f7a4097d53ab5db62603b40c521fe58e",
     "kit/youtube_title.txt": "daeab65816575cd17c745890b15ff88e34c65a6c9c2273f8aced4ba96b477aa5",
-    "reel.mp4": "3c704ac6fc6131478c56cfaa1b7a60e4c3fd203b0cf5fde0483fb7ef6ecf890b"
+    "reel.mp4": "bdf818419fdb90386cbfda96e69656acbd93252f27e7491e41170c5129ff53b0"
   }
 }

@@ -2,7 +2,7 @@
 
 Approval: Download reel.mp4 (9:16, 16.0 MB)
 Slot: Fri Dec 18, 7:00 PM ET
-Source: posts/new-city/2026-12-15-text-ny-saved-map-pins/v4
+Source: posts/new-city/2026-12-15-text-ny-saved-map-pins/v5
 Placeholders: none
 
 ## TikTok caption

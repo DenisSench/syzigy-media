@@ -2,7 +2,7 @@
 
 Approval: Download reel.mp4 (9:16, 13.5 MB)
 Slot: Tue Dec 22, 7:00 PM ET
-Source: posts/memes/2026-12-16-text-ny-bodega-guy-knows-order/v3
+Source: posts/memes/2026-12-16-text-ny-bodega-guy-knows-order/v4
 Placeholders: none
 
 ## TikTok caption

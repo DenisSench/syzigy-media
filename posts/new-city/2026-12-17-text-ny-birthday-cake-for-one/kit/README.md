@@ -1,8 +1,8 @@
 # Kit: 2026-12-17-text-ny-birthday-cake-for-one
 
-Approval: Download reel.mp4 (9:16, 19.0 MB)
+Approval: Download reel.mp4 (9:16, 11.7 MB)
 Slot: Sun Dec 20, 12:00 PM ET
-Source: posts/new-city/2026-12-17-text-ny-birthday-cake-for-one/v3
+Source: posts/new-city/2026-12-17-text-ny-birthday-cake-for-one/v5
 Placeholders: none
 
 ## TikTok caption

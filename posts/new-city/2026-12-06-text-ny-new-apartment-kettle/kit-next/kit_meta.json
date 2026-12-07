@@ -32,12 +32,12 @@
     "kit-next/tiktok_caption.txt": "2dc699218f466a07f23ab23bc69c2e621687c20f178aaa66cff9e6862e71ca0a",
     "kit-next/youtube_description.txt": "a92c07382937614e08a662a33b0b99ab2b27e3d591d807752bb4e6482a98004d",
     "kit-next/youtube_title.txt": "22b10e81a625fef68614bdecd8175b8df3ef6aa4c7f70abadad70e7dfdfe0ce6",
-    "reel-next.mp4": "8b9c660f5c4abcf7c5ef6e1e405999e55bda8dc89ec0b6baf7e955900a0a6e6a",
+    "reel-next.mp4": "d6ff2076c039e1ad99a0431c3d30d7bad1d4cc65f6a1ed7b5b42d61afd0e114a",
     "reel.mp4": "63da00398d44c239d8e47d88b28fd32a4c4f28f9428b7c8847b7e4998c5b16d1"
   },
   "staged_phone_raise": {
-    "fill_pct": "45.8",
-    "reel_md5": "f05bb97148a5684a39e0e4fe373d1151",
+    "fill_pct": "52.3",
+    "reel_md5": "f270fa779db2fd36b98f172f4f4973e5",
     "live_reel_md5_8": "63da0039",
     "note": "Dec 7 2026, only the phone offset (and cream screen extension) changed; live kit untouched"
   }

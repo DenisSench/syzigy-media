@@ -1,0 +1,37 @@
+{
+  "post": "new-city/2026-12-10-text-ny-recipe-serves-four",
+  "format": "native-reel",
+  "version": "v3",
+  "review_status": "review-staged",
+  "slot": "1",
+  "slot_time": "12:00",
+  "ai_imagery": true,
+  "snapchat": {
+    "caption_source": "post.md",
+    "reel_seconds": 25.6,
+    "over_60s": false
+  },
+  "youtube": {
+    "copy_source": "post.md",
+    "pending": false
+  },
+  "placeholders": [],
+  "built": "2026-12-07T12:27:20-05:00",
+  "files": {
+    "kit/README.md": "0448e8fbc7a22dc4b6f525c11a3224906c8ba779872d58e6c0b738411ef15314",
+    "kit/index.html": "bc135e55f3159e8f874fcc12d7568b0854b38eb7c1b23c7e13d08323dbe098c2",
+    "kit/instagram_caption.txt": "c43904f44b0df7c93fac2398ab78fd5061507a96a17fe5f84821694170dfaba9",
+    "kit/snapchat_caption.txt": "da2096edb8e7b13aa2ff70104c7d567ad3a9ce506b4533879167181c35779344",
+    "kit/tiktok_caption.txt": "0c3147fe8f6078981118ae83f26b2f5c977f0ff69d50111e3d706d81a5fcc245",
+    "kit/youtube_description.txt": "3950f6270037df090bf44d5c0cf9797704bb85f671844c15094fc747c51ce1f1",
+    "kit/youtube_title.txt": "f10e1efae14de4866ad835ad83c92491b849edaadb268cf0ad329a2cf219472f",
+    "reel.mp4": "0898a9899f8aa7c7a03cfae0fc145a8cb89f4989a5bb984a596be276c29a1829",
+    "reel-next.mp4": "b0070e18b1d321cbed271ea07da6ffc934b63f050d82a7def5475f2ba0c86c38"
+  },
+  "staged_phone_raise": {
+    "fill_pct": "52.3",
+    "reel_md5": "2d0d159388558dc96fe659c36fb2617a",
+    "live_reel_md5_8": "0898a989",
+    "note": "Dec 7 2026, only the phone offset (and cream screen extension) changed; live kit untouched"
+  }
+}

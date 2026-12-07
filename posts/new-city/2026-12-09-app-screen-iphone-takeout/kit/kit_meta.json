@@ -2,7 +2,7 @@
   "post": "new-city/2026-12-09-app-screen-iphone-takeout",
   "format": "native-reel",
   "version": "v10",
-  "review_status": "review",
+  "review_status": "ready",
   "slot": "1",
   "slot_time": "12:00",
   "ai_imagery": true,
@@ -16,10 +16,10 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-04T21:20:40-05:00",
+  "built": "2026-12-07T08:48:40-05:00",
   "files": {
     "kit/README.md": "9b7fe2b341003895c3365b95d01f3fc9d5d1d6ce73debeb509b6f44a872e9359",
-    "kit/index.html": "4d6546fffbf2da88015d9608876014e03f239f6ff5de7abb90a52a35312deeba",
+    "kit/index.html": "651479a6369e3e89363ea42ab0e039911c97808affb5cdb930c2cbb8f8447ac6",
     "kit/instagram_caption.txt": "6c772ae086d8975b6260c1189ce404c0f88aa2a79f553646ae0be4716444119d",
     "kit/snapchat_caption.txt": "cc636c90c822968c5153624008abe8f6b447c3e312d0116870f3845f91a11626",
     "kit/tiktok_caption.txt": "1e001511f619a03231db090aa1667b9b5877249671a3b37938594893d7ceb895",

@@ -2,7 +2,7 @@
   "post": "new-city/2026-12-09-text-ny-told-mom-plans",
   "format": "native-reel",
   "version": "v5",
-  "review_status": "review",
+  "review_status": "ready",
   "slot": "2",
   "slot_time": "19:00",
   "ai_imagery": true,
@@ -16,10 +16,10 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-04T22:02:39-05:00",
+  "built": "2026-12-07T08:48:41-05:00",
   "files": {
     "kit/README.md": "aac505ae87ac8633bfddb646a83e3582bbe148f1eb778506a651314fefeb06f6",
-    "kit/index.html": "962791f4f83dfd7bf3e29ef0ae2c0ba29908deca2eb3c511ad39fc6ea518a2e1",
+    "kit/index.html": "acb475345997e1ea5a6d89e1effed09d382079fecbbbf48bb1624cd76e5cd2a2",
     "kit/instagram_caption.txt": "755410c66b22db6c21b9be8e7f0f717d79a5efae4101acf3bc16781a9135433a",
     "kit/snapchat_caption.txt": "d9265994086149ed28a99cd3d2b72d9354ab4671950ba2a0df197620101bcc9e",
     "kit/tiktok_caption.txt": "755410c66b22db6c21b9be8e7f0f717d79a5efae4101acf3bc16781a9135433a",

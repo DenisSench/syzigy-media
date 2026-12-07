@@ -2,7 +2,7 @@
   "post": "gaming-squads/2026-12-07-text-ny-co-op-partner",
   "format": "native-reel",
   "version": "v3",
-  "review_status": "review",
+  "review_status": "ready",
   "slot": "2",
   "slot_time": "19:00",
   "ai_imagery": true,
@@ -16,10 +16,10 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-04T20:43:57-05:00",
+  "built": "2026-12-07T08:48:40-05:00",
   "files": {
     "kit/README.md": "c7f39add7774c0d6c3269e18c5bee5142c0179f246c0570ec36de945528797e3",
-    "kit/index.html": "187eefe08a0841a42cc36fb74d69d5f29fed4f40a2b8905f773ddcb5a71fb4d2",
+    "kit/index.html": "32dba8016ab0234f67564610b33f77132c37c55a59788838f94eb536dc872d7d",
     "kit/instagram_caption.txt": "8e92d0badb59cc50f69fee12060806ab115604fe7fafcffecc97724499703847",
     "kit/snapchat_caption.txt": "b65f322e0b530909c8bc36daeda02a8f73e7dc0be50436000a23cafb20189040",
     "kit/tiktok_caption.txt": "8e92d0badb59cc50f69fee12060806ab115604fe7fafcffecc97724499703847",

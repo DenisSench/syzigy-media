@@ -2,7 +2,7 @@
   "post": "new-city/2026-12-10-text-ny-recipe-serves-four",
   "format": "native-reel",
   "version": "v3",
-  "review_status": "review",
+  "review_status": "ready",
   "slot": "1",
   "slot_time": "12:00",
   "ai_imagery": true,
@@ -16,10 +16,10 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-04T20:44:04-05:00",
+  "built": "2026-12-07T08:48:42-05:00",
   "files": {
     "kit/README.md": "05832be6d34f9c97e88bf50383aba8fc9376a6695767307ca55306a785c16d8d",
-    "kit/index.html": "1694075b34ee06c7907fb8f7fd28dddd2d75ba82b30a25cd0006784b1fa85c46",
+    "kit/index.html": "ee947641671eab5c926ce3326ef7423d0cd462778eb3f948d759dd1f091c8cc8",
     "kit/instagram_caption.txt": "c43904f44b0df7c93fac2398ab78fd5061507a96a17fe5f84821694170dfaba9",
     "kit/snapchat_caption.txt": "da2096edb8e7b13aa2ff70104c7d567ad3a9ce506b4533879167181c35779344",
     "kit/tiktok_caption.txt": "0c3147fe8f6078981118ae83f26b2f5c977f0ff69d50111e3d706d81a5fcc245",

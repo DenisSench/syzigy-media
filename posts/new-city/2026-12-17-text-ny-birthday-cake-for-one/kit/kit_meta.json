@@ -1,0 +1,30 @@
+{
+  "post": "new-city/2026-12-17-text-ny-birthday-cake-for-one",
+  "format": "native-reel",
+  "version": "v1",
+  "review_status": "review",
+  "slot": "1",
+  "slot_time": "12:00",
+  "ai_imagery": true,
+  "snapchat": {
+    "caption_source": "post.md",
+    "reel_seconds": 29.5,
+    "over_60s": false
+  },
+  "youtube": {
+    "copy_source": "post.md",
+    "pending": false
+  },
+  "placeholders": [],
+  "built": "2026-12-07T10:16:27-05:00",
+  "files": {
+    "kit/README.md": "0045bdfed2ebcedfc6bfffc2bc60934bd78474214f365664f316554bb4802f2c",
+    "kit/index.html": "b91b944b1dc52474a7e4892df3bba8a1293177db92094aac68032c0552601e74",
+    "kit/instagram_caption.txt": "21566e499937dc7bf413c355ca31f57aa96e9945a1b59b6470c4521b873ffe07",
+    "kit/snapchat_caption.txt": "4bfebcc20f817d25dfb7f2b648cd43412ac4cea9ccaf4e28f097aa2adf861026",
+    "kit/tiktok_caption.txt": "f43b5d7997ed7e12159fa5f784ea320dc477c303c1aeac058297b34892b0b1be",
+    "kit/youtube_description.txt": "8ff3dd1ce237891af221f189b716ddcd235e78329585f81e2b2f3bea91eb3341",
+    "kit/youtube_title.txt": "67a228e897fbd1881ae5dd3ff9360465b3a3aea563f721a8b86d75dc8e084c6b",
+    "reel.mp4": "36c57f51be8438b4ddf163823fac60fff69fa604d4f4d9c213387646f80ed961"
+  }
+}

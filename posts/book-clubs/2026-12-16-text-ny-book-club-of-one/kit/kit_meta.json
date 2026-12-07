@@ -1,0 +1,30 @@
+{
+  "post": "book-clubs/2026-12-16-text-ny-book-club-of-one",
+  "format": "native-reel",
+  "version": "v1",
+  "review_status": "review",
+  "slot": "1",
+  "slot_time": "12:00",
+  "ai_imagery": true,
+  "snapchat": {
+    "caption_source": "post.md",
+    "reel_seconds": 29.2,
+    "over_60s": false
+  },
+  "youtube": {
+    "copy_source": "post.md",
+    "pending": false
+  },
+  "placeholders": [],
+  "built": "2026-12-07T10:06:27-05:00",
+  "files": {
+    "kit/README.md": "6edce36f8076e646e438cec55960c2d44ee17b0b388890bf37e21a2c7e681383",
+    "kit/index.html": "cc28e28238f755c2031628fb7398c3343cb2d6e858dff6679e71d32b2eb6cf46",
+    "kit/instagram_caption.txt": "b52b5919bec899f40822c4eaaa8ef6c9d14ea2a7dd69f750d6a95929915d1a8a",
+    "kit/snapchat_caption.txt": "f053b8ab0b69b4544d02f19516e84b699e40247243765b1d9f4a9ff23761aad5",
+    "kit/tiktok_caption.txt": "5ac1d85e681bb76ecbd59396b0b630c43f3af366639aa15d5b3f48d545bf1bec",
+    "kit/youtube_description.txt": "0ad4280496fcfff856d32bbca02ad0334a55dd87b45babd1556788b502564ff2",
+    "kit/youtube_title.txt": "b80df8cd831cb6acc6eaa784d87b8c24322eb9515ffdad9aa5e7fe09193ecf7f",
+    "reel.mp4": "84018603ea75be848893012d812e976f16c53ee378b37e48b43fb61562e155e9"
+  }
+}

@@ -1,8 +1,8 @@
 # Kit: 2026-12-16-text-ny-book-club-of-one
 
-Approval: Download reel.mp4 (9:16, 21.5 MB)
+Approval: Download reel.mp4 (9:16, 21.1 MB)
 Slot: Sat Dec 19, 12:00 PM ET
-Source: posts/book-clubs/2026-12-16-text-ny-book-club-of-one/v2
+Source: posts/book-clubs/2026-12-16-text-ny-book-club-of-one/v3
 Placeholders: none
 
 ## TikTok caption

@@ -1,8 +1,8 @@
 # Kit: 2026-12-20-text-ny-library-renewal
 
-Approval: Download reel.mp4 (9:16, 40.8 MB)
+Approval: Download reel.mp4 (9:16, 40.3 MB)
 Slot: Wed Dec 23, 7:00 PM ET
-Source: posts/book-clubs/2026-12-20-text-ny-library-renewal/v1
+Source: posts/book-clubs/2026-12-20-text-ny-library-renewal/v2
 Placeholders: none
 
 ## TikTok caption

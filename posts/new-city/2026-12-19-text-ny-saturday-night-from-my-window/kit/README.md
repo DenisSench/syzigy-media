@@ -1,8 +1,8 @@
 # Kit: 2026-12-19-text-ny-saturday-night-from-my-window
 
-Approval: Download reel.mp4 (9:16, 18.5 MB)
+Approval: Download reel.mp4 (9:16, 17.9 MB)
 Slot: Tue Dec 22, 7:00 PM ET
-Source: posts/new-city/2026-12-19-text-ny-saturday-night-from-my-window/v1
+Source: posts/new-city/2026-12-19-text-ny-saturday-night-from-my-window/v2
 Placeholders: none
 
 ## TikTok caption

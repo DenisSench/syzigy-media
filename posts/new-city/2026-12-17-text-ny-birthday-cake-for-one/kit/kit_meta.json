@@ -1,7 +1,7 @@
 {
   "post": "new-city/2026-12-17-text-ny-birthday-cake-for-one",
   "format": "native-reel",
-  "version": "v2",
+  "version": "v3",
   "review_status": "review",
   "slot": "1",
   "slot_time": "12:00",
@@ -16,15 +16,15 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-07T11:53:38-05:00",
+  "built": "2026-12-07T12:12:29-05:00",
   "files": {
-    "kit/README.md": "75866c6744838508510e394ca427759c06c6f8d89ec13b53b05cb4a6ddae1fad",
-    "kit/index.html": "06b838cfc10b966288660a5a437660dbee5c0a5611f279f11ee09d5dc1c17c00",
+    "kit/README.md": "a0a462772ec7b2a29a603b3dee09080da4643c5c2c8dd23023a9f1fd9e650e1d",
+    "kit/index.html": "ac4d5188de7b543e45fb070aaa6967088dae3e9616e3f94d0404b53a3aa5c477",
     "kit/instagram_caption.txt": "21566e499937dc7bf413c355ca31f57aa96e9945a1b59b6470c4521b873ffe07",
     "kit/snapchat_caption.txt": "4bfebcc20f817d25dfb7f2b648cd43412ac4cea9ccaf4e28f097aa2adf861026",
     "kit/tiktok_caption.txt": "f43b5d7997ed7e12159fa5f784ea320dc477c303c1aeac058297b34892b0b1be",
     "kit/youtube_description.txt": "8ff3dd1ce237891af221f189b716ddcd235e78329585f81e2b2f3bea91eb3341",
     "kit/youtube_title.txt": "67a228e897fbd1881ae5dd3ff9360465b3a3aea563f721a8b86d75dc8e084c6b",
-    "reel.mp4": "d37f29f0c8b8dd680f7255daf0b5b753861dfb978326489e67f8c3687abc8c3f"
+    "reel.mp4": "2faea7d8b0ecef8a200c0f669dc28a74854e3701783cc936b91c599e03ece5b8"
   }
 }

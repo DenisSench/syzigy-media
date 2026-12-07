@@ -1,7 +1,7 @@
 {
   "post": "memes/2026-12-16-text-ny-bodega-guy-knows-order",
   "format": "native-reel",
-  "version": "v1",
+  "version": "v2",
   "review_status": "review",
   "slot": "2",
   "slot_time": "19:00",
@@ -16,15 +16,15 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-07T11:53:38-05:00",
+  "built": "2026-12-07T12:12:27-05:00",
   "files": {
-    "kit/README.md": "49563d27b1a785488d2c864385d747c718f59d9ae5ad810252ce88748e744059",
-    "kit/index.html": "72e5392c9b0b85cdba2c6fc25aefc8e602a5972c905845eef4e222dc18b8f35b",
+    "kit/README.md": "0d5823fa719785da6162268bb870b813a16f25d34c36bb872dd718629526abd7",
+    "kit/index.html": "f00113be830db4cf088b93078567c83cbd7a45a793552cf7292c18f2bf200f42",
     "kit/instagram_caption.txt": "dda3e19fc64e479423162d3e02ce6267c9a5840aab3f00365d778316c552ae16",
     "kit/snapchat_caption.txt": "cd4ac8d432ae8e49c8a78970aaa54c4d7f202ed65bade2b9e8a0294bc06bb6c9",
     "kit/tiktok_caption.txt": "dda3e19fc64e479423162d3e02ce6267c9a5840aab3f00365d778316c552ae16",
     "kit/youtube_description.txt": "eb0b89167bbbebd61a36e4efdddf04e642d0fce3bd1e2cc0d7a971add7ddf931",
     "kit/youtube_title.txt": "9a7139e6f6d48035bbdd0969cf772a75fda947933ca99df1d3ecdbb6cef07d48",
-    "reel.mp4": "6af8e5c39a8cac86810a05b3458776439c1279803dc9a44301b850a38e27e98a"
+    "reel.mp4": "39f0fd86b26fbe9781236cd2c387ed9dda021f9eaf323e7154b684e8325f5c6a"
   }
 }

@@ -1,8 +1,8 @@
 # Kit: 2026-12-18-text-ny-tbr-pile-nightstand
 
-Approval: Download reel.mp4 (9:16, 15.8 MB)
+Approval: Download reel.mp4 (9:16, 15.7 MB)
 Slot: Mon Dec 21, 7:00 PM ET
-Source: posts/book-clubs/2026-12-18-text-ny-tbr-pile-nightstand/v1
+Source: posts/book-clubs/2026-12-18-text-ny-tbr-pile-nightstand/v2
 Placeholders: none
 
 ## TikTok caption

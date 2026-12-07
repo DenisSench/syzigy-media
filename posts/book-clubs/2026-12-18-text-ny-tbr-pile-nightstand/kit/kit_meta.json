@@ -1,7 +1,7 @@
 {
   "post": "book-clubs/2026-12-18-text-ny-tbr-pile-nightstand",
   "format": "native-reel",
-  "version": "v1",
+  "version": "v2",
   "review_status": "review",
   "slot": "2",
   "slot_time": "19:00",
@@ -16,15 +16,15 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-07T11:53:39-05:00",
+  "built": "2026-12-07T12:12:38-05:00",
   "files": {
-    "kit/README.md": "c3c5a8fcbc78308deca925ef26f1b0be5ba4edf1faa7517a11b94c4968b52ed1",
-    "kit/index.html": "6af423aac5dbc0e9968491e27b81e09239cefd53fefeba155bf352b1af0a0d24",
+    "kit/README.md": "1d85ba2d5099cafd05b378e9de635f35a146d06f5863aa41dae38dc9112a2ecf",
+    "kit/index.html": "ffa73cfbde8edb4ee1aae321eea51cf9844ae1e44492a885eab5c1da8ad684a6",
     "kit/instagram_caption.txt": "fa0e610cfe67a1498f213e4a40dbf97835d42cbecfb2cdf5e25fa5c5481eaedb",
     "kit/snapchat_caption.txt": "ecea10dab41d0d36449ef694aa13cff588cdae239be3a081d94d7c9b99a263a7",
     "kit/tiktok_caption.txt": "f97f8a93ba411798ad323683f51238f854bd54c7d8dbb3ff6781ec4bb67e1245",
     "kit/youtube_description.txt": "1c3f5ba654c87bb3585830ae689911f41fc8cbe684e056db0c91bc1f2e255e78",
     "kit/youtube_title.txt": "6d92a88fbc64de3abad60f41ee6eff37778399462b20c4f8c0430f3f4d0ee41a",
-    "reel.mp4": "99da51c7a48daddf0fe4f023cff92594edaa872d3a154a482a0f87ca03d8a5e2"
+    "reel.mp4": "8d7956e3e0f6bcda715f241837803077405703798f8c8aa38f9107a77b41e239"
   }
 }

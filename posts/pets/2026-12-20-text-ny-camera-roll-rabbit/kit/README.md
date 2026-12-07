@@ -1,8 +1,8 @@
 # Kit: 2026-12-20-text-ny-camera-roll-rabbit
 
-Approval: Download reel.mp4 (9:16, 35.1 MB)
+Approval: Download reel.mp4 (9:16, 34.6 MB)
 Slot: Wed Dec 23, 12:00 PM ET
-Source: posts/pets/2026-12-20-text-ny-camera-roll-rabbit/v1
+Source: posts/pets/2026-12-20-text-ny-camera-roll-rabbit/v2
 Placeholders: none
 
 ## TikTok caption

@@ -1,7 +1,7 @@
 {
   "post": "book-clubs/2026-12-20-text-ny-library-renewal",
   "format": "native-reel",
-  "version": "v1",
+  "version": "v2",
   "review_status": "review",
   "slot": "2",
   "slot_time": "19:00",
@@ -16,15 +16,15 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-07T11:53:40-05:00",
+  "built": "2026-12-07T12:12:46-05:00",
   "files": {
-    "kit/README.md": "f44e15c426de368651943b70d476364ed93f5a60bb7c06b72f483e8c4bd9527b",
-    "kit/index.html": "26887594100578e2a77799f3ea6ff98a762283b583895bea394c09fd688eca2a",
+    "kit/README.md": "f4df2d2a4f26e89db04bcfd1e1dcbb2a15c138b8b07f525cb917a7ecb2ac922f",
+    "kit/index.html": "a0e77fa2683d080aa635b91e74fc565861650e13e657c6b83833b09d3be99543",
     "kit/instagram_caption.txt": "79a2dd667ae68baa0a5f15236149564e5bf17eeb942dd7863c779a37cce424fb",
     "kit/snapchat_caption.txt": "95ab908011e57b6ff2be9b90721c078f8d75afb46f610beb69231bff5c73d8f6",
     "kit/tiktok_caption.txt": "3d7d49d8653ba2e8c191fc22e6a4585693eb0f374cebfd3e9c5fc20082297e45",
     "kit/youtube_description.txt": "980dd5275a3131a61d731ac9fe58e2dc476030d19de5db438cf923968e91c401",
     "kit/youtube_title.txt": "4a8eb9d914d5944b50ff2ff8f5d3ffbdcd0df19296c78965f250860203f02e17",
-    "reel.mp4": "6ddd05b3e1461782061f1378859e6d9d0bc2a157763fd9037e9e2a1ca1fc0170"
+    "reel.mp4": "e49baa95e05ae52c826c261e5562cdef4c2daa702e69fa1ba4d3686da7ae0804"
   }
 }

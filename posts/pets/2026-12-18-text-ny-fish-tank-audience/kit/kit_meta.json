@@ -1,7 +1,7 @@
 {
   "post": "pets/2026-12-18-text-ny-fish-tank-audience",
   "format": "native-reel",
-  "version": "v2",
+  "version": "v3",
   "review_status": "review",
   "slot": "1",
   "slot_time": "12:00",
@@ -16,15 +16,15 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-07T11:53:38-05:00",
+  "built": "2026-12-07T12:12:37-05:00",
   "files": {
-    "kit/README.md": "744d52bf85372d88cf87e2fc9529c2af1ff1379f97371225be736239eeb6ea7d",
-    "kit/index.html": "0ea600feff2f200fe2873c30f91e56dc28b5ad7153a679064d8b335f5968cc6d",
+    "kit/README.md": "96e7991e4c2bd21f91776e54671131375ac4cd5f0e2140e0d79b4a9d719a251e",
+    "kit/index.html": "b4d852fdeb1ab5d60b4fa6338e932698a21b6c09cfe9d24b3f86f99e78a4e6c6",
     "kit/instagram_caption.txt": "97f01f8f826059b2c7224d3ff19e5f3274eb7b3ebab27b3a9cd3f0630f26fb23",
     "kit/snapchat_caption.txt": "1e52db07bd1eeb37b7c3523922d8578fed8b3923e18196090490883b61dba6a6",
     "kit/tiktok_caption.txt": "97f01f8f826059b2c7224d3ff19e5f3274eb7b3ebab27b3a9cd3f0630f26fb23",
     "kit/youtube_description.txt": "614410941595c2ac5b3517375bfe37fe0d4282810f6bc6c5219c3dc7318071ca",
     "kit/youtube_title.txt": "cf7e48cafbad06b318abd224a443e115bb2e3cfd56440d2c09b3550219454a5a",
-    "reel.mp4": "dab691b09d0ce9c95272e030ba8bacb1be75c86e771993dedb7c449801bebd10"
+    "reel.mp4": "4d3183fd45995ec264e7752a2c73a7bf86a65c470403b261b7fada01e3c486c1"
   }
 }

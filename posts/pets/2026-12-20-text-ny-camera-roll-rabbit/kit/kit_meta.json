@@ -1,7 +1,7 @@
 {
   "post": "pets/2026-12-20-text-ny-camera-roll-rabbit",
   "format": "native-reel",
-  "version": "v1",
+  "version": "v2",
   "review_status": "review",
   "slot": "1",
   "slot_time": "12:00",
@@ -16,15 +16,15 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-07T11:53:39-05:00",
+  "built": "2026-12-07T12:12:44-05:00",
   "files": {
-    "kit/README.md": "0d81a0a5b62af0cdaca66bb741ad3d7d566a6fe8a23af49317ff7a829827c719",
-    "kit/index.html": "f43c68be721a6c40a261591612265c0fbe1cbf0288ee9cadb20810e30643252d",
+    "kit/README.md": "8b7b8718c3f8e8726a9323d349ebd2c7beda2e1db1a0a9d1728517363f531993",
+    "kit/index.html": "97f916a0ce0c450ffbcd985d2cbb7cb31ddbd4aac056a0346ad1b8b21b6b5f7d",
     "kit/instagram_caption.txt": "126c669c5d0eb487bbc40e657ab641b158e30a6c1cd0ea4ff35e658f362993ab",
     "kit/snapchat_caption.txt": "4658144098c73e6a993ed5fcf1abfa79bd4a1688fb8a31f1fa5f86202ea99210",
     "kit/tiktok_caption.txt": "126c669c5d0eb487bbc40e657ab641b158e30a6c1cd0ea4ff35e658f362993ab",
     "kit/youtube_description.txt": "9e9f0207d5f9ccb55b44caf5822dc8421f4b3e3f45a02cc46ace1102441d5931",
     "kit/youtube_title.txt": "2b4b23c5d209a6a931e4adddfc9406440c22aeac3d1fc75ae162465cb2cfad02",
-    "reel.mp4": "e5224d734db24fed119e886a3ae036dc1c8efa8eb22214a378d2d454f841a70b"
+    "reel.mp4": "7b5883e63837624221d0e587492f1e872546d86b7cc82905b7d28ff6bf183c1c"
   }
 }

@@ -1,7 +1,7 @@
 {
   "post": "new-city/2026-12-19-text-ny-saturday-night-from-my-window",
   "format": "native-reel",
-  "version": "v1",
+  "version": "v2",
   "review_status": "review",
   "slot": "2",
   "slot_time": "19:00",
@@ -16,15 +16,15 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-07T11:53:58-05:00",
+  "built": "2026-12-07T12:12:41-05:00",
   "files": {
-    "kit/README.md": "4a978fc55cd29ea3d419798c925008123e54dd97bf38a33d5ecb8d8972b279e4",
-    "kit/index.html": "a81b814d6ec78d96dee40296d16e2e7e8e755daf9d9b8c84179c44d6227a5409",
+    "kit/README.md": "0c6acba1ab07c0dab06ed1a6c725c218d242b43bb3a0c077ee7fed2c6ee29dd8",
+    "kit/index.html": "bf3e8a1f974b3f395ff6bef066032f927dc02cd3b83c4852cfba4de43b8e864a",
     "kit/instagram_caption.txt": "bf7919fe8a9ae557d324b36423de6e27a859c939186ca15266a063a8ffc0ba4f",
     "kit/snapchat_caption.txt": "178c13156bd97bb2a7957a24217e286f42d3b6d6ed3d7a013c5df7045a39d44f",
     "kit/tiktok_caption.txt": "820a6a35c26a9cd3c64f1ddbf1d149465dbcff91cebbe6ada4749a2e262c6b52",
     "kit/youtube_description.txt": "08bd6bcb6c7e3b9c2e93cf81fbd744f82e5ef0624255cee83cd1a1441cc05a3f",
     "kit/youtube_title.txt": "3eb59066e884a709d76e8c4902af6de1906db4dbc85b00d98d34d82ac09370c4",
-    "reel.mp4": "88e7ed9ec7d9c0ccd7068cb72eeeb4996e007aada6bcc81dfacc5d05a5956ccc"
+    "reel.mp4": "c02e1c8e34b04b94c5caea65dd5b748cf13d63e2758c2dc019f323d24923ac12"
   }
 }

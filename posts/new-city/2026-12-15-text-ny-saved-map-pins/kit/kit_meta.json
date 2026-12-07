@@ -1,7 +1,7 @@
 {
   "post": "new-city/2026-12-15-text-ny-saved-map-pins",
   "format": "native-reel",
-  "version": "v2",
+  "version": "v3",
   "review_status": "review",
   "slot": "2",
   "slot_time": "19:00",
@@ -16,15 +16,15 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-07T11:53:38-05:00",
+  "built": "2026-12-07T12:12:21-05:00",
   "files": {
-    "kit/README.md": "8b09a94f69100340411f00fc5abba59e4a60901b599d24cb47c92a1b33f6f2b4",
-    "kit/index.html": "e28767d802e5dc86028d8448338ee131949b14776769db4ec1a53492c3ee4ce0",
+    "kit/README.md": "134d7060ad700425ddb027f55b4d48c7cd9d9150eb032ca8691b432225049d1e",
+    "kit/index.html": "cf7d91b8dea6e377252c94d4a8a8023714de12d18b27dadce15d083c4c74478d",
     "kit/instagram_caption.txt": "8eb9d56346432f99beee5b612fe4e71e4e38a55633c983aa4880936513fba523",
     "kit/snapchat_caption.txt": "3bace51f431120b73e968bd575cc78ab4fd92e420123cca13d4aa9395adb1a20",
     "kit/tiktok_caption.txt": "611dcbf5979272c245f7023ae04cdd00cf8f3228b7c19a9ffa3fb670416716d7",
     "kit/youtube_description.txt": "5fadf487ea97e6e69a9e089ddcb02bf8f59e64b5fcfb18b67de20306a6bd6027",
     "kit/youtube_title.txt": "d4db346e1f283c894ec169207eab994d446c030e5cc28df5cdcbf2d0a21f6a47",
-    "reel.mp4": "cb83f842237cc7dc858970c6d76be427f014bd39822762b56b79d68d75223e43"
+    "reel.mp4": "4f1e18195cf212b356fd9d3a02728398c4d7dd60233469588983151891b812e3"
   }
 }

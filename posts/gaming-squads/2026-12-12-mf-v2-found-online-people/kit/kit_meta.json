@@ -2,7 +2,7 @@
   "post": "gaming-squads/2026-12-12-mf-v2-found-online-people",
   "format": "native-reel",
   "version": "v2",
-  "review_status": "review",
+  "review_status": "ready",
   "slot": "2",
   "slot_time": "19:00",
   "ai_imagery": true,
@@ -16,10 +16,10 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-07T10:24:07-05:00",
+  "built": "2026-12-07T10:40:10-05:00",
   "files": {
     "kit/README.md": "6cf44cf1a9d6886403e3c05205f711047e0fd67ca364ef93b572109b00efc3e4",
-    "kit/index.html": "5590d45864759d61ded417851d6f495d38b0fc631a5d5a6b9201801446c43164",
+    "kit/index.html": "87c9570e4ad00cc1aa5fdf42362fcb8995d9e1d5d468f6a1f2678ddae26133e3",
     "kit/instagram_caption.txt": "a2eac6fb1dc8735d7f808761f2301d853bbf01cd92a152c0fffa7e9a0dc1f316",
     "kit/snapchat_caption.txt": "b803ea6d6528509b542e7d146c7a0090bd946b721046aeabb868fb04a30e66b0",
     "kit/tiktok_caption.txt": "52865c5a11ec190766e04a965f4935bb758b05740a8d358c8281d3c08c462ab4",

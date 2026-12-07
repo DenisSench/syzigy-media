@@ -1236,36 +1236,6 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:approve-mf-v2-found-online-people@syzigy-media.vijostudio.com
-DTSTAMP:20261207T134817Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261211T090000
-DTEND;TZID=America/New_York:20261211T091500
-SUMMARY:Approve: Before any awkward first meeting\, I took the app route.
-DESCRIPTION:mf-v2-found-online-people is 'Approve' and is due 2026-12-12 19
- :00 ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\, I
- nstagram and Snapchat. Approve or skip it in the Commander chat (or the da
- shboard Approve button).\nKit: https://syzigy-media.vijostudio.com/posts/g
- aming-squads/2026-12-12-mf-v2-found-online-people/kit/\nDashboard: https:/
- /syzigy-media.vijostudio.com/cal-tn3d5sy2/#overview
-URL:https://syzigy-media.vijostudio.com/posts/gaming-squads/2026-12-12-mf-v
- 2-found-online-people/kit/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Approve: Before any awkward first meeting\, I took the app rout
- e. in 30 min
-TRIGGER:-PT30M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Approve: Before any awkward first meeting\, I took the app rout
- e. in 5 min
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:text-ny-margin-notes@syzigy-media.vijostudio.com
 DTSTAMP:20261207T134817Z
 SEQUENCE:1
@@ -1414,39 +1384,39 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mf-v2-found-online-people@syzigy-media.vijostudio.com
-DTSTAMP:20261207T134817Z
-SEQUENCE:0
+DTSTAMP:20261207T154010Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20261212T190000
 DTEND;TZID=America/New_York:20261212T191500
-SUMMARY:[Needs you] Before any awkward first meeting\, I took the app route
+SUMMARY:[Scheduled] Before any awkward first meeting\, I took the app route
  . [TT/IG/SC/YT]
-DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
- TikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then pub
- lish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat: h
- and-post the Reel to Spotlight. 1) Download the 9:16 reel to your phone. 2
- ) Open Snapchat as @syzigyapp\, swipe up from the camera to open Memories\
- , then the Camera Roll tab\, and pick the video. 3) Tap Send To\, choose S
- potlight\, paste the caption and hashtags\, then Post. Or on a computer: m
- y.snapchat.com > Upload to Spotlight. Vertical video\, 60s or less. Captio
- n is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel from the ki
- t. Title and description are in the kit's YouTube Shorts section when Ella
-  has written a ### YouTube block\; otherwise copy is pending.\n\nKit: http
- s://syzigy-media.vijostudio.com/posts/gaming-squads/2026-12-12-mf-v2-found
- -online-people/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn
- 3d5sy2/#overview
+DESCRIPTION:Status: Scheduled\nPlatforms: TikTok+Instagram+Snapchat+YouTube
+ \nTikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then p
+ ublish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat:
+  hand-post the Reel to Spotlight. 1) Download the 9:16 reel to your phone.
+  2) Open Snapchat as @syzigyapp\, swipe up from the camera to open Memorie
+ s\, then the Camera Roll tab\, and pick the video. 3) Tap Send To\, choose
+  Spotlight\, paste the caption and hashtags\, then Post. Or on a computer:
+  my.snapchat.com > Upload to Spotlight. Vertical video\, 60s or less. Capt
+ ion is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel from the 
+ kit. Title and description are in the kit's YouTube Shorts section when El
+ la has written a ### YouTube block\; otherwise copy is pending.\n\nKit: ht
+ tps://syzigy-media.vijostudio.com/posts/gaming-squads/2026-12-12-mf-v2-fou
+ nd-online-people/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-
+ tn3d5sy2/#overview
 URL:https://syzigy-media.vijostudio.com/posts/gaming-squads/2026-12-12-mf-v
  2-found-online-people/kit/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] Before any awkward first meeting\, I took the app r
+DESCRIPTION:[Scheduled] Before any awkward first meeting\, I took the app r
  oute. [TT/IG/SC/YT] in 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] Before any awkward first meeting\, I took the app r
+DESCRIPTION:[Scheduled] Before any awkward first meeting\, I took the app r
  oute. [TT/IG/SC/YT] in 5 min
 TRIGGER:-PT5M
 END:VALARM

@@ -1,7 +1,7 @@
 {
   "post": "pets/2026-12-15-text-ny-cat-tree-before-couch",
   "format": "native-reel",
-  "version": "v1",
+  "version": "v2",
   "review_status": "review",
   "slot": "1",
   "slot_time": "12:00",
@@ -16,15 +16,15 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-07T11:27:59-05:00",
+  "built": "2026-12-07T11:32:38-05:00",
   "files": {
-    "kit/README.md": "879a53c659c07579de927b8ddc366e5073f9bf1616d6432e710e8a50dc4f8c56",
-    "kit/index.html": "e54a04dc404b4cab8e7a470cb0dbceae708ea25d5d3cb9ee31c3906691fb08bd",
+    "kit/README.md": "142ea7e6f3fb7dd7f163e190fdc457e0ae2a74b5bfa0896c55c05d6394f31047",
+    "kit/index.html": "6397f8d1e955a7b527f37aa023c75a41716156f385a38f97828d15adfbe06770",
     "kit/instagram_caption.txt": "d19b228de442967dbc550c977934ff584e823f020d47966eca79197e52dd91b4",
     "kit/snapchat_caption.txt": "628c2a43cc41a8ccaa3bcc3e59f9b34baaa97bb8466933adecfa2439127156ef",
     "kit/tiktok_caption.txt": "d19b228de442967dbc550c977934ff584e823f020d47966eca79197e52dd91b4",
     "kit/youtube_description.txt": "872049569f3b41d14db7b05efe0dc94c3403ca6c7894e4107dd9f40289c163ae",
     "kit/youtube_title.txt": "2616d2a0de1449d1b90cd7c4bae28dfc669daf347ea367dbdf3b379b5acf4624",
-    "reel.mp4": "73f194be58454eb3d892981f8456d44fa1d4adcb45cbc1ef28ab712c39ac6ce0"
+    "reel.mp4": "a1f6d69a4457b384f3d002d187e2b887c5e200b048a8dabacf96f6a4de453542"
   }
 }

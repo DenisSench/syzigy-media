@@ -1,7 +1,7 @@
 {
   "post": "gaming-squads/2026-12-17-text-ny-patch-notes-out-loud",
   "format": "native-reel",
-  "version": "v1",
+  "version": "v2",
   "review_status": "review",
   "slot": "2",
   "slot_time": "19:00",
@@ -16,15 +16,15 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-07T11:28:28-05:00",
+  "built": "2026-12-07T11:33:03-05:00",
   "files": {
-    "kit/README.md": "a3e18f4942b9cabc3e791480afcb73490df114e91ceb33aed98931aaa7a35245",
-    "kit/index.html": "4594b32d4bf2a357c500e8814dfca941254adafbed53e58415fc79561e8e4a51",
+    "kit/README.md": "d51cc99fb26184ad0d3da7042473a8e5c276064e2d4b6826198be0670b8682ad",
+    "kit/index.html": "ff1f069384fe5ce7d4d1449db47da988ace61bb520f1c840a906b24588d9b402",
     "kit/instagram_caption.txt": "1babba68cccbf23bf9e0353b3e45040a443991defa6ac8921e67a06d49b25c3f",
     "kit/snapchat_caption.txt": "de01ffb036db40c438e532900b0709d4fe014053c9df8a4e8cea99bf395a87dd",
     "kit/tiktok_caption.txt": "964f251235bea726fd19307d61e4539c4e2417db61d6dc198ceb79e057f0b993",
     "kit/youtube_description.txt": "078d416722904cf56e42e68c42ae9cbe2087fd735c76b09c973953ff5a4f8ef6",
     "kit/youtube_title.txt": "0e6929c87558920268679d38b16e8a94aef05a8ef13705642cc830b879337e40",
-    "reel.mp4": "db43e83f072a721fec5ad0559d2e78f639f15c059fd502142b912b04e44d760d"
+    "reel.mp4": "395bc01f6a74bd10763f084a3d12afd9e4198f9cecf990e94bfc5aedada13a41"
   }
 }

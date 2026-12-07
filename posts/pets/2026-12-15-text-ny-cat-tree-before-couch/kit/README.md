@@ -1,8 +1,8 @@
 # Kit: 2026-12-15-text-ny-cat-tree-before-couch
 
-Approval: Download reel.mp4 (9:16, 18.0 MB)
+Approval: Download reel.mp4 (9:16, 16.4 MB)
 Slot: Fri Dec 18, 12:00 PM ET
-Source: posts/pets/2026-12-15-text-ny-cat-tree-before-couch/v1
+Source: posts/pets/2026-12-15-text-ny-cat-tree-before-couch/v2
 Placeholders: none
 
 ## TikTok caption

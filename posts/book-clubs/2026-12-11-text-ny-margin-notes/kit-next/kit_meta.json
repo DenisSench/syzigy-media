@@ -1,0 +1,37 @@
+{
+  "post": "book-clubs/2026-12-11-text-ny-margin-notes",
+  "format": "native-reel",
+  "version": "v6",
+  "review_status": "review-staged",
+  "slot": "1",
+  "slot_time": "12:00",
+  "ai_imagery": true,
+  "snapchat": {
+    "caption_source": "post.md",
+    "reel_seconds": 29.2,
+    "over_60s": false
+  },
+  "youtube": {
+    "copy_source": "post.md",
+    "pending": false
+  },
+  "placeholders": [],
+  "built": "2026-12-07T11:53:36-05:00",
+  "files": {
+    "kit/README.md": "c5af2d0006ec9c889c84252253e00ace3c50559a85a3785481fc36475b590ee2",
+    "kit/index.html": "8c2f4e4d55380945fa92c022d775f2d05c5a01536fb41db84eda7a8b9c7cbded",
+    "kit/instagram_caption.txt": "7921d1704216359fa7d684652e8efe1824ee18d382e6f3fe1f2f703305963ae5",
+    "kit/snapchat_caption.txt": "1280ea11d8cc49ef2864b8b163a4772bdbf9d05d9f6893ca2f4fa7c39e55e321",
+    "kit/tiktok_caption.txt": "6df8766002669068690f65b9ba5ab364f6e8a3f5a269b9dfc2b565b3fabbf37d",
+    "kit/youtube_description.txt": "240cf4f5311f08e6aa48d84531f316e12334599d9bc1cdd6f601594fea721f0e",
+    "kit/youtube_title.txt": "c8556289ac3303dacb35be8f22636a3ae9e8cd8c224141d917f1cd2a12cce972",
+    "reel.mp4": "ece54337e5363e97a4434e0305497a053de63bc4074a02fa1f6cadb57fc028b9",
+    "reel-next.mp4": "a80aab5b208b6916d95895d87684493b9decb92f39a2ea59e91282dc0a269d1f"
+  },
+  "staged_phone_raise": {
+    "fill_pct": "47.6",
+    "reel_md5": "e2428bf4e62e7263f8fb5e411605deb1",
+    "live_reel_md5_8": "ece54337",
+    "note": "Dec 7 2026, only the phone offset (and cream screen extension) changed; live kit untouched"
+  }
+}

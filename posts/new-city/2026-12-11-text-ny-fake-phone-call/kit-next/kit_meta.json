@@ -1,0 +1,37 @@
+{
+  "post": "new-city/2026-12-11-text-ny-fake-phone-call",
+  "format": "native-reel",
+  "version": "v4",
+  "review_status": "review-staged",
+  "slot": "2",
+  "slot_time": "19:00",
+  "ai_imagery": true,
+  "snapchat": {
+    "caption_source": "post.md",
+    "reel_seconds": 25.6,
+    "over_60s": false
+  },
+  "youtube": {
+    "copy_source": "post.md",
+    "pending": false
+  },
+  "placeholders": [],
+  "built": "2026-12-07T11:53:36-05:00",
+  "files": {
+    "kit/README.md": "eeeec70cf3948be5665ba91d43c0ea4de7b0e1d09685b47bc9f3051b645df0ae",
+    "kit/index.html": "af9bd38efbc6983f9ea83f15c52566d105052db334c7dab78b44279c7459afc4",
+    "kit/instagram_caption.txt": "f383c2582bff8121d143803113d466f9cb7df61682084f3bfdc47b3336f80547",
+    "kit/snapchat_caption.txt": "5e436264973c8c012323b1a7d27295f2e3e9f3e53bdedf3430c4f4b53b7c6f16",
+    "kit/tiktok_caption.txt": "2b8df6f8fda99c1f01524ca9313471bd613593594a5dca9b1934a20780d3df87",
+    "kit/youtube_description.txt": "2f985cea4b5a3ce93b8e73e1b2d87aca905c3bf5f62951248459e347ed12d1c8",
+    "kit/youtube_title.txt": "44f8b56a3723e22372659bbd374bfefe38372a31161d36895d766224d62d0d54",
+    "reel.mp4": "497f583c74fb72409b7de70e0ac515b1ba22a325b191ab5a8775ec5a5fe29a2c",
+    "reel-next.mp4": "4bcc828bd584855ec4d97bdd29044646737a491e7b29def78932c0c2567e69ed"
+  },
+  "staged_phone_raise": {
+    "fill_pct": "47.0",
+    "reel_md5": "26022db6799a8ec07a0d423bdb49c3dd",
+    "live_reel_md5_8": "497f583c",
+    "note": "Dec 7 2026, only the phone offset (and cream screen extension) changed; live kit untouched"
+  }
+}

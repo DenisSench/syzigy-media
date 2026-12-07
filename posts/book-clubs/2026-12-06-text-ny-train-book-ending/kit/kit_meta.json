@@ -16,15 +16,23 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-07T11:53:57-05:00",
+  "built": "2026-12-07T12:18:20-05:00",
   "files": {
     "kit/README.md": "f5cf2b7635023bea43a100e84b10a0da45eb72c2dd113898e0bad038978b3227",
-    "kit/index.html": "12f22075bda8973bf793f480469b07da58a51cb29e32244a9da96ad95cd3feba",
+    "kit/index.html": "b10a323cf598f472f1c774539a87cd693cb2d0aceb28ff7dcafd52b3d8e6e53d",
     "kit/instagram_caption.txt": "d6323f77a85a82936fc78b67720e1ff7dc8e7d5c84311e0dd089f2c37247bb39",
     "kit/snapchat_caption.txt": "e7df47a9420db8686896d67c4f98d86aa092ff7f8403f743bd6312588e5871a6",
     "kit/tiktok_caption.txt": "ae3dbeb956d3e5cefa50fabe5f2cc6492bff8c7aac424328b72cbef1016de220",
     "kit/youtube_description.txt": "e8d5e7c3900ff632d4c61d188a8dfc732b4d4c68012b1838f70fb6f7e135e75a",
     "kit/youtube_title.txt": "0b58aed5863790c153e57e45dadae89289c2f2a95eb969b35aa9af8bf256eece",
+    "kit-next/README.md": "f5cf2b7635023bea43a100e84b10a0da45eb72c2dd113898e0bad038978b3227",
+    "kit-next/index.html": "640759dfb2155b364dc3383690cd662fd3e4c0bef776cc2773bf8c84343f6ef9",
+    "kit-next/instagram_caption.txt": "d6323f77a85a82936fc78b67720e1ff7dc8e7d5c84311e0dd089f2c37247bb39",
+    "kit-next/snapchat_caption.txt": "e7df47a9420db8686896d67c4f98d86aa092ff7f8403f743bd6312588e5871a6",
+    "kit-next/tiktok_caption.txt": "ae3dbeb956d3e5cefa50fabe5f2cc6492bff8c7aac424328b72cbef1016de220",
+    "kit-next/youtube_description.txt": "e8d5e7c3900ff632d4c61d188a8dfc732b4d4c68012b1838f70fb6f7e135e75a",
+    "kit-next/youtube_title.txt": "0b58aed5863790c153e57e45dadae89289c2f2a95eb969b35aa9af8bf256eece",
+    "reel-next.mp4": "faaf6e335e54c1438a5c34d0d97cdacbd11a26dc7b040b83620424f720ac686e",
     "reel.mp4": "f968190ca5ffe46a36e53a269f084145d5f8b6e30c5ba0a9891c5b78fcbf6e42"
   }
 }

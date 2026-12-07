@@ -1,8 +1,8 @@
 # Kit: 2026-12-14-mf-v3-open-on-app-screen
 
-Approval: Download reel.mp4 (9:16, 17.0 MB)
+Approval: Download reel.mp4 (9:16, 16.7 MB)
 Slot: Mon Dec 14, 12:00 PM ET
-Source: posts/new-city/2026-12-14-mf-v3-open-on-app-screen/v1
+Source: posts/new-city/2026-12-14-mf-v3-open-on-app-screen/v2
 Placeholders: none
 
 ## TikTok caption

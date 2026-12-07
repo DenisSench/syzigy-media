@@ -1,0 +1,30 @@
+{
+  "post": "gaming-squads/2026-12-19-text-ny-cozy-farm-stranger",
+  "format": "native-reel",
+  "version": "v1",
+  "review_status": "review",
+  "slot": "1",
+  "slot_time": "12:00",
+  "ai_imagery": true,
+  "snapchat": {
+    "caption_source": "post.md",
+    "reel_seconds": 29.5,
+    "over_60s": false
+  },
+  "youtube": {
+    "copy_source": "post.md",
+    "pending": false
+  },
+  "placeholders": [],
+  "built": "2026-12-07T11:02:35-05:00",
+  "files": {
+    "kit/README.md": "dbd551b84560fa12c10a785a685be207cdca59bff6342e27a72ccbef1a0ab1cd",
+    "kit/index.html": "3ccfeb1be1c27627b60c3047c012c9459717f3dd591b474a4c7921bac84e0378",
+    "kit/instagram_caption.txt": "207827e6c90b81fd27b2f76644a0cfca769663c948565574f1cd652395422995",
+    "kit/snapchat_caption.txt": "7f465e309ae4b1852f6927c0f61966bea7ec451c22a533de8d4fab4dbb23fc2a",
+    "kit/tiktok_caption.txt": "31e6e295a6475552eaa29f8edf0d9a4584ea75330051a800e8cb033a6d39c79a",
+    "kit/youtube_description.txt": "4ebf9d9fad2736f3f7a9096a4d843e67883d1a12fdc685412665fccffd599eab",
+    "kit/youtube_title.txt": "aaf306eb4a3ebfb8bd50e06cc5f4514aede173e9e9cf1f7807e173c668676ea4",
+    "reel.mp4": "c282039fb92ed9c70d5f6a76dfb3dd77f72efb7b008edfd16968a3a4d8482269"
+  }
+}

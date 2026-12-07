@@ -1,7 +1,7 @@
 # Kit: 2026-12-10-text-ny-recipe-serves-four
 
 Approval: Download reel.mp4 (9:16, 18.7 MB)
-Slot: Thu Dec 10, 12:00 PM ET
+Slot: Sun Dec 13, 12:00 PM ET
 Source: posts/new-city/2026-12-10-text-ny-recipe-serves-four/v3
 Placeholders: none
 

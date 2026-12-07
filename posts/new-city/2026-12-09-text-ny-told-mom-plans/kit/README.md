@@ -1,7 +1,7 @@
 # Kit: 2026-12-09-text-ny-told-mom-plans
 
 Approval: Download reel.mp4 (9:16, 29.4 MB)
-Slot: Wed Dec 9, 7:00 PM ET
+Slot: Sat Dec 12, 7:00 PM ET
 Source: posts/new-city/2026-12-09-text-ny-told-mom-plans/v5
 Placeholders: none
 

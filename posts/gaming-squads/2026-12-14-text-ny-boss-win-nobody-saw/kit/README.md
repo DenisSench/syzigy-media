@@ -1,7 +1,7 @@
 # Kit: 2026-12-14-text-ny-boss-win-nobody-saw
 
 Approval: Download reel.mp4 (9:16, 19.8 MB)
-Slot: Mon Dec 14, 7:00 PM ET
+Slot: Thu Dec 17, 7:00 PM ET
 Source: posts/gaming-squads/2026-12-14-text-ny-boss-win-nobody-saw/v2
 Placeholders: none
 

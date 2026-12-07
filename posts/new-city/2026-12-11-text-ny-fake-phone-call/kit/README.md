@@ -1,7 +1,7 @@
 # Kit: 2026-12-11-text-ny-fake-phone-call
 
 Approval: Download reel.mp4 (9:16, 14.7 MB)
-Slot: Fri Dec 11, 7:00 PM ET
+Slot: Mon Dec 14, 7:00 PM ET
 Source: posts/new-city/2026-12-11-text-ny-fake-phone-call/v4
 Placeholders: none
 

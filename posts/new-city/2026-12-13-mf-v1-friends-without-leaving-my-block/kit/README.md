@@ -1,7 +1,7 @@
 # Kit: 2026-12-13-mf-v1-friends-without-leaving-my-block
 
 Approval: Download reel.mp4 (9:16, 29.0 MB)
-Slot: Sun Dec 13, 7:00 PM ET
+Slot: Wed Dec 16, 7:00 PM ET
 Source: posts/new-city/2026-12-13-mf-v1-friends-without-leaving-my-block/v3
 Placeholders: none
 

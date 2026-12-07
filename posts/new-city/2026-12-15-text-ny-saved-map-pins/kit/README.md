@@ -1,8 +1,8 @@
 # Kit: 2026-12-15-text-ny-saved-map-pins
 
-Approval: Download reel.mp4 (9:16, 18.4 MB)
-Slot: Tue Dec 15, 7:00 PM ET
-Source: posts/new-city/2026-12-15-text-ny-saved-map-pins/v1
+Approval: Download reel.mp4 (9:16, 20.6 MB)
+Slot: Fri Dec 18, 7:00 PM ET
+Source: posts/new-city/2026-12-15-text-ny-saved-map-pins/v2
 Placeholders: none
 
 ## TikTok caption

@@ -692,12 +692,41 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:text-ny-coffee-shops-latte@syzigy-media.vijostudio.com
-DTSTAMP:20261207T161705Z
+UID:approve-text-ny-coffee-shops-latte@syzigy-media.vijostudio.com
+DTSTAMP:20261207T163705Z
 SEQUENCE:1
+DTSTART;TZID=America/New_York:20261207T090000
+DTEND;TZID=America/New_York:20261207T091500
+SUMMARY:Approve: I know every coffee shop on my street.
+DESCRIPTION:text-ny-coffee-shops-latte is 'Approve' and is due 2026-12-08 1
+ 2:00 ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\, 
+ Instagram and Snapchat. Approve or skip it in the Commander chat (or the d
+ ashboard Approve button).\nKit: https://syzigy-media.vijostudio.com/posts/
+ new-city/2026-12-04-text-ny-coffee-shops-latte/kit/\nDashboard: https://sy
+ zigy-media.vijostudio.com/cal-tn3d5sy2/#overview
+URL:https://syzigy-media.vijostudio.com/posts/new-city/2026-12-04-text-ny-c
+ offee-shops-latte/kit/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Approve: I know every coffee shop on my street. in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Approve: I know every coffee shop on my street. in 5 min
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:text-ny-dog-walk-before-noon@syzigy-media.vijostudio.com
+DTSTAMP:20261207T163705Z
+SEQUENCE:2
 DTSTART;TZID=America/New_York:20261207T120000
 DTEND;TZID=America/New_York:20261207T121500
-SUMMARY:[Scheduled] I know every coffee shop on my street. [TT/IG/SC/YT]
+SUMMARY:[Scheduled] The only thing I say out loud before noon is his name. 
+ [TT/IG/SC/YT]
 DESCRIPTION:Status: Scheduled\nPlatforms: TikTok+Instagram+Snapchat+YouTube
  \nTikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then p
  ublish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat:
@@ -709,23 +738,23 @@ DESCRIPTION:Status: Scheduled\nPlatforms: TikTok+Instagram+Snapchat+YouTube
  ion is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel from the 
  kit. Title and description are in the kit's YouTube Shorts section when El
  la has written a ### YouTube block\; otherwise copy is pending.\n\nKit: ht
- tps://syzigy-media.vijostudio.com/posts/new-city/2026-12-04-text-ny-coffee
- -shops-latte/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn3d
- 5sy2/#overview
-URL:https://syzigy-media.vijostudio.com/posts/new-city/2026-12-04-text-ny-c
- offee-shops-latte/kit/
+ tps://syzigy-media.vijostudio.com/posts/pets/2026-12-05-text-ny-dog-walk-b
+ efore-noon/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn3d5s
+ y2/#overview
+URL:https://syzigy-media.vijostudio.com/posts/pets/2026-12-05-text-ny-dog-w
+ alk-before-noon/kit/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Scheduled] I know every coffee shop on my street. [TT/IG/SC/YT
- ] in 30 min
+DESCRIPTION:[Scheduled] The only thing I say out loud before noon is his na
+ me. [TT/IG/SC/YT] in 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Scheduled] I know every coffee shop on my street. [TT/IG/SC/YT
- ] in 5 min
+DESCRIPTION:[Scheduled] The only thing I say out loud before noon is his na
+ me. [TT/IG/SC/YT] in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
@@ -769,41 +798,40 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:text-ny-dog-walk-before-noon@syzigy-media.vijostudio.com
-DTSTAMP:20261207T161705Z
-SEQUENCE:1
+UID:text-ny-coffee-shops-latte@syzigy-media.vijostudio.com
+DTSTAMP:20261207T163705Z
+SEQUENCE:2
 DTSTART;TZID=America/New_York:20261208T120000
 DTEND;TZID=America/New_York:20261208T121500
-SUMMARY:[Scheduled] The only thing I say out loud before noon is his name. 
- [TT/IG/SC/YT]
-DESCRIPTION:Status: Scheduled\nPlatforms: TikTok+Instagram+Snapchat+YouTube
- \nTikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then p
- ublish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat:
-  hand-post the Reel to Spotlight. 1) Download the 9:16 reel to your phone.
-  2) Open Snapchat as @syzigyapp\, swipe up from the camera to open Memorie
- s\, then the Camera Roll tab\, and pick the video. 3) Tap Send To\, choose
-  Spotlight\, paste the caption and hashtags\, then Post. Or on a computer:
-  my.snapchat.com > Upload to Spotlight. Vertical video\, 60s or less. Capt
- ion is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel from the 
- kit. Title and description are in the kit's YouTube Shorts section when El
- la has written a ### YouTube block\; otherwise copy is pending.\n\nKit: ht
- tps://syzigy-media.vijostudio.com/posts/pets/2026-12-05-text-ny-dog-walk-b
- efore-noon/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn3d5s
+SUMMARY:[Needs you] I know every coffee shop on my street. [TT/IG/SC/YT]
+DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
+ TikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then pub
+ lish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat: h
+ and-post the Reel to Spotlight. 1) Download the 9:16 reel to your phone. 2
+ ) Open Snapchat as @syzigyapp\, swipe up from the camera to open Memories\
+ , then the Camera Roll tab\, and pick the video. 3) Tap Send To\, choose S
+ potlight\, paste the caption and hashtags\, then Post. Or on a computer: m
+ y.snapchat.com > Upload to Spotlight. Vertical video\, 60s or less. Captio
+ n is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel from the ki
+ t. Title and description are in the kit's YouTube Shorts section when Ella
+  has written a ### YouTube block\; otherwise copy is pending.\n\nKit: http
+ s://syzigy-media.vijostudio.com/posts/new-city/2026-12-04-text-ny-coffee-s
+ hops-latte/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn3d5s
  y2/#overview
-URL:https://syzigy-media.vijostudio.com/posts/pets/2026-12-05-text-ny-dog-w
- alk-before-noon/kit/
+URL:https://syzigy-media.vijostudio.com/posts/new-city/2026-12-04-text-ny-c
+ offee-shops-latte/kit/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Scheduled] The only thing I say out loud before noon is his na
- me. [TT/IG/SC/YT] in 30 min
+DESCRIPTION:[Needs you] I know every coffee shop on my street. [TT/IG/SC/YT
+ ] in 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Scheduled] The only thing I say out loud before noon is his na
- me. [TT/IG/SC/YT] in 5 min
+DESCRIPTION:[Needs you] I know every coffee shop on my street. [TT/IG/SC/YT
+ ] in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
@@ -1470,39 +1498,39 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mf-v3-open-on-app-screen@syzigy-media.vijostudio.com
-DTSTAMP:20261207T161705Z
-SEQUENCE:2
+DTSTAMP:20261207T163603Z
+SEQUENCE:3
 DTSTART;TZID=America/New_York:20261217T120000
 DTEND;TZID=America/New_York:20261217T121500
-SUMMARY:[Needs you] This is how I started meeting people my first week. [TT
+SUMMARY:[Scheduled] This is how I started meeting people my first week. [TT
  /IG/SC/YT]
-DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
- TikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then pub
- lish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat: h
- and-post the Reel to Spotlight. 1) Download the 9:16 reel to your phone. 2
- ) Open Snapchat as @syzigyapp\, swipe up from the camera to open Memories\
- , then the Camera Roll tab\, and pick the video. 3) Tap Send To\, choose S
- potlight\, paste the caption and hashtags\, then Post. Or on a computer: m
- y.snapchat.com > Upload to Spotlight. Vertical video\, 60s or less. Captio
- n is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel from the ki
- t. Title and description are in the kit's YouTube Shorts section when Ella
-  has written a ### YouTube block\; otherwise copy is pending.\n\nKit: http
- s://syzigy-media.vijostudio.com/posts/new-city/2026-12-14-mf-v3-open-on-ap
- p-screen/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn3d5sy2
- /#overview
+DESCRIPTION:Status: Scheduled\nPlatforms: TikTok+Instagram+Snapchat+YouTube
+ \nTikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then p
+ ublish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat:
+  hand-post the Reel to Spotlight. 1) Download the 9:16 reel to your phone.
+  2) Open Snapchat as @syzigyapp\, swipe up from the camera to open Memorie
+ s\, then the Camera Roll tab\, and pick the video. 3) Tap Send To\, choose
+  Spotlight\, paste the caption and hashtags\, then Post. Or on a computer:
+  my.snapchat.com > Upload to Spotlight. Vertical video\, 60s or less. Capt
+ ion is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel from the 
+ kit. Title and description are in the kit's YouTube Shorts section when El
+ la has written a ### YouTube block\; otherwise copy is pending.\n\nKit: ht
+ tps://syzigy-media.vijostudio.com/posts/new-city/2026-12-14-mf-v3-open-on-
+ app-screen/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn3d5s
+ y2/#overview
 URL:https://syzigy-media.vijostudio.com/posts/new-city/2026-12-14-mf-v3-ope
  n-on-app-screen/kit/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] This is how I started meeting people my first week.
+DESCRIPTION:[Scheduled] This is how I started meeting people my first week.
   [TT/IG/SC/YT] in 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] This is how I started meeting people my first week.
+DESCRIPTION:[Scheduled] This is how I started meeting people my first week.
   [TT/IG/SC/YT] in 5 min
 TRIGGER:-PT5M
 END:VALARM

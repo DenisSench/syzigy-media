@@ -1,7 +1,7 @@
 # Kit: 2026-12-05-text-ny-dog-walk-before-noon
 
 Approval: Download reel.mp4 (9:16, 35.0 MB)
-Slot: Tue Dec 8, 12:00 PM ET
+Slot: Mon Dec 7, 12:00 PM ET
 Source: posts/pets/2026-12-05-text-ny-dog-walk-before-noon/v3
 Placeholders: none
 

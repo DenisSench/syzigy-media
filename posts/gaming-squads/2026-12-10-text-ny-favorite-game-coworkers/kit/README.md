@@ -1,8 +1,8 @@
 # Kit: 2026-12-10-text-ny-favorite-game-coworkers
 
-Approval: Download reel.mp4 (9:16, 15.5 MB)
+Approval: Download reel.mp4 (9:16, 16.2 MB)
 Slot: Thu Dec 10, 7:00 PM ET
-Source: posts/gaming-squads/2026-12-10-text-ny-favorite-game-coworkers/v3
+Source: posts/gaming-squads/2026-12-10-text-ny-favorite-game-coworkers/v4
 Placeholders: none
 
 ## TikTok caption

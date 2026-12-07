@@ -1,0 +1,37 @@
+{
+  "post": "gaming-squads/2026-12-10-text-ny-favorite-game-coworkers",
+  "format": "native-reel",
+  "version": "v4",
+  "review_status": "review-staged",
+  "slot": "2",
+  "slot_time": "19:00",
+  "ai_imagery": true,
+  "snapchat": {
+    "caption_source": "post.md",
+    "reel_seconds": 25.6,
+    "over_60s": false
+  },
+  "youtube": {
+    "copy_source": "post.md",
+    "pending": false
+  },
+  "placeholders": [],
+  "built": "2026-12-07T12:27:23-05:00",
+  "files": {
+    "kit/README.md": "ea7d64814cd317bea81df02c6bf8666d98e0db732dc5f3975c8cc2c18d8c704a",
+    "kit/index.html": "e7c68af52e094e74f974b1d153f81ea327b229f1b08e66ec9c76d51c6ccb1cdb",
+    "kit/instagram_caption.txt": "71ba9df5a69988a5e26c707e92e0866773adf61dc204e041b704f3fbc13107c0",
+    "kit/snapchat_caption.txt": "eb2cdbc1888180bdc6b9c5c783d5ff0e2bc029626b268ac202d317348f468f3c",
+    "kit/tiktok_caption.txt": "71ba9df5a69988a5e26c707e92e0866773adf61dc204e041b704f3fbc13107c0",
+    "kit/youtube_description.txt": "6885e8bc787aad701c39cf6918186debbf8806c5d6fc1a5d79e1db06cd8563e2",
+    "kit/youtube_title.txt": "276e59718eb9ce16f20ad653ec5057ef176fd3b7fd553a5407a943fb9550d4ce",
+    "reel.mp4": "379b24aa05776f21cf727c5d39583b261afa4e15a8854687c0258e6d12559c03",
+    "reel-next.mp4": "e232f4137ceef4baddad3cb308122bc5e2f605b78de88f41f65875247c88f0e0"
+  },
+  "staged_phone_raise": {
+    "fill_pct": "52.5",
+    "reel_md5": "2bd612aac05c868d268f5825da4cc315",
+    "live_reel_md5_8": "379b24aa",
+    "note": "Dec 7 2026, only the phone offset (and cream screen extension) changed; live kit untouched"
+  }
+}

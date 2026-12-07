@@ -1,0 +1,37 @@
+{
+  "post": "new-city/2026-12-09-text-ny-told-mom-plans",
+  "format": "native-reel",
+  "version": "v5",
+  "review_status": "review-staged",
+  "slot": "2",
+  "slot_time": "19:00",
+  "ai_imagery": true,
+  "snapchat": {
+    "caption_source": "post.md",
+    "reel_seconds": 29.2,
+    "over_60s": false
+  },
+  "youtube": {
+    "copy_source": "post.md",
+    "pending": false
+  },
+  "placeholders": [],
+  "built": "2026-12-07T12:27:20-05:00",
+  "files": {
+    "kit/README.md": "092a1e0a25ca01828db8b55a63c6ac08c6f82769992a3ff449027abdcae2946c",
+    "kit/index.html": "c4e1a643415462ca6889d26c4dbf7002fe5ffdedd2eca59057538155ada657d3",
+    "kit/instagram_caption.txt": "755410c66b22db6c21b9be8e7f0f717d79a5efae4101acf3bc16781a9135433a",
+    "kit/snapchat_caption.txt": "d9265994086149ed28a99cd3d2b72d9354ab4671950ba2a0df197620101bcc9e",
+    "kit/tiktok_caption.txt": "755410c66b22db6c21b9be8e7f0f717d79a5efae4101acf3bc16781a9135433a",
+    "kit/youtube_description.txt": "9de7891f2b4b98f6262d0b1b603fc75f270007aa686daf6534aa004e3b46e968",
+    "kit/youtube_title.txt": "2fa3342250c1555261536d1d3f75db2b9e887cd962be295a1278cfe73614bbce",
+    "reel.mp4": "e1d608097a901e4dacf7cdc746894448431669783c3828269cccf66fdb3041a8",
+    "reel-next.mp4": "7f21b247b6a537caba377ca2eb4794b3d3fa1ee9c4890b9d4b351646c31370b2"
+  },
+  "staged_phone_raise": {
+    "fill_pct": "48.0",
+    "reel_md5": "c8b9205d537b4dd045e0427213d51c4a",
+    "live_reel_md5_8": "e1d60809",
+    "note": "Dec 7 2026, only the phone offset (and cream screen extension) changed; live kit untouched"
+  }
+}

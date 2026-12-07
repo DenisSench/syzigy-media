@@ -1,0 +1,44 @@
+{
+  "post": "gaming-squads/2026-12-07-text-ny-co-op-partner",
+  "format": "native-reel",
+  "version": "v3",
+  "review_status": "review-staged",
+  "slot": "2",
+  "slot_time": "19:00",
+  "ai_imagery": true,
+  "snapchat": {
+    "caption_source": "post.md",
+    "reel_seconds": 29.2,
+    "over_60s": false
+  },
+  "youtube": {
+    "copy_source": "post.md",
+    "pending": false
+  },
+  "placeholders": [],
+  "built": "2026-12-07T12:18:21-05:00",
+  "files": {
+    "kit/README.md": "7e6a810dd66bd68fb67e7290c980bad21503319210c4fbf2cac78c2f5ab0f62d",
+    "kit/index.html": "81098a087acd3a469edadbb66e856416802f01f684bde4b093038c0778f58507",
+    "kit/instagram_caption.txt": "8e92d0badb59cc50f69fee12060806ab115604fe7fafcffecc97724499703847",
+    "kit/snapchat_caption.txt": "b65f322e0b530909c8bc36daeda02a8f73e7dc0be50436000a23cafb20189040",
+    "kit/tiktok_caption.txt": "8e92d0badb59cc50f69fee12060806ab115604fe7fafcffecc97724499703847",
+    "kit/youtube_description.txt": "1b498ef7ee801fc82200b56b367b6ce33498c34e668b76e9e17c459207f425c0",
+    "kit/youtube_title.txt": "94ff3ab5cbb7d7f735bdb7ebf17dd6e8133caf66f94939d3393c78f732a21ff5",
+    "kit-next/README.md": "7e6a810dd66bd68fb67e7290c980bad21503319210c4fbf2cac78c2f5ab0f62d",
+    "kit-next/index.html": "ba3afad184e22ab86ee5f1fc53296888855bb03dfb7ebb1ac6de0f918c2c9eb3",
+    "kit-next/instagram_caption.txt": "8e92d0badb59cc50f69fee12060806ab115604fe7fafcffecc97724499703847",
+    "kit-next/snapchat_caption.txt": "b65f322e0b530909c8bc36daeda02a8f73e7dc0be50436000a23cafb20189040",
+    "kit-next/tiktok_caption.txt": "8e92d0badb59cc50f69fee12060806ab115604fe7fafcffecc97724499703847",
+    "kit-next/youtube_description.txt": "1b498ef7ee801fc82200b56b367b6ce33498c34e668b76e9e17c459207f425c0",
+    "kit-next/youtube_title.txt": "94ff3ab5cbb7d7f735bdb7ebf17dd6e8133caf66f94939d3393c78f732a21ff5",
+    "reel-next.mp4": "dbba345476384b0dbd875add7cbbbba89ca5e0441652e145c6a6592300d1cdd0",
+    "reel.mp4": "cd752e4ee2a8675627734dfbacf0fd938ec9b748db5a63a9b9fd123b2a849e3c"
+  },
+  "staged_phone_raise": {
+    "fill_pct": "52.3",
+    "reel_md5": "33a2edc0ac3ba5d844118b7a9b81c97b",
+    "live_reel_md5_8": "cd752e4e",
+    "note": "Dec 7 2026, only the phone offset (and cream screen extension) changed; live kit untouched"
+  }
+}

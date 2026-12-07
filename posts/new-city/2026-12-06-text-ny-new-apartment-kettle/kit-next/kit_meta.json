@@ -1,0 +1,44 @@
+{
+  "post": "new-city/2026-12-06-text-ny-new-apartment-kettle",
+  "format": "native-reel",
+  "version": "v4",
+  "review_status": "review-staged",
+  "slot": "2",
+  "slot_time": "19:00",
+  "ai_imagery": true,
+  "snapchat": {
+    "caption_source": "post.md",
+    "reel_seconds": 31.0,
+    "over_60s": false
+  },
+  "youtube": {
+    "copy_source": "post.md",
+    "pending": false
+  },
+  "placeholders": [],
+  "built": "2026-12-07T12:18:20-05:00",
+  "files": {
+    "kit/README.md": "97eca96417e0cb29de4126c8c7cf7afb05016b68725400b8e165d7e005e825f2",
+    "kit/index.html": "55ec5a70b826bcc1066dcca690746c073b0e63103d2d051552f6ba6ce4b3bb12",
+    "kit/instagram_caption.txt": "00f10141830e000657d4f10daa438d31783067a3ed328e6d1e7bf404a65a503f",
+    "kit/snapchat_caption.txt": "2eb4cb98002783b1fb8574938bf5afc043fd9d2fce46ee0848c5ea596ef21ab0",
+    "kit/tiktok_caption.txt": "2dc699218f466a07f23ab23bc69c2e621687c20f178aaa66cff9e6862e71ca0a",
+    "kit/youtube_description.txt": "a92c07382937614e08a662a33b0b99ab2b27e3d591d807752bb4e6482a98004d",
+    "kit/youtube_title.txt": "22b10e81a625fef68614bdecd8175b8df3ef6aa4c7f70abadad70e7dfdfe0ce6",
+    "kit-next/README.md": "97eca96417e0cb29de4126c8c7cf7afb05016b68725400b8e165d7e005e825f2",
+    "kit-next/index.html": "6348f6ffe80f4969f3752de18da36e801f9603a42e52f5d6cc3b0534bdd643ae",
+    "kit-next/instagram_caption.txt": "00f10141830e000657d4f10daa438d31783067a3ed328e6d1e7bf404a65a503f",
+    "kit-next/snapchat_caption.txt": "2eb4cb98002783b1fb8574938bf5afc043fd9d2fce46ee0848c5ea596ef21ab0",
+    "kit-next/tiktok_caption.txt": "2dc699218f466a07f23ab23bc69c2e621687c20f178aaa66cff9e6862e71ca0a",
+    "kit-next/youtube_description.txt": "a92c07382937614e08a662a33b0b99ab2b27e3d591d807752bb4e6482a98004d",
+    "kit-next/youtube_title.txt": "22b10e81a625fef68614bdecd8175b8df3ef6aa4c7f70abadad70e7dfdfe0ce6",
+    "reel-next.mp4": "fa22e382559e2b91f4e0b4b1a8f4d3ff9ecdc5f3a07d5585968e043aad01dfa1",
+    "reel.mp4": "63da00398d44c239d8e47d88b28fd32a4c4f28f9428b7c8847b7e4998c5b16d1"
+  },
+  "staged_phone_raise": {
+    "fill_pct": "52.5",
+    "reel_md5": "08e9712ad2ab73326addeb741008167d",
+    "live_reel_md5_8": "63da0039",
+    "note": "Dec 7 2026, only the phone offset (and cream screen extension) changed; live kit untouched"
+  }
+}

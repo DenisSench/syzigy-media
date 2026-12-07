@@ -1,7 +1,7 @@
 {
   "post": "new-city/2026-12-05-text-ny-laundromat-night",
   "format": "native-reel",
-  "version": "v6",
+  "version": "v7",
   "review_status": "ready",
   "slot": "2",
   "slot_time": "19:00",
@@ -16,15 +16,23 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-07T12:27:21-05:00",
+  "built": "2026-12-07T13:19:13-05:00",
   "files": {
-    "kit/README.md": "18c960d477bcebca47a76cca47b7faee81174f9785c7fc49cb5a93437aaa7c2c",
-    "kit/index.html": "5b2c7042ee86d05abc1af20ab726fdd8d9b9e792b7c937f47469b1f296f94c9c",
+    "kit/README.md": "937762cdbd8e7c09e5ed18298ab0c187cc5fe7eb7aa5fd39cab0df090c735c41",
+    "kit/index.html": "b88349a8ce4bfba097b9e9194d5041055b5519d1d6d43f5f8bed202c7edd813e",
     "kit/instagram_caption.txt": "32928123a9dbc9eeb12d575519eceff405142ae5fed0642c2f8d89005219c328",
     "kit/snapchat_caption.txt": "c5db4ef339563f0f5f86b053b274ba78b065369a4872bf1ec3a64192ef4e902d",
     "kit/tiktok_caption.txt": "32928123a9dbc9eeb12d575519eceff405142ae5fed0642c2f8d89005219c328",
     "kit/youtube_description.txt": "188c7be4d39f026c803d1633c0bf25c896adced01ae72b1a2993e44698637368",
     "kit/youtube_title.txt": "7c24a98388179bf7936c65c199c7d9a045e273f00882e46f7a584a3b904b16a5",
-    "reel.mp4": "83e358d887db0f21fed822fdc142344d5f816bd6a6bc3a13213d9b91223331bd"
+    "kit-next/README.md": "18c960d477bcebca47a76cca47b7faee81174f9785c7fc49cb5a93437aaa7c2c",
+    "kit-next/index.html": "27f49a672a2831e93e913e1e5c9df2802729346d942753c2508b3de58fee707e",
+    "kit-next/instagram_caption.txt": "32928123a9dbc9eeb12d575519eceff405142ae5fed0642c2f8d89005219c328",
+    "kit-next/snapchat_caption.txt": "c5db4ef339563f0f5f86b053b274ba78b065369a4872bf1ec3a64192ef4e902d",
+    "kit-next/tiktok_caption.txt": "32928123a9dbc9eeb12d575519eceff405142ae5fed0642c2f8d89005219c328",
+    "kit-next/youtube_description.txt": "188c7be4d39f026c803d1633c0bf25c896adced01ae72b1a2993e44698637368",
+    "kit-next/youtube_title.txt": "7c24a98388179bf7936c65c199c7d9a045e273f00882e46f7a584a3b904b16a5",
+    "reel-next.mp4": "253986877435395e43dc990672aaec9830d232c30e1b9cc432940c9b45e08bea",
+    "reel.mp4": "253986877435395e43dc990672aaec9830d232c30e1b9cc432940c9b45e08bea"
   }
 }

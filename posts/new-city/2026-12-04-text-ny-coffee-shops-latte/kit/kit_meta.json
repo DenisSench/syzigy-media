@@ -2,7 +2,7 @@
   "post": "new-city/2026-12-04-text-ny-coffee-shops-latte",
   "format": "native-reel",
   "version": "v2",
-  "review_status": "review",
+  "review_status": "ready",
   "slot": "1",
   "slot_time": "12:00",
   "ai_imagery": true,
@@ -16,10 +16,10 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-04T20:44:06-05:00",
+  "built": "2026-12-07T11:17:04-05:00",
   "files": {
-    "kit/README.md": "0b96cbfc85754294f8b52786f84d3ddf0ea71274b5f95be381b8cce9930ede7f",
-    "kit/index.html": "fffa984dbb728c5a856e797cb615ddeb0305e640c766d9f47d28d5cfb642993a",
+    "kit/README.md": "a48388868df90f6ba84e64c1add883f6dba0547404b049e039a177fcf1c25a6f",
+    "kit/index.html": "0ec4eb00dbd3941c89c92251006622cbd6d39b5057c545fbdb79183bc0a2de5e",
     "kit/instagram_caption.txt": "72ea299fd919febe27cca84939d019d0634ab8d698bf9eb29e3e3d45d6013347",
     "kit/snapchat_caption.txt": "8771695b80d915ec8a05d44c37fbe7ee3021ae41b150ea64e085910ee1f37570",
     "kit/tiktok_caption.txt": "fd0d4f3d1b55bb083dbc061ec5dd2bf9d7a21146b495a3a039945dd86acd97bc",

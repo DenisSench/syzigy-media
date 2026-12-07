@@ -2,7 +2,7 @@
   "post": "new-city/2026-12-06-text-ny-new-apartment-kettle",
   "format": "native-reel",
   "version": "v4",
-  "review_status": "review",
+  "review_status": "ready",
   "slot": "2",
   "slot_time": "19:00",
   "ai_imagery": true,
@@ -16,10 +16,10 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-04T21:20:40-05:00",
+  "built": "2026-12-07T11:17:20-05:00",
   "files": {
-    "kit/README.md": "f517deffaf8d007ff75c0d0317347120f887acc6c55e267a82e350f87b359cf2",
-    "kit/index.html": "823d5b91184e512ed2dc1057f843b4041483e9df6457f04d7f6b25aed76fb88a",
+    "kit/README.md": "97eca96417e0cb29de4126c8c7cf7afb05016b68725400b8e165d7e005e825f2",
+    "kit/index.html": "78b3b88e03283442f99ea99500a9a2a4f059d7def252ea2e2ebc9b25aa575563",
     "kit/instagram_caption.txt": "00f10141830e000657d4f10daa438d31783067a3ed328e6d1e7bf404a65a503f",
     "kit/snapchat_caption.txt": "2eb4cb98002783b1fb8574938bf5afc043fd9d2fce46ee0848c5ea596ef21ab0",
     "kit/tiktok_caption.txt": "2dc699218f466a07f23ab23bc69c2e621687c20f178aaa66cff9e6862e71ca0a",

@@ -1,7 +1,7 @@
 # Kit: 2026-12-04-text-ny-gaming-night-other-cities
 
 Approval: Download reel.mp4 (9:16, 13.9 MB)
-Slot: Fri Dec 4, 7:00 PM ET
+Slot: Mon Dec 7, 7:00 PM ET
 Source: posts/gaming-squads/2026-12-04-text-ny-gaming-night-other-cities/v3
 Placeholders: none
 
@@ -9,7 +9,7 @@ Placeholders: none
 
 ```
 Everyone I play with is online, and that's ok.
-Find people who play what you play on Syzigy. Link in bio.
+Syzigy. Link in bio.
 
 #gamingfriends #gamenight #gamertok #cozygames #syzigy
 ```
@@ -18,7 +18,7 @@ Find people who play what you play on Syzigy. Link in bio.
 
 ```
 Everyone I play with is online, and that's ok.
-Find people who play what you play on Syzigy. Link in bio.
+Syzigy. Link in bio.
 
 #gamingfriends #gamenight #gamertok #syzigy
 ```
@@ -26,7 +26,7 @@ Find people who play what you play on Syzigy. Link in bio.
 ## Snapchat caption (post.md)
 
 ```
-Everyone I play with is online, and that's ok. Find people who play what you play on Syzigy. Link in bio. #gamingfriends #gamenight #syzigy
+Everyone I play with is online, and that's ok. Syzigy. Link in bio. #gamingfriends #gamenight #syzigy
 ```
 
 ## YouTube Shorts (from post.md)
@@ -41,5 +41,5 @@ Everyone I play with is online, and that's ok #Shorts
 
 ```
 Everyone I play with is online, and that's ok.
-Find people who play what you play on Syzigy. Link in channel.
+Syzigy. Link in channel.
 ```

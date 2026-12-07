@@ -693,243 +693,243 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:text-ny-coffee-shops-latte@syzigy-media.vijostudio.com
-DTSTAMP:20261204T040109Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261204T120000
-DTEND;TZID=America/New_York:20261204T121500
-SUMMARY:[Needs you] I know every coffee shop on my street. [TT/IG/SC/YT]
-DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
- TikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then pub
- lish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat: h
- and-post the Reel to Spotlight. 1) Download the 9:16 reel to your phone. 2
- ) Open Snapchat as @syzigyapp\, swipe up from the camera to open Memories\
- , then the Camera Roll tab\, and pick the video. 3) Tap Send To\, choose S
- potlight\, paste the caption and hashtags\, then Post. Or on a computer: m
- y.snapchat.com > Upload to Spotlight. Vertical video\, 60s or less. Captio
- n is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel from the ki
- t. Title and description are in the kit's YouTube Shorts section when Ella
-  has written a ### YouTube block\; otherwise copy is pending.\n\nKit: http
- s://syzigy-media.vijostudio.com/posts/new-city/2026-12-04-text-ny-coffee-s
- hops-latte/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn3d5s
- y2/#overview
+DTSTAMP:20261207T161705Z
+SEQUENCE:1
+DTSTART;TZID=America/New_York:20261207T120000
+DTEND;TZID=America/New_York:20261207T121500
+SUMMARY:[Scheduled] I know every coffee shop on my street. [TT/IG/SC/YT]
+DESCRIPTION:Status: Scheduled\nPlatforms: TikTok+Instagram+Snapchat+YouTube
+ \nTikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then p
+ ublish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat:
+  hand-post the Reel to Spotlight. 1) Download the 9:16 reel to your phone.
+  2) Open Snapchat as @syzigyapp\, swipe up from the camera to open Memorie
+ s\, then the Camera Roll tab\, and pick the video. 3) Tap Send To\, choose
+  Spotlight\, paste the caption and hashtags\, then Post. Or on a computer:
+  my.snapchat.com > Upload to Spotlight. Vertical video\, 60s or less. Capt
+ ion is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel from the 
+ kit. Title and description are in the kit's YouTube Shorts section when El
+ la has written a ### YouTube block\; otherwise copy is pending.\n\nKit: ht
+ tps://syzigy-media.vijostudio.com/posts/new-city/2026-12-04-text-ny-coffee
+ -shops-latte/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn3d
+ 5sy2/#overview
 URL:https://syzigy-media.vijostudio.com/posts/new-city/2026-12-04-text-ny-c
  offee-shops-latte/kit/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] I know every coffee shop on my street. [TT/IG/SC/YT
+DESCRIPTION:[Scheduled] I know every coffee shop on my street. [TT/IG/SC/YT
  ] in 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] I know every coffee shop on my street. [TT/IG/SC/YT
+DESCRIPTION:[Scheduled] I know every coffee shop on my street. [TT/IG/SC/YT
  ] in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:text-ny-gaming-night-other-cities@syzigy-media.vijostudio.com
-DTSTAMP:20261204T040109Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261204T190000
-DTEND;TZID=America/New_York:20261204T191500
-SUMMARY:[Needs you] Everyone I play with lives somewhere else\, and that's 
- ok. [TT/IG/SC/YT]
-DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
- TikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then pub
- lish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat: h
- and-post the Reel to Spotlight. 1) Download the 9:16 reel to your phone. 2
- ) Open Snapchat as @syzigyapp\, swipe up from the camera to open Memories\
- , then the Camera Roll tab\, and pick the video. 3) Tap Send To\, choose S
- potlight\, paste the caption and hashtags\, then Post. Or on a computer: m
- y.snapchat.com > Upload to Spotlight. Vertical video\, 60s or less. Captio
- n is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel from the ki
- t. Title and description are in the kit's YouTube Shorts section when Ella
-  has written a ### YouTube block\; otherwise copy is pending.\n\nKit: http
- s://syzigy-media.vijostudio.com/posts/gaming-squads/2026-12-04-text-ny-gam
- ing-night-other-cities/kit/\nDashboard: https://syzigy-media.vijostudio.co
- m/cal-tn3d5sy2/#overview
+DTSTAMP:20261207T161705Z
+SEQUENCE:1
+DTSTART;TZID=America/New_York:20261207T190000
+DTEND;TZID=America/New_York:20261207T191500
+SUMMARY:[Scheduled] Everyone I play with is online\, and that's ok. [TT/IG/
+ SC/YT]
+DESCRIPTION:Status: Scheduled\nPlatforms: TikTok+Instagram+Snapchat+YouTube
+ \nTikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then p
+ ublish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat:
+  hand-post the Reel to Spotlight. 1) Download the 9:16 reel to your phone.
+  2) Open Snapchat as @syzigyapp\, swipe up from the camera to open Memorie
+ s\, then the Camera Roll tab\, and pick the video. 3) Tap Send To\, choose
+  Spotlight\, paste the caption and hashtags\, then Post. Or on a computer:
+  my.snapchat.com > Upload to Spotlight. Vertical video\, 60s or less. Capt
+ ion is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel from the 
+ kit. Title and description are in the kit's YouTube Shorts section when El
+ la has written a ### YouTube block\; otherwise copy is pending.\n\nKit: ht
+ tps://syzigy-media.vijostudio.com/posts/gaming-squads/2026-12-04-text-ny-g
+ aming-night-other-cities/kit/\nDashboard: https://syzigy-media.vijostudio.
+ com/cal-tn3d5sy2/#overview
 URL:https://syzigy-media.vijostudio.com/posts/gaming-squads/2026-12-04-text
  -ny-gaming-night-other-cities/kit/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] Everyone I play with lives somewhere else\, and tha
- t's ok. [TT/IG/SC/YT] in 30 min
+DESCRIPTION:[Scheduled] Everyone I play with is online\, and that's ok. [TT
+ /IG/SC/YT] in 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] Everyone I play with lives somewhere else\, and tha
- t's ok. [TT/IG/SC/YT] in 5 min
+DESCRIPTION:[Scheduled] Everyone I play with is online\, and that's ok. [TT
+ /IG/SC/YT] in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:text-ny-dog-walk-before-noon@syzigy-media.vijostudio.com
-DTSTAMP:20261204T040109Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261205T120000
-DTEND;TZID=America/New_York:20261205T121500
-SUMMARY:[Needs you] The only thing I say out loud before noon is his name. 
+DTSTAMP:20261207T161705Z
+SEQUENCE:1
+DTSTART;TZID=America/New_York:20261208T120000
+DTEND;TZID=America/New_York:20261208T121500
+SUMMARY:[Scheduled] The only thing I say out loud before noon is his name. 
  [TT/IG/SC/YT]
-DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
- TikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then pub
- lish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat: h
- and-post the Reel to Spotlight. 1) Download the 9:16 reel to your phone. 2
- ) Open Snapchat as @syzigyapp\, swipe up from the camera to open Memories\
- , then the Camera Roll tab\, and pick the video. 3) Tap Send To\, choose S
- potlight\, paste the caption and hashtags\, then Post. Or on a computer: m
- y.snapchat.com > Upload to Spotlight. Vertical video\, 60s or less. Captio
- n is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel from the ki
- t. Title and description are in the kit's YouTube Shorts section when Ella
-  has written a ### YouTube block\; otherwise copy is pending.\n\nKit: http
- s://syzigy-media.vijostudio.com/posts/pets/2026-12-05-text-ny-dog-walk-bef
- ore-noon/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn3d5sy2
- /#overview
+DESCRIPTION:Status: Scheduled\nPlatforms: TikTok+Instagram+Snapchat+YouTube
+ \nTikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then p
+ ublish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat:
+  hand-post the Reel to Spotlight. 1) Download the 9:16 reel to your phone.
+  2) Open Snapchat as @syzigyapp\, swipe up from the camera to open Memorie
+ s\, then the Camera Roll tab\, and pick the video. 3) Tap Send To\, choose
+  Spotlight\, paste the caption and hashtags\, then Post. Or on a computer:
+  my.snapchat.com > Upload to Spotlight. Vertical video\, 60s or less. Capt
+ ion is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel from the 
+ kit. Title and description are in the kit's YouTube Shorts section when El
+ la has written a ### YouTube block\; otherwise copy is pending.\n\nKit: ht
+ tps://syzigy-media.vijostudio.com/posts/pets/2026-12-05-text-ny-dog-walk-b
+ efore-noon/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn3d5s
+ y2/#overview
 URL:https://syzigy-media.vijostudio.com/posts/pets/2026-12-05-text-ny-dog-w
  alk-before-noon/kit/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] The only thing I say out loud before noon is his na
+DESCRIPTION:[Scheduled] The only thing I say out loud before noon is his na
  me. [TT/IG/SC/YT] in 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] The only thing I say out loud before noon is his na
+DESCRIPTION:[Scheduled] The only thing I say out loud before noon is his na
  me. [TT/IG/SC/YT] in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:text-ny-laundromat-night@syzigy-media.vijostudio.com
-DTSTAMP:20261204T140010Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261205T190000
-DTEND;TZID=America/New_York:20261205T191500
-SUMMARY:[Needs you] My Saturday night plan was a laundromat and a podcast. 
+DTSTAMP:20261207T161705Z
+SEQUENCE:1
+DTSTART;TZID=America/New_York:20261208T190000
+DTEND;TZID=America/New_York:20261208T191500
+SUMMARY:[Scheduled] My Saturday night plan was a laundromat and a podcast. 
  [TT/IG/SC/YT]
-DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
- TikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then pub
- lish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat: h
- and-post the Reel to Spotlight. 1) Download the 9:16 reel to your phone. 2
- ) Open Snapchat as @syzigyapp\, swipe up from the camera to open Memories\
- , then the Camera Roll tab\, and pick the video. 3) Tap Send To\, choose S
- potlight\, paste the caption and hashtags\, then Post. Or on a computer: m
- y.snapchat.com > Upload to Spotlight. Vertical video\, 60s or less. Captio
- n is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel from the ki
- t. Title and description are in the kit's YouTube Shorts section when Ella
-  has written a ### YouTube block\; otherwise copy is pending.\n\nKit: http
- s://syzigy-media.vijostudio.com/posts/new-city/2026-12-05-text-ny-laundrom
- at-night/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn3d5sy2
- /#overview
+DESCRIPTION:Status: Scheduled\nPlatforms: TikTok+Instagram+Snapchat+YouTube
+ \nTikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then p
+ ublish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat:
+  hand-post the Reel to Spotlight. 1) Download the 9:16 reel to your phone.
+  2) Open Snapchat as @syzigyapp\, swipe up from the camera to open Memorie
+ s\, then the Camera Roll tab\, and pick the video. 3) Tap Send To\, choose
+  Spotlight\, paste the caption and hashtags\, then Post. Or on a computer:
+  my.snapchat.com > Upload to Spotlight. Vertical video\, 60s or less. Capt
+ ion is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel from the 
+ kit. Title and description are in the kit's YouTube Shorts section when El
+ la has written a ### YouTube block\; otherwise copy is pending.\n\nKit: ht
+ tps://syzigy-media.vijostudio.com/posts/new-city/2026-12-05-text-ny-laundr
+ omat-night/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn3d5s
+ y2/#overview
 URL:https://syzigy-media.vijostudio.com/posts/new-city/2026-12-05-text-ny-l
  aundromat-night/kit/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] My Saturday night plan was a laundromat and a podca
+DESCRIPTION:[Scheduled] My Saturday night plan was a laundromat and a podca
  st. [TT/IG/SC/YT] in 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] My Saturday night plan was a laundromat and a podca
+DESCRIPTION:[Scheduled] My Saturday night plan was a laundromat and a podca
  st. [TT/IG/SC/YT] in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:text-ny-train-book-ending@syzigy-media.vijostudio.com
-DTSTAMP:20261204T040109Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261206T120000
-DTEND;TZID=America/New_York:20261206T121500
-SUMMARY:[Needs you] I cried at a book ending on the train and nobody notice
+DTSTAMP:20261207T161705Z
+SEQUENCE:1
+DTSTART;TZID=America/New_York:20261209T120000
+DTEND;TZID=America/New_York:20261209T121500
+SUMMARY:[Scheduled] I cried at a book ending on the train and nobody notice
  d. [TT/IG/SC/YT]
-DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
- TikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then pub
- lish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat: h
- and-post the Reel to Spotlight. 1) Download the 9:16 reel to your phone. 2
- ) Open Snapchat as @syzigyapp\, swipe up from the camera to open Memories\
- , then the Camera Roll tab\, and pick the video. 3) Tap Send To\, choose S
- potlight\, paste the caption and hashtags\, then Post. Or on a computer: m
- y.snapchat.com > Upload to Spotlight. Vertical video\, 60s or less. Captio
- n is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel from the ki
- t. Title and description are in the kit's YouTube Shorts section when Ella
-  has written a ### YouTube block\; otherwise copy is pending.\n\nKit: http
- s://syzigy-media.vijostudio.com/posts/book-clubs/2026-12-06-text-ny-train-
- book-ending/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn3d5
- sy2/#overview
+DESCRIPTION:Status: Scheduled\nPlatforms: TikTok+Instagram+Snapchat+YouTube
+ \nTikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then p
+ ublish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat:
+  hand-post the Reel to Spotlight. 1) Download the 9:16 reel to your phone.
+  2) Open Snapchat as @syzigyapp\, swipe up from the camera to open Memorie
+ s\, then the Camera Roll tab\, and pick the video. 3) Tap Send To\, choose
+  Spotlight\, paste the caption and hashtags\, then Post. Or on a computer:
+  my.snapchat.com > Upload to Spotlight. Vertical video\, 60s or less. Capt
+ ion is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel from the 
+ kit. Title and description are in the kit's YouTube Shorts section when El
+ la has written a ### YouTube block\; otherwise copy is pending.\n\nKit: ht
+ tps://syzigy-media.vijostudio.com/posts/book-clubs/2026-12-06-text-ny-trai
+ n-book-ending/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn3
+ d5sy2/#overview
 URL:https://syzigy-media.vijostudio.com/posts/book-clubs/2026-12-06-text-ny
  -train-book-ending/kit/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] I cried at a book ending on the train and nobody no
+DESCRIPTION:[Scheduled] I cried at a book ending on the train and nobody no
  ticed. [TT/IG/SC/YT] in 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] I cried at a book ending on the train and nobody no
+DESCRIPTION:[Scheduled] I cried at a book ending on the train and nobody no
  ticed. [TT/IG/SC/YT] in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:text-ny-new-apartment-kettle@syzigy-media.vijostudio.com
-DTSTAMP:20261204T053513Z
-SEQUENCE:1
-DTSTART;TZID=America/New_York:20261206T190000
-DTEND;TZID=America/New_York:20261206T191500
-SUMMARY:[Needs you] My first night in the new apartment\, I unpacked the pl
+DTSTAMP:20261207T161705Z
+SEQUENCE:2
+DTSTART;TZID=America/New_York:20261209T190000
+DTEND;TZID=America/New_York:20261209T191500
+SUMMARY:[Scheduled] My first night in the new apartment\, I unpacked the pl
  ants first. [TT/IG/SC/YT]
-DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
- TikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then pub
- lish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat: h
- and-post the Reel to Spotlight. 1) Download the 9:16 reel to your phone. 2
- ) Open Snapchat as @syzigyapp\, swipe up from the camera to open Memories\
- , then the Camera Roll tab\, and pick the video. 3) Tap Send To\, choose S
- potlight\, paste the caption and hashtags\, then Post. Or on a computer: m
- y.snapchat.com > Upload to Spotlight. Vertical video\, 60s or less. Captio
- n is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel from the ki
- t. Title and description are in the kit's YouTube Shorts section when Ella
-  has written a ### YouTube block\; otherwise copy is pending.\n\nKit: http
- s://syzigy-media.vijostudio.com/posts/new-city/2026-12-06-text-ny-new-apar
- tment-kettle/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn3d
- 5sy2/#overview
+DESCRIPTION:Status: Scheduled\nPlatforms: TikTok+Instagram+Snapchat+YouTube
+ \nTikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then p
+ ublish in the app.\nInstagram: hand-post the Reel from the kit.\nSnapchat:
+  hand-post the Reel to Spotlight. 1) Download the 9:16 reel to your phone.
+  2) Open Snapchat as @syzigyapp\, swipe up from the camera to open Memorie
+ s\, then the Camera Roll tab\, and pick the video. 3) Tap Send To\, choose
+  Spotlight\, paste the caption and hashtags\, then Post. Or on a computer:
+  my.snapchat.com > Upload to Spotlight. Vertical video\, 60s or less. Capt
+ ion is in the kit.\nYouTube Shorts: hand-post the same 9:16 reel from the 
+ kit. Title and description are in the kit's YouTube Shorts section when El
+ la has written a ### YouTube block\; otherwise copy is pending.\n\nKit: ht
+ tps://syzigy-media.vijostudio.com/posts/new-city/2026-12-06-text-ny-new-ap
+ artment-kettle/kit/\nDashboard: https://syzigy-media.vijostudio.com/cal-tn
+ 3d5sy2/#overview
 URL:https://syzigy-media.vijostudio.com/posts/new-city/2026-12-06-text-ny-n
  ew-apartment-kettle/kit/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] My first night in the new apartment\, I unpacked th
+DESCRIPTION:[Scheduled] My first night in the new apartment\, I unpacked th
  e plants first. [TT/IG/SC/YT] in 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Needs you] My first night in the new apartment\, I unpacked th
+DESCRIPTION:[Scheduled] My first night in the new apartment\, I unpacked th
  e plants first. [TT/IG/SC/YT] in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:text-ny-block-headphones@syzigy-media.vijostudio.com
-DTSTAMP:20261207T134050Z
-SEQUENCE:2
-DTSTART;TZID=America/New_York:20261207T120000
-DTEND;TZID=America/New_York:20261207T121500
+DTSTAMP:20261207T161705Z
+SEQUENCE:3
+DTSTART;TZID=America/New_York:20261210T120000
+DTEND;TZID=America/New_York:20261210T121500
 SUMMARY:[Scheduled] I put my headphones in the second I hit the sidewalk. [
  TT/IG/SC/YT]
 DESCRIPTION:Status: Scheduled\nPlatforms: TikTok+Instagram+Snapchat+YouTube
@@ -965,10 +965,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:text-ny-co-op-partner@syzigy-media.vijostudio.com
-DTSTAMP:20261207T134817Z
-SEQUENCE:1
-DTSTART;TZID=America/New_York:20261207T190000
-DTEND;TZID=America/New_York:20261207T191500
+DTSTAMP:20261207T161705Z
+SEQUENCE:2
+DTSTART;TZID=America/New_York:20261210T190000
+DTEND;TZID=America/New_York:20261210T191500
 SUMMARY:[Scheduled] I saved every co-op level for a partner who never came.
   [TT/IG/SC/YT]
 DESCRIPTION:Status: Scheduled\nPlatforms: TikTok+Instagram+Snapchat+YouTube
@@ -1004,10 +1004,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:text-ny-cat-secret-name@syzigy-media.vijostudio.com
-DTSTAMP:20261207T140056Z
-SEQUENCE:3
-DTSTART;TZID=America/New_York:20261208T120000
-DTEND;TZID=America/New_York:20261208T121500
+DTSTAMP:20261207T161705Z
+SEQUENCE:4
+DTSTART;TZID=America/New_York:20261211T120000
+DTEND;TZID=America/New_York:20261211T121500
 SUMMARY:[Scheduled] Only my cat and my online friends know her real name. [
  TT/IG/SC/YT]
 DESCRIPTION:Status: Scheduled\nPlatforms: TikTok+Instagram+Snapchat+YouTube
@@ -1043,10 +1043,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:text-ny-subway-pole@syzigy-media.vijostudio.com
-DTSTAMP:20261207T140056Z
-SEQUENCE:4
-DTSTART;TZID=America/New_York:20261208T190000
-DTEND;TZID=America/New_York:20261208T191500
+DTSTAMP:20261207T161705Z
+SEQUENCE:5
+DTSTART;TZID=America/New_York:20261211T190000
+DTEND;TZID=America/New_York:20261211T191500
 SUMMARY:[Scheduled] I have a favorite spot on the train and I defend it. [T
  T/IG/SC/YT]
 DESCRIPTION:Status: Scheduled\nPlatforms: TikTok+Instagram+Snapchat+YouTube
@@ -1082,10 +1082,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:app-screen-iphone-takeout@syzigy-media.vijostudio.com
-DTSTAMP:20261207T134817Z
-SEQUENCE:3
-DTSTART;TZID=America/New_York:20261209T120000
-DTEND;TZID=America/New_York:20261209T121500
+DTSTAMP:20261207T161705Z
+SEQUENCE:4
+DTSTART;TZID=America/New_York:20261212T120000
+DTEND;TZID=America/New_York:20261212T121500
 SUMMARY:[Scheduled] Moved in August. Still eating takeout alone on Fridays.
   [TT/IG/SC/YT]
 DESCRIPTION:Status: Scheduled\nPlatforms: TikTok+Instagram+Snapchat+YouTube
@@ -1121,10 +1121,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:text-ny-told-mom-plans@syzigy-media.vijostudio.com
-DTSTAMP:20261207T134817Z
-SEQUENCE:1
-DTSTART;TZID=America/New_York:20261209T190000
-DTEND;TZID=America/New_York:20261209T191500
+DTSTAMP:20261207T161705Z
+SEQUENCE:2
+DTSTART;TZID=America/New_York:20261212T190000
+DTEND;TZID=America/New_York:20261212T191500
 SUMMARY:[Scheduled] I told my mom I had plans this week. [TT/IG/SC/YT]
 DESCRIPTION:Status: Scheduled\nPlatforms: TikTok+Instagram+Snapchat+YouTube
  \nTikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then p
@@ -1159,10 +1159,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:text-ny-recipe-serves-four@syzigy-media.vijostudio.com
-DTSTAMP:20261207T134817Z
-SEQUENCE:1
-DTSTART;TZID=America/New_York:20261210T120000
-DTEND;TZID=America/New_York:20261210T121500
+DTSTAMP:20261207T161705Z
+SEQUENCE:2
+DTSTART;TZID=America/New_York:20261213T120000
+DTEND;TZID=America/New_York:20261213T121500
 SUMMARY:[Scheduled] Every recipe serves four\, and I live alone. [TT/IG/SC/
  YT]
 DESCRIPTION:Status: Scheduled\nPlatforms: TikTok+Instagram+Snapchat+YouTube
@@ -1198,10 +1198,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:text-ny-favorite-game-coworkers@syzigy-media.vijostudio.com
-DTSTAMP:20261207T141708Z
-SEQUENCE:3
-DTSTART;TZID=America/New_York:20261210T190000
-DTEND;TZID=America/New_York:20261210T191500
+DTSTAMP:20261207T161705Z
+SEQUENCE:4
+DTSTART;TZID=America/New_York:20261213T190000
+DTEND;TZID=America/New_York:20261213T191500
 SUMMARY:[Scheduled] I stopped bringing up my favorite game around coworkers
  . [TT/IG/SC/YT]
 DESCRIPTION:Status: Scheduled\nPlatforms: TikTok+Instagram+Snapchat+YouTube
@@ -1237,10 +1237,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:text-ny-margin-notes@syzigy-media.vijostudio.com
-DTSTAMP:20261207T134817Z
-SEQUENCE:1
-DTSTART;TZID=America/New_York:20261211T120000
-DTEND;TZID=America/New_York:20261211T121500
+DTSTAMP:20261207T161705Z
+SEQUENCE:2
+DTSTART;TZID=America/New_York:20261214T120000
+DTEND;TZID=America/New_York:20261214T121500
 SUMMARY:[Scheduled] I highlight lines in my books for nobody in particular.
   [TT/IG/SC/YT]
 DESCRIPTION:Status: Scheduled\nPlatforms: TikTok+Instagram+Snapchat+YouTube
@@ -1276,10 +1276,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:text-ny-fake-phone-call@syzigy-media.vijostudio.com
-DTSTAMP:20261207T134817Z
-SEQUENCE:1
-DTSTART;TZID=America/New_York:20261211T190000
-DTEND;TZID=America/New_York:20261211T191500
+DTSTAMP:20261207T161705Z
+SEQUENCE:2
+DTSTART;TZID=America/New_York:20261214T190000
+DTEND;TZID=America/New_York:20261214T191500
 SUMMARY:[Scheduled] I keep a fake phone call ready for crowded sidewalks. [
  TT/IG/SC/YT]
 DESCRIPTION:Status: Scheduled\nPlatforms: TikTok+Instagram+Snapchat+YouTube
@@ -1314,42 +1314,11 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:approve-mf-v1-friends-without-leaving-my-block@syzigy-media.vijostudio.
- com
-DTSTAMP:20261207T142655Z
-SEQUENCE:1
-DTSTART;TZID=America/New_York:20261212T090000
-DTEND;TZID=America/New_York:20261212T091500
-SUMMARY:Approve: I made two friends my first week without leaving my block.
-DESCRIPTION:mf-v1-friends-without-leaving-my-block is 'Approve' and is due 
- 2026-12-13 19:00 ET on TikTok\, Instagram and Snapchat.\nOne approval cove
- rs TikTok\, Instagram and Snapchat. Approve or skip it in the Commander ch
- at (or the dashboard Approve button).\nKit: https://syzigy-media.vijostudi
- o.com/posts/new-city/2026-12-13-mf-v1-friends-without-leaving-my-block/kit
- /\nDashboard: https://syzigy-media.vijostudio.com/cal-tn3d5sy2/#overview
-URL:https://syzigy-media.vijostudio.com/posts/new-city/2026-12-13-mf-v1-fri
- ends-without-leaving-my-block/kit/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Approve: I made two friends my first week without leaving my bl
- ock. in 30 min
-TRIGGER:-PT30M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Approve: I made two friends my first week without leaving my bl
- ock. in 5 min
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:text-city-table-for-one@syzigy-media.vijostudio.com
-DTSTAMP:20261207T134817Z
-SEQUENCE:1
-DTSTART;TZID=America/New_York:20261212T120000
-DTEND;TZID=America/New_York:20261212T121500
+DTSTAMP:20261207T161705Z
+SEQUENCE:2
+DTSTART;TZID=America/New_York:20261215T120000
+DTEND;TZID=America/New_York:20261215T121500
 SUMMARY:[Scheduled] I had a standing Friday table for one. [TT/IG/SC/YT]
 DESCRIPTION:Status: Scheduled\nPlatforms: TikTok+Instagram+Snapchat+YouTube
  \nTikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then p
@@ -1384,10 +1353,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mf-v2-found-online-people@syzigy-media.vijostudio.com
-DTSTAMP:20261207T154010Z
-SEQUENCE:1
-DTSTART;TZID=America/New_York:20261212T190000
-DTEND;TZID=America/New_York:20261212T191500
+DTSTAMP:20261207T161705Z
+SEQUENCE:2
+DTSTART;TZID=America/New_York:20261215T190000
+DTEND;TZID=America/New_York:20261215T191500
 SUMMARY:[Scheduled] Before any awkward first meeting\, I took the app route
  . [TT/IG/SC/YT]
 DESCRIPTION:Status: Scheduled\nPlatforms: TikTok+Instagram+Snapchat+YouTube
@@ -1422,71 +1391,11 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:approve-mf-v3-open-on-app-screen@syzigy-media.vijostudio.com
-DTSTAMP:20261207T150252Z
-SEQUENCE:1
-DTSTART;TZID=America/New_York:20261213T090000
-DTEND;TZID=America/New_York:20261213T091500
-SUMMARY:Approve: This is how I started meeting people my first week.
-DESCRIPTION:mf-v3-open-on-app-screen is 'Approve' and is due 2026-12-14 12:
- 00 ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\, In
- stagram and Snapchat. Approve or skip it in the Commander chat (or the das
- hboard Approve button).\nKit: https://syzigy-media.vijostudio.com/posts/ne
- w-city/2026-12-14-mf-v3-open-on-app-screen/kit/\nDashboard: https://syzigy
- -media.vijostudio.com/cal-tn3d5sy2/#overview
-URL:https://syzigy-media.vijostudio.com/posts/new-city/2026-12-14-mf-v3-ope
- n-on-app-screen/kit/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Approve: This is how I started meeting people my first week. in
-  30 min
-TRIGGER:-PT30M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Approve: This is how I started meeting people my first week. in
-  5 min
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:approve-text-ny-boss-win-nobody-saw@syzigy-media.vijostudio.com
-DTSTAMP:20261207T140553Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261213T090000
-DTEND;TZID=America/New_York:20261213T091500
-SUMMARY:Approve: I beat the boss at 2 AM and had no one to tell.
-DESCRIPTION:text-ny-boss-win-nobody-saw is 'Approve' and is due 2026-12-14 
- 19:00 ET on TikTok\, Instagram and Snapchat.\nOne approval covers TikTok\,
-  Instagram and Snapchat. Approve or skip it in the Commander chat (or the 
- dashboard Approve button).\nKit: https://syzigy-media.vijostudio.com/posts
- /gaming-squads/2026-12-14-text-ny-boss-win-nobody-saw/kit/\nDashboard: htt
- ps://syzigy-media.vijostudio.com/cal-tn3d5sy2/#overview
-URL:https://syzigy-media.vijostudio.com/posts/gaming-squads/2026-12-14-text
- -ny-boss-win-nobody-saw/kit/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Approve: I beat the boss at 2 AM and had no one to tell. in 30 
- min
-TRIGGER:-PT30M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Approve: I beat the boss at 2 AM and had no one to tell. in 5 m
- in
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:app-screen-iphone-pets-weekend@syzigy-media.vijostudio.com
-DTSTAMP:20261207T134817Z
-SEQUENCE:1
-DTSTART;TZID=America/New_York:20261213T120000
-DTEND;TZID=America/New_York:20261213T121500
+DTSTAMP:20261207T161705Z
+SEQUENCE:2
+DTSTART;TZID=America/New_York:20261216T120000
+DTEND;TZID=America/New_York:20261216T121500
 SUMMARY:[Scheduled] Weekend plans: me\, the dog\, and a quiet apartment. [T
  T/IG/SC/YT]
 DESCRIPTION:Status: Scheduled\nPlatforms: TikTok+Instagram+Snapchat+YouTube
@@ -1522,10 +1431,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mf-v1-friends-without-leaving-my-block@syzigy-media.vijostudio.com
-DTSTAMP:20261207T142655Z
-SEQUENCE:1
-DTSTART;TZID=America/New_York:20261213T190000
-DTEND;TZID=America/New_York:20261213T191500
+DTSTAMP:20261207T161705Z
+SEQUENCE:2
+DTSTART;TZID=America/New_York:20261216T190000
+DTEND;TZID=America/New_York:20261216T191500
 SUMMARY:[Needs you] I made two friends my first week without leaving my blo
  ck. [TT/IG/SC/YT]
 DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
@@ -1561,10 +1470,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mf-v3-open-on-app-screen@syzigy-media.vijostudio.com
-DTSTAMP:20261207T150252Z
-SEQUENCE:1
-DTSTART;TZID=America/New_York:20261214T120000
-DTEND;TZID=America/New_York:20261214T121500
+DTSTAMP:20261207T161705Z
+SEQUENCE:2
+DTSTART;TZID=America/New_York:20261217T120000
+DTEND;TZID=America/New_York:20261217T121500
 SUMMARY:[Needs you] This is how I started meeting people my first week. [TT
  /IG/SC/YT]
 DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
@@ -1600,10 +1509,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:text-ny-boss-win-nobody-saw@syzigy-media.vijostudio.com
-DTSTAMP:20261207T140553Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261214T190000
-DTEND;TZID=America/New_York:20261214T191500
+DTSTAMP:20261207T161705Z
+SEQUENCE:1
+DTSTART;TZID=America/New_York:20261217T190000
+DTEND;TZID=America/New_York:20261217T191500
 SUMMARY:[Needs you] I beat the boss at 2 AM and had no one to tell. [TT/IG/
  SC/YT]
 DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
@@ -1639,10 +1548,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:text-ny-cat-tree-before-couch@syzigy-media.vijostudio.com
-DTSTAMP:20261207T140553Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261215T120000
-DTEND;TZID=America/New_York:20261215T121500
+DTSTAMP:20261207T161705Z
+SEQUENCE:1
+DTSTART;TZID=America/New_York:20261218T120000
+DTEND;TZID=America/New_York:20261218T121500
 SUMMARY:[Needs you] I bought a cat tree before I bought a couch. [TT/IG/SC/
  YT]
 DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
@@ -1678,10 +1587,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:text-ny-saved-map-pins@syzigy-media.vijostudio.com
-DTSTAMP:20261207T140553Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261215T190000
-DTEND;TZID=America/New_York:20261215T191500
+DTSTAMP:20261207T161705Z
+SEQUENCE:1
+DTSTART;TZID=America/New_York:20261218T190000
+DTEND;TZID=America/New_York:20261218T191500
 SUMMARY:[Needs you] I keep a list of places I will go when I have someone t
  o go with. [TT/IG/SC/YT]
 DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
@@ -1717,10 +1626,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:text-ny-book-club-of-one@syzigy-media.vijostudio.com
-DTSTAMP:20261207T140553Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261216T120000
-DTEND;TZID=America/New_York:20261216T121500
+DTSTAMP:20261207T161705Z
+SEQUENCE:1
+DTSTART;TZID=America/New_York:20261219T120000
+DTEND;TZID=America/New_York:20261219T121500
 SUMMARY:[Needs you] My book club has one member\, and she is me. [TT/IG/SC/
  YT]
 DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
@@ -1756,10 +1665,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:text-ny-bodega-guy-knows-order@syzigy-media.vijostudio.com
-DTSTAMP:20261207T140553Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261216T190000
-DTEND;TZID=America/New_York:20261216T191500
+DTSTAMP:20261207T161705Z
+SEQUENCE:1
+DTSTART;TZID=America/New_York:20261219T190000
+DTEND;TZID=America/New_York:20261219T191500
 SUMMARY:[Needs you] The guy at the corner store knows my order and my whole
   week. [TT/IG/SC/YT]
 DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
@@ -1795,10 +1704,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:text-ny-birthday-cake-for-one@syzigy-media.vijostudio.com
-DTSTAMP:20261207T140553Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261217T120000
-DTEND;TZID=America/New_York:20261217T121500
+DTSTAMP:20261207T161705Z
+SEQUENCE:1
+DTSTART;TZID=America/New_York:20261220T120000
+DTEND;TZID=America/New_York:20261220T121500
 SUMMARY:[Needs you] I bought my own birthday cake and sang it quietly. [TT/
  IG/SC/YT]
 DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
@@ -1834,10 +1743,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:text-ny-patch-notes-out-loud@syzigy-media.vijostudio.com
-DTSTAMP:20261207T140553Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261217T190000
-DTEND;TZID=America/New_York:20261217T191500
+DTSTAMP:20261207T161705Z
+SEQUENCE:1
+DTSTART;TZID=America/New_York:20261220T190000
+DTEND;TZID=America/New_York:20261220T191500
 SUMMARY:[Needs you] I read the patch notes out loud to nobody. [TT/IG/SC/YT
  ]
 DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
@@ -1873,10 +1782,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:text-ny-fish-tank-audience@syzigy-media.vijostudio.com
-DTSTAMP:20261207T140553Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261218T120000
-DTEND;TZID=America/New_York:20261218T121500
+DTSTAMP:20261207T161705Z
+SEQUENCE:1
+DTSTART;TZID=America/New_York:20261221T120000
+DTEND;TZID=America/New_York:20261221T121500
 SUMMARY:[Needs you] I narrate my whole day to a fish tank. [TT/IG/SC/YT]
 DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
  TikTok: photo-carousel inbox draft (lands ~2 h before the slot)\, then pub
@@ -1911,10 +1820,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:text-ny-tbr-pile-nightstand@syzigy-media.vijostudio.com
-DTSTAMP:20261207T140553Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261218T190000
-DTEND;TZID=America/New_York:20261218T191500
+DTSTAMP:20261207T161705Z
+SEQUENCE:1
+DTSTART;TZID=America/New_York:20261221T190000
+DTEND;TZID=America/New_York:20261221T191500
 SUMMARY:[Needs you] My to-be-read pile is taller than my nightstand. [TT/IG
  /SC/YT]
 DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
@@ -1950,10 +1859,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:text-ny-cozy-farm-stranger@syzigy-media.vijostudio.com
-DTSTAMP:20261207T140553Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261219T120000
-DTEND;TZID=America/New_York:20261219T121500
+DTSTAMP:20261207T161705Z
+SEQUENCE:1
+DTSTART;TZID=America/New_York:20261222T120000
+DTEND;TZID=America/New_York:20261222T121500
 SUMMARY:[Needs you] I farm the same virtual field as a stranger every morni
  ng. [TT/IG/SC/YT]
 DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
@@ -1989,10 +1898,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:text-ny-saturday-night-from-my-window@syzigy-media.vijostudio.com
-DTSTAMP:20261207T140553Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261219T190000
-DTEND;TZID=America/New_York:20261219T191500
+DTSTAMP:20261207T161705Z
+SEQUENCE:1
+DTSTART;TZID=America/New_York:20261222T190000
+DTEND;TZID=America/New_York:20261222T191500
 SUMMARY:[Needs you] I watch Saturday night happen from my window. [TT/IG/SC
  /YT]
 DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
@@ -2028,10 +1937,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:text-ny-camera-roll-rabbit@syzigy-media.vijostudio.com
-DTSTAMP:20261207T140553Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261220T120000
-DTEND;TZID=America/New_York:20261220T121500
+DTSTAMP:20261207T161705Z
+SEQUENCE:1
+DTSTART;TZID=America/New_York:20261223T120000
+DTEND;TZID=America/New_York:20261223T121500
 SUMMARY:[Needs you] My camera roll is ninety percent my rabbit. [TT/IG/SC/Y
  T]
 DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n
@@ -2067,10 +1976,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:text-ny-library-renewal@syzigy-media.vijostudio.com
-DTSTAMP:20261207T140553Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261220T190000
-DTEND;TZID=America/New_York:20261220T191500
+DTSTAMP:20261207T161705Z
+SEQUENCE:1
+DTSTART;TZID=America/New_York:20261223T190000
+DTEND;TZID=America/New_York:20261223T191500
 SUMMARY:[Needs you] I renewed the same library book three times. [TT/IG/SC/
  YT]
 DESCRIPTION:Status: Approve\nPlatforms: TikTok+Instagram+Snapchat+YouTube\n

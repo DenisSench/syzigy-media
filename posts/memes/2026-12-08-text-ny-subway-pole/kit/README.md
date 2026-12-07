@@ -1,6 +1,6 @@
 # Kit: 2026-12-08-text-ny-subway-pole
 
-Approval: In review: NOT approved yet. Do not post.
+Approval: Download reel.mp4 (9:16, 25.3 MB)
 Slot: Tue Dec 8, 7:00 PM ET
 Source: posts/memes/2026-12-08-text-ny-subway-pole/v4
 Placeholders: none

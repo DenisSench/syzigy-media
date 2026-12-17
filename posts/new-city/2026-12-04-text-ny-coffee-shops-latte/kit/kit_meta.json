@@ -1,10 +1,10 @@
 {
   "post": "new-city/2026-12-04-text-ny-coffee-shops-latte",
   "format": "native-reel",
-  "version": "v4",
+  "version": "v5",
   "review_status": "review",
-  "slot": "1",
-  "slot_time": "12:00",
+  "slot": "",
+  "slot_time": "",
   "ai_imagery": true,
   "snapchat": {
     "caption_source": "post.md",
@@ -16,15 +16,15 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-07T12:57:18-05:00",
+  "built": "2026-12-11T15:32:55-05:00",
   "files": {
-    "kit/README.md": "350086b759f174ad561df1e27c70c3bd62c96172dcc44b0579454bc0f92a271d",
-    "kit/index.html": "70af210cd1490a2d08d3b65834aca31cf73b5d158c125590b9433a1b0c14dec6",
+    "kit/README.md": "45e01674858e45eda4fab48a9d9d0d9c907678ba4b733f0a01b7dbddac36aa5d",
+    "kit/index.html": "25ed0048e210d41eb9a554a2dc9cb61068f3eefbfc3fb8d110f3284243910db8",
     "kit/instagram_caption.txt": "40a9a60b8352684267654dff58fcb24db9eb2215b44369311c46b3fbb0be9f7c",
     "kit/snapchat_caption.txt": "e37eb09bd2400ef3e5de1f23fd3f1c429aaedf8562b2ca9b3a62a3797dd5b3a7",
     "kit/tiktok_caption.txt": "0101db7138004c013d563b744a45f8a161afa557bb65b698b528e748a078309c",
     "kit/youtube_description.txt": "9077c475c3341b6f0885102e958222d8f7a4097d53ab5db62603b40c521fe58e",
     "kit/youtube_title.txt": "daeab65816575cd17c745890b15ff88e34c65a6c9c2273f8aced4ba96b477aa5",
-    "reel.mp4": "0f23b163cf76fbdf80675fc4e668717219f8860a33f93df8f24ba30cbb449bd2"
+    "reel.mp4": "1f3c7328ff20a17c7dc329abb9483b20ec065eaa6c665eaff92f77c5bc5956da"
   }
 }

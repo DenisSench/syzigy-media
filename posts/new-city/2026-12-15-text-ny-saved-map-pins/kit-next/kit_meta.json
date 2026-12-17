@@ -1,0 +1,44 @@
+{
+  "post": "new-city/2026-12-15-text-ny-saved-map-pins",
+  "format": "native-reel",
+  "version": "v5",
+  "review_status": "review",
+  "slot": "2",
+  "slot_time": "19:00",
+  "ai_imagery": true,
+  "snapchat": {
+    "caption_source": "post.md",
+    "reel_seconds": 29.5,
+    "over_60s": false
+  },
+  "youtube": {
+    "copy_source": "post.md",
+    "pending": false
+  },
+  "placeholders": [],
+  "built": "2026-12-07T16:49:16-05:00",
+  "files": {
+    "kit/README.md": "dcd327938cc68fdd0f575e72e477c264b3be3b2315489aa3fc108023dfb68c07",
+    "kit/index.html": "b0f44057178f8cadf9c1798edff7d02c4c491373a85f9072542ae8e6cc3ac980",
+    "kit/instagram_caption.txt": "8eb9d56346432f99beee5b612fe4e71e4e38a55633c983aa4880936513fba523",
+    "kit/snapchat_caption.txt": "3bace51f431120b73e968bd575cc78ab4fd92e420123cca13d4aa9395adb1a20",
+    "kit/tiktok_caption.txt": "611dcbf5979272c245f7023ae04cdd00cf8f3228b7c19a9ffa3fb670416716d7",
+    "kit/youtube_description.txt": "5fadf487ea97e6e69a9e089ddcb02bf8f59e64b5fcfb18b67de20306a6bd6027",
+    "kit/youtube_title.txt": "d4db346e1f283c894ec169207eab994d446c030e5cc28df5cdcbf2d0a21f6a47",
+    "kit-next/README.md": "dcd327938cc68fdd0f575e72e477c264b3be3b2315489aa3fc108023dfb68c07",
+    "kit-next/index.html": "ecd5e870482348007629b3b76a1df9df75e75bc1234efcaaac1b18e5095a02a8",
+    "kit-next/instagram_caption.txt": "8eb9d56346432f99beee5b612fe4e71e4e38a55633c983aa4880936513fba523",
+    "kit-next/snapchat_caption.txt": "3bace51f431120b73e968bd575cc78ab4fd92e420123cca13d4aa9395adb1a20",
+    "kit-next/tiktok_caption.txt": "611dcbf5979272c245f7023ae04cdd00cf8f3228b7c19a9ffa3fb670416716d7",
+    "kit-next/youtube_description.txt": "5fadf487ea97e6e69a9e089ddcb02bf8f59e64b5fcfb18b67de20306a6bd6027",
+    "kit-next/youtube_title.txt": "d4db346e1f283c894ec169207eab994d446c030e5cc28df5cdcbf2d0a21f6a47",
+    "reel-next.mp4": "1668fca5a2167ec13a9ee4a46f5fd7cdd1f0827dc90048f8a059205a2653cc46",
+    "reel.mp4": "95749c18ab4b287375a9ae9d8352f4f6e62e2e765a9d3d4f06cb8b4a12f3da06"
+  },
+  "staged_screen_plan": {
+    "screen": "SJ",
+    "fill_pct": 50.4,
+    "reel_md5": "313dcdd3b3a897f0dcbbbfb7a5cf838c",
+    "live_v": "95749c18"
+  }
+}

@@ -1,7 +1,7 @@
 # Kit: 2026-12-07-text-ny-block-headphones
 
 Approval: Download reel.mp4 (9:16, 28.6 MB)
-Slot: Thu Dec 10, 12:00 PM ET
+Slot: Unscheduled (pool)
 Source: posts/memes/2026-12-07-text-ny-block-headphones/v10
 Placeholders: none
 

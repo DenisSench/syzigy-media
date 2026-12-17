@@ -1,8 +1,8 @@
 # Kit: 2026-12-19-text-ny-cozy-farm-stranger
 
-Approval: Download reel.mp4 (9:16, 24.5 MB)
-Slot: Tue Dec 22, 12:00 PM ET
-Source: posts/gaming-squads/2026-12-19-text-ny-cozy-farm-stranger/v2
+Approval: Download reel.mp4 (9:16, 37.7 MB)
+Slot: Unscheduled (pool)
+Source: posts/gaming-squads/2026-12-19-text-ny-cozy-farm-stranger/v5
 Placeholders: none
 
 ## TikTok caption

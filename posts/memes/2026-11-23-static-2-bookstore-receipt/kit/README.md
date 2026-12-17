@@ -1,6 +1,6 @@
 # Kit: 2026-11-23-static-2-bookstore-receipt
 
-Approval: In review: NOT approved yet. Do not post.
+Approval: Download reel.mp4 (9:16, 4.3 MB)
 Slot: Mon Nov 23, time TBD
 Source: posts/memes/2026-11-23-static-2-bookstore-receipt/v2
 Placeholders: none

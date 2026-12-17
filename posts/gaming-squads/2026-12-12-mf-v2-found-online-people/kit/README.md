@@ -1,7 +1,7 @@
 # Kit: 2026-12-12-mf-v2-found-online-people
 
 Approval: Download reel.mp4 (9:16, 18.3 MB)
-Slot: Tue Dec 15, 7:00 PM ET
+Slot: Unscheduled (pool)
 Source: posts/gaming-squads/2026-12-12-mf-v2-found-online-people/v3
 Placeholders: none
 

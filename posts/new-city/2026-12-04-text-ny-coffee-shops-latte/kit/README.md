@@ -1,8 +1,8 @@
 # Kit: 2026-12-04-text-ny-coffee-shops-latte
 
-Approval: Download reel.mp4 (9:16, 18.9 MB)
-Slot: Tue Dec 8, 12:00 PM ET
-Source: posts/new-city/2026-12-04-text-ny-coffee-shops-latte/v4
+Approval: Download reel.mp4 (9:16, 18.6 MB)
+Slot: Fri Dec 4, time TBD
+Source: posts/new-city/2026-12-04-text-ny-coffee-shops-latte/v5
 Placeholders: none
 
 ## TikTok caption

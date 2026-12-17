@@ -1,7 +1,7 @@
 # Kit: 2026-12-07-text-ny-co-op-partner
 
 Approval: Download reel.mp4 (9:16, 20.1 MB)
-Slot: Thu Dec 10, 7:00 PM ET
+Slot: Tue Dec 8, 12:00 PM ET
 Source: posts/gaming-squads/2026-12-07-text-ny-co-op-partner/v4
 Placeholders: none
 

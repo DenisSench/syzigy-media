@@ -1,7 +1,7 @@
 # Kit: 2026-12-19-text-ny-saturday-night-from-my-window
 
 Approval: Download reel.mp4 (9:16, 18.8 MB)
-Slot: Sat Dec 19, 7:00 PM ET
+Slot: Sat Dec 12, 7:00 PM ET
 Source: posts/new-city/2026-12-19-text-ny-saturday-night-from-my-window/v4
 Placeholders: none
 

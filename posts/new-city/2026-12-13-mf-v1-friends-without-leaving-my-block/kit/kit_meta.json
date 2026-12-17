@@ -3,8 +3,8 @@
   "format": "native-reel",
   "version": "v4",
   "review_status": "review",
-  "slot": "2",
-  "slot_time": "19:00",
+  "slot": "",
+  "slot_time": "",
   "ai_imagery": true,
   "snapchat": {
     "caption_source": "post.md",
@@ -16,15 +16,23 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-07T13:21:52-05:00",
+  "built": "2026-12-11T15:33:05-05:00",
   "files": {
-    "kit/README.md": "a9f226c5f82722483be3c13ffe145be9565e4cbd378e5442f77ed293058fe3b4",
-    "kit/index.html": "c77518811744dc96d930a0c3d0597a4a11ca4b425afafbdf138569ba0700a73c",
+    "kit/README.md": "a5b573f75f54448dac8d40dfb2f04c5cc6e7290724267d2116f4cd1d342e34a1",
+    "kit/index.html": "e1692aae6304871999e4bdaf5fd70efb44d8ef2d40919a54d8ef9bd9f8983095",
     "kit/instagram_caption.txt": "bc83cb2f1ca2d96e0bc02673330b82d050ef99a0d622c06dda0748243749ebbc",
     "kit/snapchat_caption.txt": "ae8353ff269f23e4b4c5b55b6af36a9ae4115389f6a0d1066aa14307f14137ae",
     "kit/tiktok_caption.txt": "38925b25b693bb3eadc1f72a7a48a4e2927b04f93b4e865ab9c9f51e334a17ea",
     "kit/youtube_description.txt": "e39941e5a140f301561e2524f03076184f2f9d6579f8a74242226fc22fb9885b",
     "kit/youtube_title.txt": "345ca779ee2eaa12dab18321735932d2641c6395830cba9472b42671c94fb981",
+    "kit-next/README.md": "934cc959be909b618238f7f17e0b1969c82dd9c546718c16051e2367286153d2",
+    "kit-next/index.html": "ee6dcd497cf6cd65df842a361c75e293549821e0d37b1991e5af21cbc6d5bd41",
+    "kit-next/instagram_caption.txt": "bc83cb2f1ca2d96e0bc02673330b82d050ef99a0d622c06dda0748243749ebbc",
+    "kit-next/snapchat_caption.txt": "ae8353ff269f23e4b4c5b55b6af36a9ae4115389f6a0d1066aa14307f14137ae",
+    "kit-next/tiktok_caption.txt": "38925b25b693bb3eadc1f72a7a48a4e2927b04f93b4e865ab9c9f51e334a17ea",
+    "kit-next/youtube_description.txt": "e39941e5a140f301561e2524f03076184f2f9d6579f8a74242226fc22fb9885b",
+    "kit-next/youtube_title.txt": "345ca779ee2eaa12dab18321735932d2641c6395830cba9472b42671c94fb981",
+    "reel-next.mp4": "68d7e2db93dda445062fe500adebff3747adc115aa1501440656dd3ee12f1562",
     "reel.mp4": "62f8ab5d9fa90f1945f0d9675df123dbcaf97219ef213ceaf3863ca7ca44eb9d"
   }
 }

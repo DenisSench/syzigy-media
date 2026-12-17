@@ -1,7 +1,7 @@
 # Kit: 2026-12-17-text-ny-patch-notes-out-loud
 
 Approval: Download reel.mp4 (9:16, 15.6 MB)
-Slot: Sun Dec 20, 7:00 PM ET
+Slot: Unscheduled (pool)
 Source: posts/gaming-squads/2026-12-17-text-ny-patch-notes-out-loud/v6
 Placeholders: none
 

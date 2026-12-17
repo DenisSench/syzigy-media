@@ -2,7 +2,7 @@
   "post": "memes/2026-11-23-static-3-player-2-controller",
   "format": "native-reel",
   "version": "v1",
-  "review_status": "approved",
+  "review_status": "review",
   "slot": "",
   "slot_time": "",
   "ai_imagery": true,
@@ -16,11 +16,11 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-03T10:24:27-05:00",
+  "built": "2026-12-11T15:32:43-05:00",
   "files": {
     "cover.jpg": "8249081a82a64e8263bccd6de63978e39f64a38b04493f6ec615249fbe14a073",
     "kit/README.md": "734d4d17d03f7240e9ebc74ad8592a82b065891fc8f29a9b40d3513883beed9d",
-    "kit/index.html": "8fffe3693d39f02a730e488e45e13dd7832041e1b46e4c31c0413d3d78d81dab",
+    "kit/index.html": "a0875407e85c7fd0cdf3762dc123b0ede5b12ca34c3a7957fec69b04bfdb93c8",
     "kit/instagram_caption.txt": "fff67b57cc53c2d9163654fbdf3a7a8a482778f9d9e22fde8c1ba2f699082eed",
     "kit/snapchat_caption.txt": "c7c4287025a47a22ea5b890acd9a03b371e9b2f759ac482614ca9b72fbd0aa49",
     "kit/tiktok_caption.txt": "1ee321c32618879c6069084b50772b013b5d2bc94c67886a6044a6a6129d1ce5",

@@ -1,8 +1,8 @@
 # Kit: 2026-12-06-text-ny-new-apartment-kettle
 
-Approval: Download reel.mp4 (9:16, 16.9 MB)
-Slot: Wed Dec 9, 7:00 PM ET
-Source: posts/new-city/2026-12-06-text-ny-new-apartment-kettle/v4
+Approval: Download reel.mp4 (9:16, 16.4 MB)
+Slot: Unscheduled (pool)
+Source: posts/new-city/2026-12-06-text-ny-new-apartment-kettle/v5
 Placeholders: none
 
 ## TikTok caption

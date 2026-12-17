@@ -1,7 +1,7 @@
 # Kit: 2026-11-23-static-1-dog-bathroom-door
 
 Approval: Download reel.mp4 (9:16, 2.8 MB)
-Slot: Sun Dec 6, 7:00 PM ET
+Slot: Mon Nov 23, time TBD
 Source: posts/memes/2026-11-23-static-1-dog-bathroom-door/v2
 Placeholders: none
 

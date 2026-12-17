@@ -1,7 +1,7 @@
 # Kit: 2026-12-11-text-ny-margin-notes
 
 Approval: Download reel.mp4 (9:16, 13.1 MB)
-Slot: Mon Dec 14, 12:00 PM ET
+Slot: Unscheduled (pool)
 Source: posts/book-clubs/2026-12-11-text-ny-margin-notes/v6
 Placeholders: none
 

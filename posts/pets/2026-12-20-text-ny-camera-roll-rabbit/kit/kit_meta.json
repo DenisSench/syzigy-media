@@ -1,10 +1,10 @@
 {
   "post": "pets/2026-12-20-text-ny-camera-roll-rabbit",
   "format": "native-reel",
-  "version": "v2",
+  "version": "v3",
   "review_status": "review",
-  "slot": "1",
-  "slot_time": "12:00",
+  "slot": "",
+  "slot_time": "",
   "ai_imagery": true,
   "snapchat": {
     "caption_source": "post.md",
@@ -16,15 +16,15 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-07T12:18:26-05:00",
+  "built": "2026-12-11T15:33:11-05:00",
   "files": {
-    "kit/README.md": "8b7b8718c3f8e8726a9323d349ebd2c7beda2e1db1a0a9d1728517363f531993",
-    "kit/index.html": "22e09613392f7c4d1ae5fa06950a1b52617d222bc4ef2c7d1ed7b25c7babe5be",
+    "kit/README.md": "f79c898afac4a2e2cff54850c5a3e5f56f3d71a00bb1c6b45a9473a97e6ac4d9",
+    "kit/index.html": "28958e1aa950293c1e24bcee92c21e9287409c4573fd664b28ac4d0fbef33efe",
     "kit/instagram_caption.txt": "126c669c5d0eb487bbc40e657ab641b158e30a6c1cd0ea4ff35e658f362993ab",
     "kit/snapchat_caption.txt": "4658144098c73e6a993ed5fcf1abfa79bd4a1688fb8a31f1fa5f86202ea99210",
     "kit/tiktok_caption.txt": "126c669c5d0eb487bbc40e657ab641b158e30a6c1cd0ea4ff35e658f362993ab",
     "kit/youtube_description.txt": "9e9f0207d5f9ccb55b44caf5822dc8421f4b3e3f45a02cc46ace1102441d5931",
     "kit/youtube_title.txt": "2b4b23c5d209a6a931e4adddfc9406440c22aeac3d1fc75ae162465cb2cfad02",
-    "reel.mp4": "7b5883e63837624221d0e587492f1e872546d86b7cc82905b7d28ff6bf183c1c"
+    "reel.mp4": "ceaff897b02e9a16288914a3ec626c43d5d4e109862ab23aeb0a0ec96e4762c7"
   }
 }

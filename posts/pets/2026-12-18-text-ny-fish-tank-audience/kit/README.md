@@ -1,8 +1,8 @@
 # Kit: 2026-12-18-text-ny-fish-tank-audience
 
-Approval: Download reel.mp4 (9:16, 32.0 MB)
-Slot: Mon Dec 21, 12:00 PM ET
-Source: posts/pets/2026-12-18-text-ny-fish-tank-audience/v3
+Approval: Download reel.mp4 (9:16, 45.7 MB)
+Slot: Unscheduled (pool)
+Source: posts/pets/2026-12-18-text-ny-fish-tank-audience/v7
 Placeholders: none
 
 ## TikTok caption

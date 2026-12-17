@@ -1,10 +1,10 @@
 {
   "post": "book-clubs/2026-12-20-text-ny-library-renewal",
   "format": "native-reel",
-  "version": "v2",
+  "version": "v7",
   "review_status": "review",
-  "slot": "2",
-  "slot_time": "19:00",
+  "slot": "",
+  "slot_time": "",
   "ai_imagery": true,
   "snapchat": {
     "caption_source": "post.md",
@@ -16,15 +16,23 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-07T12:18:26-05:00",
+  "built": "2026-12-11T15:33:11-05:00",
   "files": {
-    "kit/README.md": "f4df2d2a4f26e89db04bcfd1e1dcbb2a15c138b8b07f525cb917a7ecb2ac922f",
-    "kit/index.html": "d8c61fb39d289f6e863ea2170fab9b0a47cbaf11a77cd7818b7483e75ffe9e6f",
+    "kit/README.md": "daa2a1b80ba4dee10e7a32785c21cdf8e2f1b170e603a38ee6a823f692508af8",
+    "kit/index.html": "f3f60ca7869b05c674515a9ba7a2ee557e29ddb355d441715b25972ea534b1d9",
     "kit/instagram_caption.txt": "79a2dd667ae68baa0a5f15236149564e5bf17eeb942dd7863c779a37cce424fb",
     "kit/snapchat_caption.txt": "95ab908011e57b6ff2be9b90721c078f8d75afb46f610beb69231bff5c73d8f6",
     "kit/tiktok_caption.txt": "3d7d49d8653ba2e8c191fc22e6a4585693eb0f374cebfd3e9c5fc20082297e45",
     "kit/youtube_description.txt": "980dd5275a3131a61d731ac9fe58e2dc476030d19de5db438cf923968e91c401",
     "kit/youtube_title.txt": "4a8eb9d914d5944b50ff2ff8f5d3ffbdcd0df19296c78965f250860203f02e17",
-    "reel.mp4": "e49baa95e05ae52c826c261e5562cdef4c2daa702e69fa1ba4d3686da7ae0804"
+    "kit-next/README.md": "0d8d51cbe8718e6c808d2452fd0796b2f5de57c629f3dc53309f32a699ee64fc",
+    "kit-next/index.html": "b5a72b5bb5db9a35b3a9528000ff5ab7eec4b978eea1be97b916b23b5622a908",
+    "kit-next/instagram_caption.txt": "79a2dd667ae68baa0a5f15236149564e5bf17eeb942dd7863c779a37cce424fb",
+    "kit-next/snapchat_caption.txt": "95ab908011e57b6ff2be9b90721c078f8d75afb46f610beb69231bff5c73d8f6",
+    "kit-next/tiktok_caption.txt": "3d7d49d8653ba2e8c191fc22e6a4585693eb0f374cebfd3e9c5fc20082297e45",
+    "kit-next/youtube_description.txt": "980dd5275a3131a61d731ac9fe58e2dc476030d19de5db438cf923968e91c401",
+    "kit-next/youtube_title.txt": "4a8eb9d914d5944b50ff2ff8f5d3ffbdcd0df19296c78965f250860203f02e17",
+    "reel-next.mp4": "f921b56f69f00c9a2c01dfce0efc551d3a39097a55155d8c7fea6df17af5a263",
+    "reel.mp4": "f023897c7c924c443f9e14c856044cd58bb47f9409a88af6f8351de47fbc6fc0"
   }
 }

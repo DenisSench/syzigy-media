@@ -1,0 +1,45 @@
+# Kit: 2026-12-07-text-ny-block-headphones
+
+Approval: Download reel.mp4 (9:16, 28.6 MB)
+Slot: Thu Dec 10, 12:00 PM ET
+Source: posts/memes/2026-12-07-text-ny-block-headphones/v10
+Placeholders: none
+
+## TikTok caption
+
+```
+I put my headphones in the second I hit the sidewalk.
+Syzigy. Link in bio.
+
+#newcity #makingfriends #adultfriendship #syzigy
+```
+
+## Instagram caption
+
+```
+I put my headphones in the second I hit the sidewalk.
+Syzigy. Link in bio.
+
+#newcity #makingfriends #adultfriendship #syzigy
+```
+
+## Snapchat caption (post.md)
+
+```
+I put my headphones in the second I hit the sidewalk. Syzigy. Link in bio. #newcity #makingfriends #syzigy
+```
+
+## YouTube Shorts (from post.md)
+
+**Title**
+
+```
+I put my headphones in the second I hit the sidewalk #Shorts
+```
+
+**Description**
+
+```
+I put my headphones in the second I hit the sidewalk.
+Syzigy. Link in channel.
+```

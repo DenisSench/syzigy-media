@@ -1,10 +1,10 @@
 {
   "post": "book-clubs/2026-12-18-text-ny-tbr-pile-nightstand",
   "format": "native-reel",
-  "version": "v2",
+  "version": "v9",
   "review_status": "review",
-  "slot": "2",
-  "slot_time": "19:00",
+  "slot": "",
+  "slot_time": "",
   "ai_imagery": true,
   "snapchat": {
     "caption_source": "post.md",
@@ -16,15 +16,23 @@
     "pending": false
   },
   "placeholders": [],
-  "built": "2026-12-07T12:18:25-05:00",
+  "built": "2026-12-11T15:33:09-05:00",
   "files": {
-    "kit/README.md": "1d85ba2d5099cafd05b378e9de635f35a146d06f5863aa41dae38dc9112a2ecf",
-    "kit/index.html": "46835640f6927679b6d0a948c890078831ac2c54d294716b5949c6caa75a6026",
+    "kit/README.md": "5ad444c96fd3294b0d63d81502f18b34ad6a10d8bae09fe2257c4505072da7f7",
+    "kit/index.html": "6dbabee77a40d903df11c2a865f78580cbb1a1cf13a32ca9215b22651db7da28",
     "kit/instagram_caption.txt": "fa0e610cfe67a1498f213e4a40dbf97835d42cbecfb2cdf5e25fa5c5481eaedb",
     "kit/snapchat_caption.txt": "ecea10dab41d0d36449ef694aa13cff588cdae239be3a081d94d7c9b99a263a7",
     "kit/tiktok_caption.txt": "f97f8a93ba411798ad323683f51238f854bd54c7d8dbb3ff6781ec4bb67e1245",
     "kit/youtube_description.txt": "1c3f5ba654c87bb3585830ae689911f41fc8cbe684e056db0c91bc1f2e255e78",
     "kit/youtube_title.txt": "6d92a88fbc64de3abad60f41ee6eff37778399462b20c4f8c0430f3f4d0ee41a",
-    "reel.mp4": "8d7956e3e0f6bcda715f241837803077405703798f8c8aa38f9107a77b41e239"
+    "kit-next/README.md": "222301beb16844ca54a220e4a417a683aa1d81f3ffc6939dcef24982aee577ff",
+    "kit-next/index.html": "5290b89cb3a613a41dcea8fe95ecdbb1f8b93fed9d772df9e2c45820b8125eaf",
+    "kit-next/instagram_caption.txt": "fa0e610cfe67a1498f213e4a40dbf97835d42cbecfb2cdf5e25fa5c5481eaedb",
+    "kit-next/snapchat_caption.txt": "ecea10dab41d0d36449ef694aa13cff588cdae239be3a081d94d7c9b99a263a7",
+    "kit-next/tiktok_caption.txt": "f97f8a93ba411798ad323683f51238f854bd54c7d8dbb3ff6781ec4bb67e1245",
+    "kit-next/youtube_description.txt": "1c3f5ba654c87bb3585830ae689911f41fc8cbe684e056db0c91bc1f2e255e78",
+    "kit-next/youtube_title.txt": "6d92a88fbc64de3abad60f41ee6eff37778399462b20c4f8c0430f3f4d0ee41a",
+    "reel-next.mp4": "91ff2c1c05c17917ba4e7134af6a90b573bfd3f8dd09a18f7e809774a4d37240",
+    "reel.mp4": "22f97d1430cd19ab8cb19bcbd40d87f052f4389e0fb589c20a607c5aac816d93"
   }
 }
